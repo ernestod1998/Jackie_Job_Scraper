@@ -1,36 +1,29 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-11-28 22:28 UTC*
+*Last updated: 2026-11-29 03:40 UTC*
 
-**7 new role(s)** since last run · 7 total in last 4h
+**6 new role(s)** since last run · 6 total in last 4h
 
-### [Operations Manager](https://www.linkedin.com/jobs/view/4480588474/) — PDS Health
-- 📍 **Location:** Alameda, CA
-- 💰 **Salary:** $30.00/hr - $40.25/hr
+### [Project Manager, Semiconductor IC Design & Development](https://www.linkedin.com/jobs/view/4493058600/) — Teledyne Technologies Incorporated
+- 📍 **Location:** Milpitas, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [Traffic Management Center Program Manager](https://www.linkedin.com/jobs/view/4461941972/) — WSP in the U.S.
-- 📍 **Location:** Oakland, CA
+### [Materials Project Manager (multiple openings)](https://www.linkedin.com/jobs/view/4494252857/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [Operations Supervisor](https://www.linkedin.com/jobs/view/4496008169/) — CVS Health
-- 📍 **Location:** Palo Alto, CA
-- 💰 **Salary:** $20.20/hr - $29.20/hr
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4494268258/) — CyberCoders
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [Staff Project Manager](https://www.linkedin.com/jobs/view/4454850802/) — Form Energy
-- 📍 **Location:** Berkeley, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4494248980/) — CyberCoders
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4494268260/) — CyberCoders
 - 📍 **Location:** San Jose, CA
 - 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
 - 🕒 **Posted:** 2026-11-28
 
-### [Senior Bus Rapid Transit (BRT) Project Manager](https://www.linkedin.com/jobs/view/4452774949/) — WSP in the U.S.
-- 📍 **Location:** Oakland, CA
+### [Senior Program Manager, Quote-to-Cash Transformation & M&A Integration (B5)](https://www.linkedin.com/jobs/view/4494264478/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-11-28
 
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4494251800/) — CyberCoders
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
+### [Project Coordinator (entry level)](https://www.linkedin.com/jobs/view/4495388608/) — Canary Marketing
+- 📍 **Location:** San Ramon, CA
 - 🕒 **Posted:** 2026-11-28
