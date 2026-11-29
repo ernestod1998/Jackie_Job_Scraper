@@ -1,29 +1,28 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-11-29 03:40 UTC*
+*Last updated: 2026-11-29 22:38 UTC*
 
 **6 new role(s)** since last run · 6 total in last 4h
 
-### [Project Manager, Semiconductor IC Design & Development](https://www.linkedin.com/jobs/view/4493058600/) — Teledyne Technologies Incorporated
-- 📍 **Location:** Milpitas, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Materials Project Manager (multiple openings)](https://www.linkedin.com/jobs/view/4494252857/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-11-28
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4494268258/) — CyberCoders
+### [Clinical Case Manager](https://www.linkedin.com/jobs/view/4496300077/) — Abode
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-11-28
+- 🕒 **Posted:** 2026-11-29
 
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4494268260/) — CyberCoders
+### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4494283911/) — CyberCoders
 - 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-11-28
+- 🕒 **Posted:** 2026-11-29
 
-### [Senior Program Manager, Quote-to-Cash Transformation & M&A Integration (B5)](https://www.linkedin.com/jobs/view/4494264478/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-11-28
+### [Senior Project Manager – Workday Financials ERP Implementation](https://www.linkedin.com/jobs/view/4488749761/) — Tencent
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-11-29
 
-### [Project Coordinator (entry level)](https://www.linkedin.com/jobs/view/4495388608/) — Canary Marketing
-- 📍 **Location:** San Ramon, CA
-- 🕒 **Posted:** 2026-11-28
+### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4494286800/) — CyberCoders
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Compensation Strategy & Program Lead](https://www.linkedin.com/jobs/view/4494501086/) — Square
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-11-29
+
+### [Key Account Manager, Renewable Energy](https://www.linkedin.com/jobs/view/4397995048/) — Littelfuse
+- 📍 **Location:** Milpitas, CA
+- 🕒 **Posted:** 2026-11-29
