@@ -1,8 +1,20 @@
 {
-  "scraped_at": "2026-11-29 23:14 UTC",
-  "total": 1,
-  "new_count": 0,
+  "scraped_at": "2026-12-01 07:48 UTC",
+  "total": 2,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "City of Walnut Creek",
+      "title": "Program Coordinator \u2013 Arts and Recreation",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.governmentjobs.com/jobs/5564093-0/program-coordinator-arts-and-recreation",
+      "date_posted": "",
+      "salary": "$89,167.00 - $107,410.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "City of South San Francisco",
       "title": "Program Manager - Public Works",
@@ -16,7 +28,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "City of Walnut Creek",
+      "title": "Program Coordinator \u2013 Arts and Recreation",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.governmentjobs.com/jobs/5564093-0/program-coordinator-arts-and-recreation",
+      "date_posted": "",
+      "salary": "$89,167.00 - $107,410.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
