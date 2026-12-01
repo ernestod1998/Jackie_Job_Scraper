@@ -1,15 +1,41 @@
 {
-  "scraped_at": "2026-11-29 21:55 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": [],
+  "scraped_at": "2026-12-01 05:00 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Veterans Health Administration",
+      "title": "Psychology Program Manager (Behavioral Health Interdisciplinary)",
+      "location": "San Francisco, California",
+      "url": "https://www.usajobs.gov/job/894492500",
+      "date_posted": "2026-11-30",
+      "salary": "Starting at $181,584 Per year (GS 14)",
+      "ats": "USAJOBS",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Veterans Health Administration",
+      "title": "Psychology Program Manager (Behavioral Health Interdisciplinary)",
+      "location": "San Francisco, California",
+      "url": "https://www.usajobs.gov/job/894492500",
+      "date_posted": "2026-11-30",
+      "salary": "Starting at $181,584 Per year (GS 14)",
+      "ats": "USAJOBS",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 20,
+    "location": 18,
     "stale": 0
   }
 }
