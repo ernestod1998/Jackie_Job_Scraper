@@ -1,20 +1,8 @@
 {
-  "scraped_at": "2026-12-01 07:55 UTC",
-  "total": 2,
+  "scraped_at": "2026-12-02 14:38 UTC",
+  "total": 1,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "State Coastal Conservancy",
-      "title": "SF Bay Project Manager",
-      "location": "Alameda County",
-      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=538201",
-      "date_posted": "2026-11-10",
-      "salary": "$7327.00 - $9179.00",
-      "ats": "CalCareers",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "Public Utilities Commission",
       "title": "California Environmental Quality Act Project Manager",
@@ -34,7 +22,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 29,
+    "location": 26,
     "stale": 0
   }
 }
