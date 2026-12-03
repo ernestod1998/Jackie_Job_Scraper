@@ -1,13 +1,68 @@
 {
-  "scraped_at": "2026-12-02 11:30 UTC",
-  "total": 32,
-  "new_count": 25,
+  "scraped_at": "2026-12-03 15:31 UTC",
+  "total": 37,
+  "new_count": 23,
   "jobs": [
     {
-      "company": "Northeastern University",
-      "title": "Operations Manager - Department of Public Safety",
-      "location": "Oakland, CA",
-      "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Oakland-CA/Operations-Manager---Department-of-Public-Safety_R137807",
+      "company": "Nelnet",
+      "title": "Account Manager I",
+      "location": "Remote",
+      "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Account-Manager-I_R23391",
+      "date_posted": "Posted 2 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nelnet",
+      "title": "Senior Account Manager",
+      "location": "Remote",
+      "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Senior-Account-Manager_R23392",
+      "date_posted": "Posted 2 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nelnet",
+      "title": "Implementation Project Manager 1",
+      "location": "Remote",
+      "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Implementation-Project-Manager-1_R23359",
+      "date_posted": "Posted 15 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nordson",
+      "title": "Senior Account Manager - Med Device Fluid Components - Utah",
+      "location": "USA - Utah - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Utah---Remote/Senior-Account-Manager_REQ53338",
+      "date_posted": "Posted 8 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nordson",
+      "title": "Senior Account Manager - Med Device Fluid Components - Northeast US",
+      "location": "USA - Massachusetts - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Massachusetts---Remote/Senior-Account-Manager_REQ53643",
+      "date_posted": "Posted 8 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nordson",
+      "title": "Senior Account Manager - Industrial Machinery, Aftermarket Segment",
+      "location": "USA - Georgia - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Georgia---Remote/Aftermarket-Sales-Specialist_REQ49360-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -15,44 +70,22 @@
       ]
     },
     {
-      "company": "Northeastern University",
-      "title": "Faculty Operations Coordinator",
-      "location": "Oakland, CA",
-      "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Oakland-CA/Faculty-Operations-Coordinator_R143357",
-      "date_posted": "Posted 14 Days Ago",
+      "company": "Nordson",
+      "title": "Regional Account Manager (Catheter Components - Northern CA, Utah)",
+      "location": "USA - California - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Remote/Regional-Account-Manager--Catheter-Components---Northern-CA--Utah-_REQ54052",
+      "date_posted": "Posted 15 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Northeastern University",
-      "title": "Aquatics Operations Coordinator SEIU",
-      "location": "Oakland, CA",
-      "url": "https://northeastern.wd1.myworkdayjobs.com/careers/job/Oakland-CA/Aquatics-Operations-Coordinator-SEIU_R141637",
+      "company": "Novartis",
+      "title": "Dir, MAPS (Market Access Patient Services)/Medical Data Partnerships Lead",
+      "location": "Remote Position (USA)",
+      "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Remote-Position-USA/Dir--MAPS--Market-Access-Patient-Services--Medical-Data-Partnerships-Lead_REQ-10086345-1",
       "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Novanta",
-      "title": "Key Account Manager",
-      "location": "Remote - US",
-      "url": "https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Remote---US/Key-Account-Manager_R009785",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Senior RMA Customer Experience Manager",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-RMA-Customer-Experience-Manager_JR2019970-1",
-      "date_posted": "Posted 7 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -63,39 +96,6 @@
       "title": "Senior Customer Program Manager \u2013 AI Platform",
       "location": "US, CA, Santa Clara",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Customer-Program-Manager---AI-Platform_JR2021831-1",
-      "date_posted": "Posted 7 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Senior Integrated Technical Customer Program Manager",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Integrated-Technical-Customer-Program-Manager_JR2029909",
-      "date_posted": "Posted 7 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Proofpoint",
-      "title": "Account Manager - Sunnyvale, CA",
-      "location": "Sunnyvale, CA",
-      "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Account-Manager---Sunnyvale--CA_R15031",
-      "date_posted": "Posted 9 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Prudential Financial",
-      "title": "Account Manager",
-      "location": "Newark, NJ, USA; WI-Virtual Office; CA-Virtual Office; CO-Virtual Office; AR-Virtual Office; AZ-Virtual Office; AK-Virtual Office; DC-Virtual Office; AL-Virtual Office; CT-Virtual Office; FL-Virtual Office; GA-Virtual Office; HI-Virtual Office; DE-Virtual Office; IA-Virtual Office; KS-Virtual Office; IN-Virtual Office; KY-Virtual Office; IL-Virtual Office; ID-Virtual Office; LA-Virtual Office; MA-Virtual Office; MD-Virtual Office; ME-Virtual Office; MI-Virtual Office; MS-Virtual Office; WA-Virtual Office; TX-Virtual Office; MO-Virtual Office; MT-Virtual Office; NC-Virtual Office; MN-Virtual Office; ND-Virtual Office; NH-Virtual Office; OK-Virtual Office; VT-Virtual Office; NE-Virtual Office; NJ-Virtual Office; TN-Virtual Office; NV-Virtual Office; NY-Virtual Office; OH-Virtual Office; OR-Virtual Office; NM-Virtual Office; PA-Virtual Office; RI-Virtual Office; SD-Virtual Office; UT-Virtual Office; SC-Virtual Office; WV-Virtual Office; VA-Virtual Office; WY-Virtual Office",
-      "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Account-Manager_R-125462-1",
       "date_posted": "Posted 8 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -103,44 +103,11 @@
       ]
     },
     {
-      "company": "Prudential Financial",
-      "title": "Regional Account Manager, Medical Stop Loss (MSL) Distribution",
-      "location": "Newark, NJ, USA; WI-Virtual Office; VT-Virtual Office; IA-Virtual Office; NE-Virtual Office; NJ-Virtual Office; TN-Virtual Office; GA-Virtual Office; CO-Virtual Office; SD-Virtual Office; OH-Virtual Office; AR-Virtual Office; MS-Virtual Office; PA-Virtual Office; RI-Virtual Office; CT-Virtual Office; AK-Virtual Office; AK-Virtual Office; AL-Virtual Office; FL-Virtual Office; CA-Virtual Office; WY-Virtual Office; DE-Virtual Office; VA-Virtual Office; KS-Virtual Office; DC-Virtual Office; MA-Virtual Office; IL-Virtual Office; TX-Virtual Office; ID-Virtual Office; NM-Virtual Office; NC-Virtual Office; ME-Virtual Office; NY-Virtual Office; NV-Virtual Office; MI-Virtual Office; MT-Virtual Office; MD-Virtual Office; MO-Virtual Office; LA-Virtual Office; UT-Virtual Office; MN-Virtual Office; WV-Virtual Office; KY-Virtual Office; ND-Virtual Office; OR-Virtual Office; NH-Virtual Office",
-      "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Regional-Account-Manager--Medical-Stop-Loss--MSL--Distribution_R-125123-1",
-      "date_posted": "Posted 23 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PTC",
-      "title": "Senior Implementation Program Manager",
-      "location": "Remote, USA",
-      "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Senior-Implementation-Program-Manager_JR112650",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PTC",
-      "title": "Senior Cloud Operations Manager",
-      "location": "Remote, USA",
-      "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Senior-Cloud-Operations-Manager_JR112187-1",
-      "date_posted": "Posted 13 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Public Partnerships (PPL)",
-      "title": "Sr. Project Manager, Enterprise Transformation",
-      "location": "US Remote",
-      "url": "https://publicpartnerships.wd1.myworkdayjobs.com/ppl/job/US-Remote/Sr-Project-Manager--Enterprise-Transformation_JR26-1084",
-      "date_posted": "Posted 23 Days Ago",
+      "company": "Amentum",
+      "title": "IT PMO Project Manager II",
+      "location": "US-Remote",
+      "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-Remote/IT-PMO-Project-Manager-II_R0175628",
+      "date_posted": "Posted Yesterday",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -159,10 +126,10 @@
     },
     {
       "company": "Resmed",
-      "title": "Customer Support Specialist",
+      "title": "Patient Success Representative (Remote)",
       "location": "US Brightree (Remote Workforce)",
-      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/US-Brightree-Remote-Workforce/Customer-Support-Specialist_JR_055670-2",
-      "date_posted": "Posted 2 Days Ago",
+      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/US-Brightree-Remote-Workforce/Patient-Success-Representative--Remote-_JR_053798",
+      "date_posted": "Posted 13 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -170,10 +137,10 @@
     },
     {
       "company": "Resmed",
-      "title": "Patient Success Representative (Remote)",
+      "title": "Customer Support Specialist",
       "location": "US Brightree (Remote Workforce)",
-      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/US-Brightree-Remote-Workforce/Patient-Success-Representative--Remote-_JR_053798",
-      "date_posted": "Posted 12 Days Ago",
+      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/US-Brightree-Remote-Workforce/Customer-Support-Specialist_JR_055670-2",
+      "date_posted": "Posted 3 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -184,17 +151,28 @@
       "title": "HCM Program Manager",
       "location": "Belmont, California",
       "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Belmont-California/HCM-Program-Manager_R078794",
-      "date_posted": "Posted 19 Days Ago",
+      "date_posted": "Posted 20 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Robert Half",
-      "title": "Business Analyst III ATI (Contract Talent)",
-      "location": "SAN RAMON",
-      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Business-Analyst-III-ATI--Contract-Talent-_JR-261477",
+      "company": "RingCentral",
+      "title": "Sr. Customer Enablement Practitioner \u2013 WFO",
+      "location": "Remote, USA",
+      "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Remote-USA/Sr-Customer-Enablement-Practitioner---WFO_R078459",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Protiviti",
+      "title": "AI People Enablement & Workforce Transformation Senior Consultant",
+      "location": "SAN FRANCISCO",
+      "url": "https://roberthalf.wd1.myworkdayjobs.com/protivitiexperiencedcareers/job/NEW-YORK-CITY/Business-Performance-Improvement---People---Change-AI-People-Enablement-Senior-Consultant_JR-261677-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -203,10 +181,10 @@
     },
     {
       "company": "Salesforce",
-      "title": "Event Program Manager",
+      "title": "Events Creative Program Manager",
       "location": "California - San Francisco",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Event-Program-Manager_JR369643",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted Yesterday",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -217,7 +195,18 @@
       "title": "Customer Success Manager - Core (Sales & Service) Clouds",
       "location": "California - Palo Alto",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager---Core--Sales---Service--Clouds_JR366805",
-      "date_posted": "Posted 2 Days Ago",
+      "date_posted": "Posted Yesterday",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stanley Black & Decker",
+      "title": "Key Account Manager",
+      "location": "Remote",
+      "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Remote/Key-Account-Manager_REQ-1000051326",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -228,7 +217,7 @@
       "title": "Program Manager - Retention",
       "location": "Remote, US",
       "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Program-Manager---Retention_JR3571",
-      "date_posted": "Posted 25 Days Ago",
+      "date_posted": "Posted 26 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -239,7 +228,7 @@
       "title": "Program Manager - Claims, Health Plan",
       "location": "Remote, US",
       "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Program-Manager---Claims--Health-Plan_JR3771",
-      "date_posted": "Posted 30 Days Ago",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -257,11 +246,55 @@
       ]
     },
     {
-      "company": "Semtech",
-      "title": "Strategic Account Manager",
-      "location": "USA - San Jose, CA",
-      "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/USA---San-Jose-CA/Strategic-Account-Manager_REQ3562",
+      "company": "SCAN",
+      "title": "Configuration Program Lead \u2013 Contracts",
+      "location": "Remote, US",
+      "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Program-Lead---Contracts_JR3588",
       "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Customer Success Manager",
+      "location": "US Remote",
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Customer-Success-Manager_JR116657",
+      "date_posted": "Posted 8 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Implementation Manager, SMB",
+      "location": "US Remote",
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Implementation-Manager--SMB_JR116562",
+      "date_posted": "Posted 2 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Group Product Manager, Onboarding & Agentic Success",
+      "location": "US Remote",
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Group-Product-Manager--Onboarding---Agentic-Success_JR116435",
+      "date_posted": "Posted 29 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SHI International",
+      "title": "Associate Project Manager - Cybersecurity",
+      "location": "US - Remote",
+      "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/US---Remote/Associate-Project-Manager---Cybersecurity_JR3991",
+      "date_posted": "Posted 24 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -272,7 +305,7 @@
       "title": "On-Site Project Manager (East, Central, West)",
       "location": "USA Remote & Travel",
       "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/On-Site-Project-Manager--East-or-Central-_R6151",
-      "date_posted": "Posted 20 Days Ago",
+      "date_posted": "Posted 21 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -283,7 +316,7 @@
       "title": "Technical Support Escalations Manager (Nights)",
       "location": "USA Remote & Travel",
       "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Technical-Support-Escalations-Manager_R7756-1",
-      "date_posted": "Posted 20 Days Ago",
+      "date_posted": "Posted 21 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -294,7 +327,7 @@
       "title": "Senior Project Manager",
       "location": "USA Remote & Travel",
       "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Senior-Project-Manager_R7235",
-      "date_posted": "Posted 20 Days Ago",
+      "date_posted": "Posted 21 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -305,17 +338,28 @@
       "title": "New Grad - Onsite Project Manager",
       "location": "USA Remote & Travel",
       "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad---Onsite-Project-Manager_R7970",
-      "date_posted": "Posted 29 Days Ago",
+      "date_posted": "Posted 30 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Trimble",
-      "title": "Dedicated Customer Success Manager",
-      "location": "US - Remote, NV",
-      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-NV/Dedicated-Customer-Success-Manager_R39536",
+      "company": "Syneos Health",
+      "title": "Patient Engagement Lead",
+      "location": "USA-Remote",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-Remote/Project-Manager-I---Sponsor-Dedicated---Patient-Engagement-and-Co-Design_25112968",
+      "date_posted": "Posted 7 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Syneos Health",
+      "title": "Senior Direct GTM Patient Services",
+      "location": "USA-NY-Remote",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NY-Remote/Senior-Direct-GTM-Patient-Services_25109928-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -323,33 +367,44 @@
       ]
     },
     {
-      "company": "UFP Industries",
-      "title": "REMOTE - Project Manager",
-      "location": "Remote",
-      "url": "https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Remote/REMOTE---Project-Manager_R23674",
-      "date_posted": "",
+      "company": "Syneos Health",
+      "title": "Sr. Project Manager, Real World Late Phase (Remote/US Based)",
+      "location": "USA-NC-Remote",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NC-Remote/Sr-Project-Manager--Real-World-Late-Phase--Remote-US-Based-_25115097",
+      "date_posted": "Posted 7 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "UFP Industries",
-      "title": "Field Project Manager - D\u00e9cor Installation",
-      "location": "Remote",
-      "url": "https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Remote---NC/Field-Project-Manager---Dcor-Installation_R23475",
-      "date_posted": "",
+      "company": "TD Synnex",
+      "title": "Partner Operations Manager I",
+      "location": "San Jose, Costa Rica",
+      "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/San-Jose-Costa-Rica/Partner-Operations-Manager-I_R57728",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "UFP Industries",
-      "title": "Sr. Project Manager",
-      "location": "Remote",
-      "url": "https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Remote/Sr-Project-Manager_R23791",
-      "date_posted": "",
+      "company": "Perseus Group",
+      "title": "Customer Success Manager",
+      "location": "Remote - USA",
+      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Remote---USA/Customer-Success-Manager_R55008-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Perseus Group",
+      "title": "Onboarding Manager",
+      "location": "Remote - USA",
+      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Remote---USA/Onboarding-Manager_R55025-2",
+      "date_posted": "Posted 30 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -358,21 +413,43 @@
   ],
   "new_jobs": [
     {
-      "company": "Proofpoint",
-      "title": "Account Manager - Sunnyvale, CA",
-      "location": "Sunnyvale, CA",
-      "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Account-Manager---Sunnyvale--CA_R15031",
-      "date_posted": "Posted 9 Days Ago",
+      "company": "Nelnet",
+      "title": "Account Manager I",
+      "location": "Remote",
+      "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Account-Manager-I_R23391",
+      "date_posted": "Posted 2 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Prudential Financial",
-      "title": "Account Manager",
-      "location": "Newark, NJ, USA; WI-Virtual Office; CA-Virtual Office; CO-Virtual Office; AR-Virtual Office; AZ-Virtual Office; AK-Virtual Office; DC-Virtual Office; AL-Virtual Office; CT-Virtual Office; FL-Virtual Office; GA-Virtual Office; HI-Virtual Office; DE-Virtual Office; IA-Virtual Office; KS-Virtual Office; IN-Virtual Office; KY-Virtual Office; IL-Virtual Office; ID-Virtual Office; LA-Virtual Office; MA-Virtual Office; MD-Virtual Office; ME-Virtual Office; MI-Virtual Office; MS-Virtual Office; WA-Virtual Office; TX-Virtual Office; MO-Virtual Office; MT-Virtual Office; NC-Virtual Office; MN-Virtual Office; ND-Virtual Office; NH-Virtual Office; OK-Virtual Office; VT-Virtual Office; NE-Virtual Office; NJ-Virtual Office; TN-Virtual Office; NV-Virtual Office; NY-Virtual Office; OH-Virtual Office; OR-Virtual Office; NM-Virtual Office; PA-Virtual Office; RI-Virtual Office; SD-Virtual Office; UT-Virtual Office; SC-Virtual Office; WV-Virtual Office; VA-Virtual Office; WY-Virtual Office",
-      "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Account-Manager_R-125462-1",
+      "company": "Nelnet",
+      "title": "Senior Account Manager",
+      "location": "Remote",
+      "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Senior-Account-Manager_R23392",
+      "date_posted": "Posted 2 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nelnet",
+      "title": "Implementation Project Manager 1",
+      "location": "Remote",
+      "url": "https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Implementation-Project-Manager-1_R23359",
+      "date_posted": "Posted 15 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nordson",
+      "title": "Senior Account Manager - Med Device Fluid Components - Utah",
+      "location": "USA - Utah - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Utah---Remote/Senior-Account-Manager_REQ53338",
       "date_posted": "Posted 8 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -380,21 +457,21 @@
       ]
     },
     {
-      "company": "Prudential Financial",
-      "title": "Regional Account Manager, Medical Stop Loss (MSL) Distribution",
-      "location": "Newark, NJ, USA; WI-Virtual Office; VT-Virtual Office; IA-Virtual Office; NE-Virtual Office; NJ-Virtual Office; TN-Virtual Office; GA-Virtual Office; CO-Virtual Office; SD-Virtual Office; OH-Virtual Office; AR-Virtual Office; MS-Virtual Office; PA-Virtual Office; RI-Virtual Office; CT-Virtual Office; AK-Virtual Office; AK-Virtual Office; AL-Virtual Office; FL-Virtual Office; CA-Virtual Office; WY-Virtual Office; DE-Virtual Office; VA-Virtual Office; KS-Virtual Office; DC-Virtual Office; MA-Virtual Office; IL-Virtual Office; TX-Virtual Office; ID-Virtual Office; NM-Virtual Office; NC-Virtual Office; ME-Virtual Office; NY-Virtual Office; NV-Virtual Office; MI-Virtual Office; MT-Virtual Office; MD-Virtual Office; MO-Virtual Office; LA-Virtual Office; UT-Virtual Office; MN-Virtual Office; WV-Virtual Office; KY-Virtual Office; ND-Virtual Office; OR-Virtual Office; NH-Virtual Office",
-      "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Newark-NJ-USA/Regional-Account-Manager--Medical-Stop-Loss--MSL--Distribution_R-125123-1",
-      "date_posted": "Posted 23 Days Ago",
+      "company": "Nordson",
+      "title": "Senior Account Manager - Med Device Fluid Components - Northeast US",
+      "location": "USA - Massachusetts - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Massachusetts---Remote/Senior-Account-Manager_REQ53643",
+      "date_posted": "Posted 8 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "PTC",
-      "title": "Senior Implementation Program Manager",
-      "location": "Remote, USA",
-      "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Senior-Implementation-Program-Manager_JR112650",
+      "company": "Nordson",
+      "title": "Senior Account Manager - Industrial Machinery, Aftermarket Segment",
+      "location": "USA - Georgia - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Georgia---Remote/Aftermarket-Sales-Specialist_REQ49360-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -402,32 +479,21 @@
       ]
     },
     {
-      "company": "PTC",
-      "title": "Senior Cloud Operations Manager",
-      "location": "Remote, USA",
-      "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Senior-Cloud-Operations-Manager_JR112187-1",
-      "date_posted": "Posted 13 Days Ago",
+      "company": "Nordson",
+      "title": "Regional Account Manager (Catheter Components - Northern CA, Utah)",
+      "location": "USA - California - Remote",
+      "url": "https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---California---Remote/Regional-Account-Manager--Catheter-Components---Northern-CA--Utah-_REQ54052",
+      "date_posted": "Posted 15 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Public Partnerships (PPL)",
-      "title": "Sr. Project Manager, Enterprise Transformation",
-      "location": "US Remote",
-      "url": "https://publicpartnerships.wd1.myworkdayjobs.com/ppl/job/US-Remote/Sr-Project-Manager--Enterprise-Transformation_JR26-1084",
-      "date_posted": "Posted 23 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Slate Auto",
-      "title": "Legal Operations Manager",
-      "location": "Remote",
-      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Legal-Operations-Manager_JR101356",
+      "company": "Novartis",
+      "title": "Dir, MAPS (Market Access Patient Services)/Medical Data Partnerships Lead",
+      "location": "Remote Position (USA)",
+      "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Remote-Position-USA/Dir--MAPS--Market-Access-Patient-Services--Medical-Data-Partnerships-Lead_REQ-10086345-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -435,22 +501,11 @@
       ]
     },
     {
-      "company": "Resmed",
-      "title": "Customer Support Specialist",
-      "location": "US Brightree (Remote Workforce)",
-      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/US-Brightree-Remote-Workforce/Customer-Support-Specialist_JR_055670-2",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Resmed",
-      "title": "Patient Success Representative (Remote)",
-      "location": "US Brightree (Remote Workforce)",
-      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/US-Brightree-Remote-Workforce/Patient-Success-Representative--Remote-_JR_053798",
-      "date_posted": "Posted 12 Days Ago",
+      "company": "Amentum",
+      "title": "IT PMO Project Manager II",
+      "location": "US-Remote",
+      "url": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-Remote/IT-PMO-Project-Manager-II_R0175628",
+      "date_posted": "Posted Yesterday",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -458,20 +513,9 @@
     },
     {
       "company": "RingCentral",
-      "title": "HCM Program Manager",
-      "location": "Belmont, California",
-      "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Belmont-California/HCM-Program-Manager_R078794",
-      "date_posted": "Posted 19 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Robert Half",
-      "title": "Business Analyst III ATI (Contract Talent)",
-      "location": "SAN RAMON",
-      "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Business-Analyst-III-ATI--Contract-Talent-_JR-261477",
+      "title": "Sr. Customer Enablement Practitioner \u2013 WFO",
+      "location": "Remote, USA",
+      "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Remote-USA/Sr-Customer-Enablement-Practitioner---WFO_R078459",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -479,10 +523,54 @@
       ]
     },
     {
-      "company": "Salesforce",
-      "title": "Event Program Manager",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Event-Program-Manager_JR369643",
+      "company": "Protiviti",
+      "title": "AI People Enablement & Workforce Transformation Senior Consultant",
+      "location": "SAN FRANCISCO",
+      "url": "https://roberthalf.wd1.myworkdayjobs.com/protivitiexperiencedcareers/job/NEW-YORK-CITY/Business-Performance-Improvement---People---Change-AI-People-Enablement-Senior-Consultant_JR-261677-1",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stanley Black & Decker",
+      "title": "Key Account Manager",
+      "location": "Remote",
+      "url": "https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Remote/Key-Account-Manager_REQ-1000051326",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SCAN",
+      "title": "Configuration Program Lead \u2013 Contracts",
+      "location": "Remote, US",
+      "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Configuration-Program-Lead---Contracts_JR3588",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Customer Success Manager",
+      "location": "US Remote",
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Customer-Success-Manager_JR116657",
+      "date_posted": "Posted 8 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Implementation Manager, SMB",
+      "location": "US Remote",
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Implementation-Manager--SMB_JR116562",
       "date_posted": "Posted 2 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -490,98 +578,10 @@
       ]
     },
     {
-      "company": "Salesforce",
-      "title": "Customer Success Manager - Core (Sales & Service) Clouds",
-      "location": "California - Palo Alto",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Customer-Success-Manager---Core--Sales---Service--Clouds_JR366805",
-      "date_posted": "Posted 2 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SCAN",
-      "title": "Program Manager - Retention",
-      "location": "Remote, US",
-      "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Program-Manager---Retention_JR3571",
-      "date_posted": "Posted 25 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SCAN",
-      "title": "Program Manager - Claims, Health Plan",
-      "location": "Remote, US",
-      "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Program-Manager---Claims--Health-Plan_JR3771",
-      "date_posted": "Posted 30 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SCAN",
-      "title": "Senior Program Manager - Market Performance",
-      "location": "Remote, US",
-      "url": "https://scanhealthplan.wd108.myworkdayjobs.com/scancareers/job/Long-Beach-CA/Senior-Program-Manager---Market-Performance_JR3570",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Semtech",
-      "title": "Strategic Account Manager",
-      "location": "USA - San Jose, CA",
-      "url": "https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/USA---San-Jose-CA/Strategic-Account-Manager_REQ3562",
-      "date_posted": "Posted 30+ Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Symbotic",
-      "title": "On-Site Project Manager (East, Central, West)",
-      "location": "USA Remote & Travel",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/On-Site-Project-Manager--East-or-Central-_R6151",
-      "date_posted": "Posted 20 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Symbotic",
-      "title": "Technical Support Escalations Manager (Nights)",
-      "location": "USA Remote & Travel",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Technical-Support-Escalations-Manager_R7756-1",
-      "date_posted": "Posted 20 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Symbotic",
-      "title": "Senior Project Manager",
-      "location": "USA Remote & Travel",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Senior-Project-Manager_R7235",
-      "date_posted": "Posted 20 Days Ago",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Symbotic",
-      "title": "New Grad - Onsite Project Manager",
-      "location": "USA Remote & Travel",
-      "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/New-Grad---Onsite-Project-Manager_R7970",
+      "company": "ServiceTitan",
+      "title": "Group Product Manager, Onboarding & Agentic Success",
+      "location": "US Remote",
+      "url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Group-Product-Manager--Onboarding---Agentic-Success_JR116435",
       "date_posted": "Posted 29 Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -589,10 +589,32 @@
       ]
     },
     {
-      "company": "Trimble",
-      "title": "Dedicated Customer Success Manager",
-      "location": "US - Remote, NV",
-      "url": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---Remote-NV/Dedicated-Customer-Success-Manager_R39536",
+      "company": "SHI International",
+      "title": "Associate Project Manager - Cybersecurity",
+      "location": "US - Remote",
+      "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/US---Remote/Associate-Project-Manager---Cybersecurity_JR3991",
+      "date_posted": "Posted 24 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Syneos Health",
+      "title": "Patient Engagement Lead",
+      "location": "USA-Remote",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-Remote/Project-Manager-I---Sponsor-Dedicated---Patient-Engagement-and-Co-Design_25112968",
+      "date_posted": "Posted 7 Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Syneos Health",
+      "title": "Senior Direct GTM Patient Services",
+      "location": "USA-NY-Remote",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NY-Remote/Senior-Direct-GTM-Patient-Services_25109928-1",
       "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
@@ -600,33 +622,44 @@
       ]
     },
     {
-      "company": "UFP Industries",
-      "title": "REMOTE - Project Manager",
-      "location": "Remote",
-      "url": "https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Remote/REMOTE---Project-Manager_R23674",
-      "date_posted": "",
+      "company": "Syneos Health",
+      "title": "Sr. Project Manager, Real World Late Phase (Remote/US Based)",
+      "location": "USA-NC-Remote",
+      "url": "https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NC-Remote/Sr-Project-Manager--Real-World-Late-Phase--Remote-US-Based-_25115097",
+      "date_posted": "Posted 7 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "UFP Industries",
-      "title": "Field Project Manager - D\u00e9cor Installation",
-      "location": "Remote",
-      "url": "https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Remote---NC/Field-Project-Manager---Dcor-Installation_R23475",
-      "date_posted": "",
+      "company": "TD Synnex",
+      "title": "Partner Operations Manager I",
+      "location": "San Jose, Costa Rica",
+      "url": "https://synnex.wd5.myworkdayjobs.com/tdsynnexcareers/job/San-Jose-Costa-Rica/Partner-Operations-Manager-I_R57728",
+      "date_posted": "Posted 30+ Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "UFP Industries",
-      "title": "Sr. Project Manager",
-      "location": "Remote",
-      "url": "https://ufpi.wd503.myworkdayjobs.com/ufpi/job/Remote/Sr-Project-Manager_R23791",
-      "date_posted": "",
+      "company": "Perseus Group",
+      "title": "Customer Success Manager",
+      "location": "Remote - USA",
+      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Remote---USA/Customer-Success-Manager_R55008-2",
+      "date_posted": "Posted 30+ Days Ago",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Perseus Group",
+      "title": "Onboarding Manager",
+      "location": "Remote - USA",
+      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Remote---USA/Onboarding-Manager_R55025-2",
+      "date_posted": "Posted 30 Days Ago",
       "ats": "Workday",
       "feeds": [
         "general"
