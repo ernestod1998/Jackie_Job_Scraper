@@ -1,6 +1,8 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-05 00:00 UTC*
+*Last updated: 2026-12-05 23:20 UTC*
 
-**0 new role(s)** since last run · 2 total in recent GovernmentJobs postings
+**1 new role(s)** since last run · 3 total in recent GovernmentJobs postings
 
-No new state/local-gov roles since the last run.
+### [Project Manager II (Capital Projects)](https://www.governmentjobs.com/jobs/5434702-0/project-manager-ii-capital-projects) — AC Transit
+- 📍 **Location:** Downtown Oakland, CA
+- 💰 **Salary:** $144,503.00 - $172,570.00 Annually
