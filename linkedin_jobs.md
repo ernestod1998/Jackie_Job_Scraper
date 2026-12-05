@@ -1,87 +1,83 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-05 04:45 UTC*
+*Last updated: 2026-12-05 10:31 UTC*
 
-**20 new role(s)** since last run · 20 total in last 4h
+**19 new role(s)** since last run · 19 total in last 4h
 
-### [Person-Centered Reproductive Health Program - Assistant Professional Researcher](https://www.linkedin.com/jobs/view/4494733609/) — University of California, San Francisco
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Sr Supply Chain Project Manager](https://www.linkedin.com/jobs/view/4498847443/) — Intuitive
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4476244833/) — Plasmidsaurus
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $145,000.00/yr - $195,000.00/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Senior TDS Operations Analyst](https://www.linkedin.com/jobs/view/4498870108/) — Stanford Health Care
-- 📍 **Location:** Newark, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4497726006/) — Impact Justice
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Customer Success Manager I (Trainer)](https://www.linkedin.com/jobs/view/4497717262/) — Suki
-- 📍 **Location:** Redwood City, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4496152747/) — CyberCoders
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Interior Design Project Manager | Workplace Interiors](https://www.linkedin.com/jobs/view/4496162237/) — Corgan
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4496147864/) — CyberCoders
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
-- 🕒 **Posted:** 2026-12-04
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4497711208/) — Sanmina
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [HR Operations Coordinator](https://www.linkedin.com/jobs/view/4497710554/) — Hillspire
-- 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Installation & Onboarding Coordinator](https://www.linkedin.com/jobs/view/4488209891/) — Lumenis
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [GTM Product Enablement Manager](https://www.linkedin.com/jobs/view/4497706438/) — Harvey
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Operations Manager](https://www.linkedin.com/jobs/view/4497571138/) — CVS Health
-- 📍 **Location:** San Rafael, CA
-- 💰 **Salary:** $21.90/hr - $35.90/hr
-- 🕒 **Posted:** 2026-12-04
-
-### [Project Coordinator, Hardware Partnerships](https://www.linkedin.com/jobs/view/4498860621/) — Gimlet Labs
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Implementation Business Analyst II](https://www.linkedin.com/jobs/view/4498851261/) — Axon
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [People Operations & Talent Acquisition Specialist](https://www.linkedin.com/jobs/view/4497716321/) — Prosum
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Sourcing Strategy & Process Program Manager](https://www.linkedin.com/jobs/view/4498864342/) — Everpure
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Program Operations Manager](https://www.linkedin.com/jobs/view/4498861390/) — Aeva
+### [AI E-Commerce Content & Customer Success Specialist](https://www.linkedin.com/jobs/view/4497741002/) — Jobot
 - 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05
 
-### [Operations Manager (Operations Manager II)](https://www.linkedin.com/jobs/view/4497269179/) — DHL Supply Chain
+### [Event Operations Manager](https://www.linkedin.com/jobs/view/4489317386/) — AMD
+- 📍 **Location:** Santa Clara, CA
+- 💰 **Salary:** $104,160.00/yr - $156,240.00/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4497723795/) — Jobot
+- 📍 **Location:** Walnut Creek, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Clinical Program Manager](https://www.linkedin.com/jobs/view/4398725622/) — Revolution Medicines
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-05
+
+### [Healthcare Operations Manager](https://www.linkedin.com/jobs/view/4491006864/) — DaVita Kidney Care
+- 📍 **Location:** Richmond, CA
+- 💰 **Salary:** $96,200.00/yr - $151,000.00/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [Staff Revenue Operations Manager, Sales Ops](https://www.linkedin.com/jobs/view/4472881586/) — EvenUp
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $144,024.00/yr - $194,633.00/yr
+- 🕒 **Posted:** 2026-12-05
+
+### [Business Operations Manager, Office of the CEO](https://www.linkedin.com/jobs/view/4465430107/) — Flexport
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Associate Manager, New Verticals - Grocery Merchant Strategy & Operations](https://www.linkedin.com/jobs/view/4472637222/) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Customer Experience](https://www.linkedin.com/jobs/view/4453855025/) — East West Bank
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior eDiscovery Project Manager](https://www.linkedin.com/jobs/view/4465094784/) — Jackson Lewis P.C.
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Technical Support Project Manager](https://www.linkedin.com/jobs/view/4472528549/) — Qualys
+- 📍 **Location:** Foster City, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Sr. Project Manager (Hourly role)](https://www.linkedin.com/jobs/view/4465364998/) — GFT
+- 📍 **Location:** Concord, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Sr. Project Manager](https://www.linkedin.com/jobs/view/4482896144/) — Arora Engineers
 - 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05
+
+### [Corporate Trainer, API Enablement](https://www.linkedin.com/jobs/view/4497322103/) — Trilyon, Inc.
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-05
+
+### [AI Enablement Manager](https://www.linkedin.com/jobs/view/4489828310/) — Patreon
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Lead Patient Access Representative](https://www.linkedin.com/jobs/view/4498870994/) — Stanford Medicine Children's Health
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Enterprise Account Manager](https://www.linkedin.com/jobs/view/4209345246/) — Adyen
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Strategy & Operations Lead - New Verticals Affordability](https://www.linkedin.com/jobs/view/4444176141/) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
+
+### [Senior Customer Success Architect (AI SDLC)](https://www.linkedin.com/jobs/view/4483110320/) — Atlassian
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-05
