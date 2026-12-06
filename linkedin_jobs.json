@@ -1,13 +1,13 @@
 {
-  "scraped_at": "2026-12-06 03:51 UTC",
-  "total": 3,
-  "new_count": 3,
+  "scraped_at": "2026-12-06 04:19 UTC",
+  "total": 2,
+  "new_count": 0,
   "jobs": [
     {
-      "company": "Applied Materials",
-      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496182229/",
+      "company": "Tesla",
+      "title": "Sr. Commuter Benefit Program Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498923804/",
       "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
@@ -24,54 +24,9 @@
       "feeds": [
         "general"
       ]
-    },
-    {
-      "company": "Tesla",
-      "title": "Sr. Commuter Benefit Program Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498923804/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Applied Materials",
-      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496182229/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tesla",
-      "title": "Program Manager, Digital Communication Lifecycle & Automation",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498944160/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tesla",
-      "title": "Sr. Commuter Benefit Program Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498923804/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
