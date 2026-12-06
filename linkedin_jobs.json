@@ -1,32 +1,127 @@
 {
-  "scraped_at": "2026-12-06 04:19 UTC",
-  "total": 2,
-  "new_count": 0,
+  "scraped_at": "2026-12-06 22:44 UTC",
+  "total": 5,
+  "new_count": 5,
   "jobs": [
     {
-      "company": "Tesla",
-      "title": "Sr. Commuter Benefit Program Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498923804/",
-      "date_posted": "2026-12-05",
+      "company": "QualityAI",
+      "title": "Senior Project Manager and Scrum Master, Endpoint and M365",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490030501/",
+      "date_posted": "2026-12-06",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Tesla",
-      "title": "Program Manager, Digital Communication Lifecycle & Automation",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498944160/",
-      "date_posted": "2026-12-05",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496420140/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496406789/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Actalent",
+      "title": "Project Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499202347/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "salary": "$55.00/hr - $62.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DLA Piper",
+      "title": "Case Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4438266537/",
+      "date_posted": "2026-12-06",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "QualityAI",
+      "title": "Senior Project Manager and Scrum Master, Endpoint and M365",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490030501/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496420140/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496406789/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Actalent",
+      "title": "Project Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499202347/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "salary": "$55.00/hr - $62.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DLA Piper",
+      "title": "Case Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4438266537/",
+      "date_posted": "2026-12-06",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
