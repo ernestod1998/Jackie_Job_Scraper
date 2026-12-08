@@ -1,41 +1,8 @@
 {
-  "scraped_at": "2026-12-08 04:57 UTC",
-  "total": 22,
-  "new_count": 22,
+  "scraped_at": "2026-12-08 05:27 UTC",
+  "total": 12,
+  "new_count": 2,
   "jobs": [
-    {
-      "company": "Stanford Health Care",
-      "title": "Senior Program Manager",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496834653/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CSBio",
-      "title": "Program Manager, Strategic Operations",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499490353/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Nabi",
-      "title": "Clinical Operations Associate",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496848293/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "Resource Label Group",
       "title": "Digital Printing Operations Manager",
@@ -70,6 +37,17 @@
       ]
     },
     {
+      "company": "California Academy of Sciences",
+      "title": "Program Manager, Registration and Aquarium Operations",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474870020/",
+      "date_posted": "2026-12-07",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "TikTok",
       "title": "Strategy & Operations Manager, Creator (Mandarin Speaking)",
       "location": "San Jose, CA",
@@ -87,6 +65,7 @@
       "url": "https://www.linkedin.com/jobs/view/4496833642/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
+      "salary": "$144,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -98,53 +77,6 @@
       "url": "https://www.linkedin.com/jobs/view/4496816922/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
-      "salary": "$70,000.00/yr - $85,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Renewyx",
-      "title": "Senior Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4482261118/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alta Planning + Design",
-      "title": "Planning Associate I-II (Project Manager)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489160536/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $140,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Senior Program Manager, Event Design",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499499586/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Renewyx",
-      "title": "Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4482520982/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -167,62 +99,18 @@
       "url": "https://www.linkedin.com/jobs/view/4492122310/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
+      "salary": "$40.00/hr - $50.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Saildrone",
-      "title": "Senior Program Manager, Defense",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496826856/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Strive Solutions",
-      "title": "Program Manager",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496817961/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Legal Operations Specialist",
+      "company": "Luster National",
+      "title": "Quality Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499499430/",
+      "url": "https://www.linkedin.com/jobs/view/4496853234/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Workday",
-      "title": "Senior Customer Success Manager",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496843201/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Canvas Medical",
-      "title": "Key Account Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496835878/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $125,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -239,10 +127,10 @@
       ]
     },
     {
-      "company": "Anthropic",
-      "title": "Partner Enablement Manager GSI",
+      "company": "Nabi",
+      "title": "Clinical Operations Associate",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499809071/",
+      "url": "https://www.linkedin.com/jobs/view/4496848293/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
       "feeds": [
@@ -252,32 +140,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Stanford Health Care",
-      "title": "Senior Program Manager",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496834653/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CSBio",
-      "title": "Program Manager, Strategic Operations",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499490353/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Nabi",
-      "title": "Clinical Operations Associate",
+      "company": "California Academy of Sciences",
+      "title": "Program Manager, Registration and Aquarium Operations",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496848293/",
+      "url": "https://www.linkedin.com/jobs/view/4474870020/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
       "feeds": [
@@ -285,212 +151,10 @@
       ]
     },
     {
-      "company": "Resource Label Group",
-      "title": "Digital Printing Operations Manager",
-      "location": "Newark, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499489630/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Strive Solutions",
-      "title": "Staffing Operations Manager",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496820937/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Strive Solutions",
-      "title": "Operations Manager",
-      "location": "Burlingame, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496832523/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TikTok",
-      "title": "Strategy & Operations Manager, Creator (Mandarin Speaking)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498679090/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Olive Asset Management",
-      "title": "Sr. Fund Accounting and Operations Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496833642/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "D&D Learning Spaces",
-      "title": "Operations Supervisor and Project Manager",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496816922/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$70,000.00/yr - $85,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Renewyx",
-      "title": "Senior Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4482261118/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alta Planning + Design",
-      "title": "Planning Associate I-II (Project Manager)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489160536/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $140,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Senior Program Manager, Event Design",
+      "company": "Luster National",
+      "title": "Quality Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499499586/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Renewyx",
-      "title": "Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4482520982/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "1X",
-      "title": "People Operations Coordinator",
-      "location": "San Carlos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497298640/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "LHH",
-      "title": "Human Resources Operations Specialist",
-      "location": "Richmond, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492122310/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Saildrone",
-      "title": "Senior Program Manager, Defense",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496826856/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Strive Solutions",
-      "title": "Program Manager",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496817961/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Legal Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499499430/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Workday",
-      "title": "Senior Customer Success Manager",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496843201/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Canvas Medical",
-      "title": "Key Account Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496835878/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "salary": "$100,000.00/yr - $125,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stanford Health Care",
-      "title": "Patient Access Representative I",
-      "location": "Emeryville, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496846066/",
-      "date_posted": "2026-12-07",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Partner Enablement Manager GSI",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499809071/",
+      "url": "https://www.linkedin.com/jobs/view/4496853234/",
       "date_posted": "2026-12-07",
       "ats": "LinkedIn",
       "feeds": [
