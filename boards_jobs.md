@@ -1,5 +1,5 @@
 # 🟪 ZipRecruiter + Google — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-08 04:56 UTC*
+*Last updated: 2026-12-09 01:46 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
