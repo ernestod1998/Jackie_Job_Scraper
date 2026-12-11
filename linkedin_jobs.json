@@ -1,171 +1,358 @@
 {
-  "scraped_at": "2026-12-10 06:13 UTC",
-  "total": 21,
-  "new_count": 21,
+  "scraped_at": "2026-12-11 08:01 UTC",
+  "total": 33,
+  "new_count": 32,
   "jobs": [
     {
-      "company": "Coherent Corp.",
-      "title": "Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500646416/",
-      "date_posted": "2026-12-09",
+      "company": "California Food Banks\u2122",
+      "title": "Program Coordinator",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501314176/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Finezi Inc.",
-      "title": "Project Manager",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499647408/",
-      "date_posted": "2026-12-09",
+      "company": "WorkGenius Group",
+      "title": "Scheduling Operations Coordinator",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500114025/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
-      "salary": "$50.00/hr - $60.00/hr",
+      "salary": "$37.94/hr - $39.96/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Embedding VC",
-      "title": "Project Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499655004/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Actalent",
+      "company": "TNDC",
       "title": "Assistant Project Manager",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500641643/",
-      "date_posted": "2026-12-09",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4499788885/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
-      "salary": "$135,000.00/yr - $155,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BioSpace",
+      "title": "Clinical Study Operations Associate II - Aesthetics Research Center",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501321230/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sanmina",
+      "title": "Program Manager*",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499791426/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InnVentures IVI LP",
+      "title": "Operations Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500112138/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "EMD Electronics",
+      "title": "Megasys Operations Manager",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500106287/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "Genentech",
-      "title": "Sr. Patient Experience Business Partner (Foundational Products/Influenza/CVRM)",
+      "title": "Operations Manager (Data, Digital, & Analytics)",
       "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500646334/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4501308499/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Develop Health",
-      "title": "Technical Customer Success Manager (Pharma & Life Science)",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500663317/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Piper Companies",
-      "title": "Senior Project Manager \u2013 Clinical Systems Implementation",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498348561/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EBR Systems, Inc.",
-      "title": "Field Training Manager (US)",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500643795/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cognizant",
-      "title": "Healthcare Operations Business Analyst - Claims (Remote)",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500641912/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abridge",
-      "title": "Eval + Data Operations Leadership, Human Data Manager",
+      "company": "University of California, San Francisco",
+      "title": "Operations Manager, CRS",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498356135/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4498838182/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
-      "salary": "$200,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Ode with Anthropic",
-      "title": "Revenue Operations Manager (SF)",
+      "company": "Pacific Clinics",
+      "title": "Clinical Program Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4473677485/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Tax Operations Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499117396/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "salary": "$149,000.00/yr - $211,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Code Metal",
+      "title": "Senior Product Operations Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500623835/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4491193019/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Computacenter",
-      "title": "Project Manager",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498352043/",
-      "date_posted": "2026-12-09",
+      "company": "Loro Piana",
+      "title": "Loro Piana, Operations Supervisor, Palo Alto",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4400459134/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Everpure",
-      "title": "Program Manager, Talent Management",
+      "company": "EMD Electronics",
+      "title": "Megasys Project Manager",
       "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498342845/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4499799374/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Asian Health Services",
-      "title": "Patient Services Representative (Cantonese)",
+      "company": "Droisys",
+      "title": "Hardware Project Manager",
+      "location": "Newark, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500108367/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sutter Health",
+      "title": "Project Manager, Operational Excellence IV - GSFEB",
+      "location": "Emeryville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499799537/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "Networking Supply Chain Business Systems Analyst/Project Manager",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500604075/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Facility Project Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499107858/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CareDx, Inc.",
+      "title": "Sr Specialty Oncology Sales Training Manager",
+      "location": "Brisbane, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501091762/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Apple",
+      "title": "US-Operations Lead",
+      "location": "Burlingame, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499799109/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fred Finch Youth & Family Services",
+      "title": "Bilingual Care Manager (Contra Costa County)",
       "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500641473/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4499111698/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Stripe",
-      "title": "Third Party Risk Program Manager",
+      "company": "Lam Research",
+      "title": "Sr. Dir, Escalation and Change Management",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500107257/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "title": "Manager, Strategic Enablement Leads",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500479700/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4499793883/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "salary": "$221,000.00/yr - $245,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Workday",
+      "title": "Senior Customer Success Manager",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499101818/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rippling",
+      "title": "Senior Customer Success Manager, Key Accounts",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501083052/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Technical Customer Success Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501315796/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mapistry",
+      "title": "Technical Account Manager",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501316314/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Securitas Security Services USA, Inc.",
+      "title": "Assistant Account Manager",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474059716/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "title": "Strategic Enablement Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499797798/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Advantage Surgical and Wound Care",
+      "title": "Regional Sales and Account Manager - Northern CA",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500101312/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jobsought",
+      "title": "Compensation Business Analyst",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501321121/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nelson Connects",
+      "title": "Keynote Content Operations Manager (Contract)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501313485/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -176,63 +363,7 @@
       "title": "Department Manager, People Operations",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4498384008/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Metriport",
-      "title": "Technical Account Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4488431039/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $190,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TSMC",
-      "title": "Account Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500664135/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BioSpace",
-      "title": "Technical Accounting Operations Manager",
-      "location": "San Rafael, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500653379/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Brex",
-      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500659247/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BioSpace",
-      "title": "(CW) Instructional Designer (Contract)",
-      "location": "San Rafael, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500654366/",
-      "date_posted": "2026-12-09",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -241,235 +372,355 @@
   ],
   "new_jobs": [
     {
-      "company": "Coherent Corp.",
-      "title": "Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500646416/",
-      "date_posted": "2026-12-09",
+      "company": "California Food Banks\u2122",
+      "title": "Program Coordinator",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501314176/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Finezi Inc.",
-      "title": "Project Manager",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499647408/",
-      "date_posted": "2026-12-09",
+      "company": "WorkGenius Group",
+      "title": "Scheduling Operations Coordinator",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500114025/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
-      "salary": "$50.00/hr - $60.00/hr",
+      "salary": "$37.94/hr - $39.96/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Embedding VC",
-      "title": "Project Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499655004/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Actalent",
+      "company": "TNDC",
       "title": "Assistant Project Manager",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500641643/",
-      "date_posted": "2026-12-09",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4499788885/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
-      "salary": "$135,000.00/yr - $155,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BioSpace",
+      "title": "Clinical Study Operations Associate II - Aesthetics Research Center",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501321230/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sanmina",
+      "title": "Program Manager*",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499791426/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "InnVentures IVI LP",
+      "title": "Operations Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500112138/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "EMD Electronics",
+      "title": "Megasys Operations Manager",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500106287/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "Genentech",
-      "title": "Sr. Patient Experience Business Partner (Foundational Products/Influenza/CVRM)",
+      "title": "Operations Manager (Data, Digital, & Analytics)",
       "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500646334/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4501308499/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Develop Health",
-      "title": "Technical Customer Success Manager (Pharma & Life Science)",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500663317/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Piper Companies",
-      "title": "Senior Project Manager \u2013 Clinical Systems Implementation",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498348561/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EBR Systems, Inc.",
-      "title": "Field Training Manager (US)",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500643795/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cognizant",
-      "title": "Healthcare Operations Business Analyst - Claims (Remote)",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500641912/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abridge",
-      "title": "Eval + Data Operations Leadership, Human Data Manager",
+      "company": "University of California, San Francisco",
+      "title": "Operations Manager, CRS",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498356135/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "salary": "$200,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ode with Anthropic",
-      "title": "Revenue Operations Manager (SF)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500623835/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4498838182/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Computacenter",
-      "title": "Project Manager",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498352043/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Everpure",
-      "title": "Program Manager, Talent Management",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498342845/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Asian Health Services",
-      "title": "Patient Services Representative (Cantonese)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500641473/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Third Party Risk Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500479700/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "REI",
-      "title": "Department Manager, People Operations",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498384008/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Metriport",
-      "title": "Technical Account Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4488431039/",
-      "date_posted": "2026-12-09",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $190,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TSMC",
-      "title": "Account Manager",
+      "company": "Pacific Clinics",
+      "title": "Clinical Program Manager",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500664135/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4473677485/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "BioSpace",
-      "title": "Technical Accounting Operations Manager",
-      "location": "San Rafael, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500653379/",
-      "date_posted": "2026-12-09",
+      "company": "Meta",
+      "title": "Tax Operations Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499117396/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
+      "salary": "$149,000.00/yr - $211,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Brex",
-      "title": "Staff Product Manager, Growth (Onboarding & Credit)",
+      "company": "Code Metal",
+      "title": "Senior Product Operations Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500659247/",
-      "date_posted": "2026-12-09",
+      "url": "https://www.linkedin.com/jobs/view/4491193019/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "BioSpace",
-      "title": "(CW) Instructional Designer (Contract)",
-      "location": "San Rafael, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500654366/",
-      "date_posted": "2026-12-09",
+      "company": "Loro Piana",
+      "title": "Loro Piana, Operations Supervisor, Palo Alto",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4400459134/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "EMD Electronics",
+      "title": "Megasys Project Manager",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499799374/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Droisys",
+      "title": "Hardware Project Manager",
+      "location": "Newark, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500108367/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sutter Health",
+      "title": "Project Manager, Operational Excellence IV - GSFEB",
+      "location": "Emeryville, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499799537/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "Networking Supply Chain Business Systems Analyst/Project Manager",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500604075/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Facility Project Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499107858/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CareDx, Inc.",
+      "title": "Sr Specialty Oncology Sales Training Manager",
+      "location": "Brisbane, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501091762/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Apple",
+      "title": "US-Operations Lead",
+      "location": "Burlingame, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499799109/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fred Finch Youth & Family Services",
+      "title": "Bilingual Care Manager (Contra Costa County)",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499111698/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lam Research",
+      "title": "Sr. Dir, Escalation and Change Management",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500107257/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "title": "Manager, Strategic Enablement Leads",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499793883/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "salary": "$221,000.00/yr - $245,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Workday",
+      "title": "Senior Customer Success Manager",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499101818/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rippling",
+      "title": "Senior Customer Success Manager, Key Accounts",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501083052/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Technical Customer Success Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501315796/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mapistry",
+      "title": "Technical Account Manager",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501316314/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Securitas Security Services USA, Inc.",
+      "title": "Assistant Account Manager",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474059716/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "OpenAI",
+      "title": "Strategic Enablement Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499797798/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Advantage Surgical and Wound Care",
+      "title": "Regional Sales and Account Manager - Northern CA",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500101312/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jobsought",
+      "title": "Compensation Business Analyst",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501321121/",
+      "date_posted": "2026-12-11",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nelson Connects",
+      "title": "Keynote Content Operations Manager (Contract)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501313485/",
+      "date_posted": "2026-12-11",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -481,7 +732,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 0,
+    "location": 1,
     "stale": 0
   }
 }

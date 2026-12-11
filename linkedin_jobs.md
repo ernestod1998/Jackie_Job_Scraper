@@ -1,92 +1,135 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-10 06:13 UTC*
+*Last updated: 2026-12-11 08:01 UTC*
 
-**21 new role(s)** since last run · 21 total in last 4h
+**32 new role(s)** since last run · 33 total in last 4h
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4500646416/) — Coherent Corp.
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-09
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4499647408/) — Finezi Inc.
-- 📍 **Location:** Pleasanton, CA
-- 💰 **Salary:** $50.00/hr - $60.00/hr
-- 🕒 **Posted:** 2026-12-09
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4499655004/) — Embedding VC
-- 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4500641643/) — Actalent
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $135,000.00/yr - $155,000.00/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Sr. Patient Experience Business Partner (Foundational Products/Influenza/CVRM)](https://www.linkedin.com/jobs/view/4500646334/) — Genentech
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Technical Customer Success Manager (Pharma & Life Science)](https://www.linkedin.com/jobs/view/4500663317/) — Develop Health
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Project Manager – Clinical Systems Implementation](https://www.linkedin.com/jobs/view/4498348561/) — Piper Companies
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Field Training Manager (US)](https://www.linkedin.com/jobs/view/4500643795/) — EBR Systems, Inc.
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Healthcare Operations Business Analyst - Claims (Remote)](https://www.linkedin.com/jobs/view/4500641912/) — Cognizant
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Eval + Data Operations Leadership, Human Data Manager](https://www.linkedin.com/jobs/view/4498356135/) — Abridge
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $200,000.00/yr - $250,000.00/yr
-- 🕒 **Posted:** 2026-12-09
-
-### [Revenue Operations Manager (SF)](https://www.linkedin.com/jobs/view/4500623835/) — Ode with Anthropic
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4498352043/) — Computacenter
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Program Manager, Talent Management](https://www.linkedin.com/jobs/view/4498342845/) — Everpure
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Patient Services Representative (Cantonese)](https://www.linkedin.com/jobs/view/4500641473/) — Asian Health Services
+### [Program Coordinator](https://www.linkedin.com/jobs/view/4501314176/) — California Food Banks™
 - 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-11
 
-### [Third Party Risk Program Manager](https://www.linkedin.com/jobs/view/4500479700/) — Stripe
+### [Scheduling Operations Coordinator](https://www.linkedin.com/jobs/view/4500114025/) — WorkGenius Group
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
+- 💰 **Salary:** $37.94/hr - $39.96/hr
+- 🕒 **Posted:** 2026-12-11
 
-### [Department Manager, People Operations](https://www.linkedin.com/jobs/view/4498384008/) — REI
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Technical Account Manager](https://www.linkedin.com/jobs/view/4488431039/) — Metriport
+### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4499788885/) — TNDC
 - 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $160,000.00/yr - $190,000.00/yr
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-11
 
-### [Account Manager](https://www.linkedin.com/jobs/view/4500664135/) — TSMC
+### [Clinical Study Operations Associate II - Aesthetics Research Center](https://www.linkedin.com/jobs/view/4501321230/) — BioSpace
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Program Manager*](https://www.linkedin.com/jobs/view/4499791426/) — Sanmina
 - 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-11
 
-### [Technical Accounting Operations Manager](https://www.linkedin.com/jobs/view/4500653379/) — BioSpace
-- 📍 **Location:** San Rafael, CA
-- 🕒 **Posted:** 2026-12-09
+### [Operations Manager](https://www.linkedin.com/jobs/view/4500112138/) — InnVentures IVI LP
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-11
 
-### [Staff Product Manager, Growth (Onboarding & Credit)](https://www.linkedin.com/jobs/view/4500659247/) — Brex
+### [Megasys Operations Manager](https://www.linkedin.com/jobs/view/4500106287/) — EMD Electronics
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Operations Manager (Data, Digital, & Analytics)](https://www.linkedin.com/jobs/view/4501308499/) — Genentech
+- 📍 **Location:** South San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Operations Manager, CRS](https://www.linkedin.com/jobs/view/4498838182/) — University of California, San Francisco
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-09
+- 🕒 **Posted:** 2026-12-11
 
-### [(CW) Instructional Designer (Contract)](https://www.linkedin.com/jobs/view/4500654366/) — BioSpace
-- 📍 **Location:** San Rafael, CA
-- 🕒 **Posted:** 2026-12-09
+### [Clinical Program Manager](https://www.linkedin.com/jobs/view/4473677485/) — Pacific Clinics
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Tax Operations Manager](https://www.linkedin.com/jobs/view/4499117396/) — Meta
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $149,000.00/yr - $211,000.00/yr
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Product Operations Manager](https://www.linkedin.com/jobs/view/4491193019/) — Code Metal
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Loro Piana, Operations Supervisor, Palo Alto](https://www.linkedin.com/jobs/view/4400459134/) — Loro Piana
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Megasys Project Manager](https://www.linkedin.com/jobs/view/4499799374/) — EMD Electronics
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Hardware Project Manager](https://www.linkedin.com/jobs/view/4500108367/) — Droisys
+- 📍 **Location:** Newark, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Project Manager, Operational Excellence IV - GSFEB](https://www.linkedin.com/jobs/view/4499799537/) — Sutter Health
+- 📍 **Location:** Emeryville, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Networking Supply Chain Business Systems Analyst/Project Manager](https://www.linkedin.com/jobs/view/4500604075/) — Hewlett Packard Enterprise
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Facility Project Manager](https://www.linkedin.com/jobs/view/4499107858/) — Meta
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Sr Specialty Oncology Sales Training Manager](https://www.linkedin.com/jobs/view/4501091762/) — CareDx, Inc.
+- 📍 **Location:** Brisbane, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [US-Operations Lead](https://www.linkedin.com/jobs/view/4499799109/) — Apple
+- 📍 **Location:** Burlingame, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Bilingual Care Manager (Contra Costa County)](https://www.linkedin.com/jobs/view/4499111698/) — Fred Finch Youth & Family Services
+- 📍 **Location:** Oakland, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Sr. Dir, Escalation and Change Management](https://www.linkedin.com/jobs/view/4500107257/) — Lam Research
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Manager, Strategic Enablement Leads](https://www.linkedin.com/jobs/view/4499793883/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $221,000.00/yr - $245,000.00/yr
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Customer Success Manager](https://www.linkedin.com/jobs/view/4499101818/) — Workday
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Customer Success Manager, Key Accounts](https://www.linkedin.com/jobs/view/4501083052/) — Rippling
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Technical Customer Success Manager](https://www.linkedin.com/jobs/view/4501315796/) — Embedding VC
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Technical Account Manager](https://www.linkedin.com/jobs/view/4501316314/) — Mapistry
+- 📍 **Location:** Berkeley, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Assistant Account Manager](https://www.linkedin.com/jobs/view/4474059716/) — Securitas Security Services USA, Inc.
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Strategic Enablement Lead](https://www.linkedin.com/jobs/view/4499797798/) — OpenAI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Regional Sales and Account Manager - Northern CA](https://www.linkedin.com/jobs/view/4500101312/) — Advantage Surgical and Wound Care
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Compensation Business Analyst](https://www.linkedin.com/jobs/view/4501321121/) — Jobsought
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-11
+
+### [Keynote Content Operations Manager (Contract)](https://www.linkedin.com/jobs/view/4501313485/) — Nelson Connects
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-11
