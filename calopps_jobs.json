@@ -1,15 +1,15 @@
 {
-  "scraped_at": "2026-12-10 07:00 UTC",
+  "scraped_at": "2026-12-11 08:36 UTC",
   "total": 8,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
     {
       "company": "South San Francisco",
-      "title": "Program Manager",
+      "title": "Recreation & Community Services Program Coordinator",
       "location": "San Francisco/Peninsula",
-      "url": "https://www.calopps.org/south-san-francisco/job-20793345",
+      "url": "https://www.calopps.org/south-san-francisco/job-20796086",
       "date_posted": "",
-      "salary": "$153,296.00-$186,347.00 Annually",
+      "salary": "$41.17-$50.04 Hourly",
       "ats": "CalOpps",
       "feeds": [
         "general"
@@ -100,7 +100,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "South San Francisco",
+      "title": "Recreation & Community Services Program Coordinator",
+      "location": "San Francisco/Peninsula",
+      "url": "https://www.calopps.org/south-san-francisco/job-20796086",
+      "date_posted": "",
+      "salary": "$41.17-$50.04 Hourly",
+      "ats": "CalOpps",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
