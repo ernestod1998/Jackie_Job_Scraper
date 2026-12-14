@@ -1,5 +1,5 @@
 # 🏛 CalCareers — California State Roles
-*Last updated: 2026-12-13 07:06 UTC*
+*Last updated: 2026-12-14 07:13 UTC*
 
 **0 new role(s)** since last run · 1 total in current CalCareers postings
 
