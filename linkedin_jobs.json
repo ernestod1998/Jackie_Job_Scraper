@@ -1,114 +1,171 @@
 {
-  "scraped_at": "2026-12-13 06:22 UTC",
-  "total": 10,
-  "new_count": 10,
+  "scraped_at": "2026-12-14 06:19 UTC",
+  "total": 15,
+  "new_count": 15,
   "jobs": [
     {
-      "company": "Foster + Partners",
+      "company": "SoTalent",
+      "title": "Program Manager",
+      "location": "Concord, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499950128/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Senior Project Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500960242/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Progress Public Affairs",
       "title": "Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4477703642/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Senior Capital Project Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500594841/",
-      "date_posted": "2026-12-12",
+      "url": "https://www.linkedin.com/jobs/view/4500941729/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "RGP",
-      "title": "Finance Transformation Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4460774849/",
-      "date_posted": "2026-12-12",
+      "company": "Insight Global",
+      "title": "Concrete Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4500939281/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$140,000.00/yr - $170,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PTR Global",
+      "title": "Business Analyst III",
+      "location": "Cupertino, CA",
+      "url": "https://www.linkedin.com/jobs/view/4475599919/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "NVIDIA",
-      "title": "Lab Planning and Infrastructure Program Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500908522/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Enterprise Data Protection Program Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499590466/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "LiveX AI",
-      "title": "Technical Customer Success Manager",
+      "company": "Siemens Healthineers",
+      "title": "Clinical Training Specialist - San Francisco/Bay Area",
       "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501751600/",
-      "date_posted": "2026-12-12",
+      "url": "https://www.linkedin.com/jobs/view/4499931638/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "OmniOn Power",
-      "title": "Global Account Manager",
-      "location": "Milpitas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4442891143/",
-      "date_posted": "2026-12-12",
+      "company": "Uber Advertising",
+      "title": "Senior Associate, Global Ads Commercial Enablement",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501926234/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TikTok",
-      "title": "US Immigration and Operations Specialist, AMS (San Jose)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500599434/",
-      "date_posted": "2026-12-12",
+      "company": "RediRecruit Talent Partners",
+      "title": "Patient Support Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499934084/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Honey Homes",
-      "title": "Talent Strategy & Operations Associate",
+      "company": "Insight Global",
+      "title": "Remote Call Center Representative",
+      "location": "Hayward, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500939560/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$20.00/hr - $28.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "EquipmentShare",
+      "title": "Territory Account Manager",
+      "location": "Newark, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501914300/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chabot-Las Positas Community College District",
+      "title": "Case Manager",
+      "location": "Dublin, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501924037/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$74,195.00/yr - $77,959.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Program Manager, Journey & Value Governa",
       "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501741967/",
-      "date_posted": "2026-12-12",
+      "url": "https://www.linkedin.com/jobs/view/4500941915/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499901085/",
-      "date_posted": "2026-12-12",
+      "company": "PG&E, LLC",
+      "title": "Program Manager, Expert",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500945815/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Program Manager, Expert",
+      "location": "San Ramon, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500965052/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Expert PMO Program Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500958461/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -117,111 +174,168 @@
   ],
   "new_jobs": [
     {
-      "company": "Foster + Partners",
+      "company": "SoTalent",
+      "title": "Program Manager",
+      "location": "Concord, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499950128/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Senior Project Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500960242/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Progress Public Affairs",
       "title": "Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4477703642/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Senior Capital Project Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500594841/",
-      "date_posted": "2026-12-12",
+      "url": "https://www.linkedin.com/jobs/view/4500941729/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "RGP",
-      "title": "Finance Transformation Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4460774849/",
-      "date_posted": "2026-12-12",
+      "company": "Insight Global",
+      "title": "Concrete Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4500939281/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$140,000.00/yr - $170,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PTR Global",
+      "title": "Business Analyst III",
+      "location": "Cupertino, CA",
+      "url": "https://www.linkedin.com/jobs/view/4475599919/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "NVIDIA",
-      "title": "Lab Planning and Infrastructure Program Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500908522/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Enterprise Data Protection Program Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499590466/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "LiveX AI",
-      "title": "Technical Customer Success Manager",
+      "company": "Siemens Healthineers",
+      "title": "Clinical Training Specialist - San Francisco/Bay Area",
       "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501751600/",
-      "date_posted": "2026-12-12",
+      "url": "https://www.linkedin.com/jobs/view/4499931638/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "OmniOn Power",
-      "title": "Global Account Manager",
-      "location": "Milpitas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4442891143/",
-      "date_posted": "2026-12-12",
+      "company": "Uber Advertising",
+      "title": "Senior Associate, Global Ads Commercial Enablement",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501926234/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TikTok",
-      "title": "US Immigration and Operations Specialist, AMS (San Jose)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500599434/",
-      "date_posted": "2026-12-12",
+      "company": "RediRecruit Talent Partners",
+      "title": "Patient Support Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499934084/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Honey Homes",
-      "title": "Talent Strategy & Operations Associate",
+      "company": "Insight Global",
+      "title": "Remote Call Center Representative",
+      "location": "Hayward, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500939560/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$20.00/hr - $28.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "EquipmentShare",
+      "title": "Territory Account Manager",
+      "location": "Newark, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501914300/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chabot-Las Positas Community College District",
+      "title": "Case Manager",
+      "location": "Dublin, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501924037/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "salary": "$74,195.00/yr - $77,959.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Program Manager, Journey & Value Governa",
       "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501741967/",
-      "date_posted": "2026-12-12",
+      "url": "https://www.linkedin.com/jobs/view/4500941915/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Business Operations & Strategy Project Manager, New College Grad (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499901085/",
-      "date_posted": "2026-12-12",
+      "company": "PG&E, LLC",
+      "title": "Program Manager, Expert",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500945815/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Program Manager, Expert",
+      "location": "San Ramon, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500965052/",
+      "date_posted": "2026-12-13",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PG&E, LLC",
+      "title": "Expert PMO Program Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500958461/",
+      "date_posted": "2026-12-13",
       "ats": "LinkedIn",
       "feeds": [
         "general"
