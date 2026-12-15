@@ -1,67 +1,121 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-14 06:19 UTC*
+*Last updated: 2026-12-15 12:35 UTC*
 
-**15 new role(s)** since last run · 15 total in last 4h
+**29 new role(s)** since last run · 29 total in last 4h
 
-### [Program Manager](https://www.linkedin.com/jobs/view/4499950128/) — SoTalent
-- 📍 **Location:** Concord, CA
-- 🕒 **Posted:** 2026-12-13
-
-### [Senior Project Manager](https://www.linkedin.com/jobs/view/4500960242/) — PG&E, LLC
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-13
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4500941729/) — Progress Public Affairs
+### [Program Manager, NCQA](https://www.linkedin.com/jobs/view/4451003707/) — San Francisco Health Plan
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-13
+- 🕒 **Posted:** 2026-12-15
 
-### [Concrete Project Manager](https://www.linkedin.com/jobs/view/4500939281/) — Insight Global
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $140,000.00/yr - $170,000.00/yr
-- 🕒 **Posted:** 2026-12-13
+### [Project Manager - Program Lead & Performance Improvement](https://www.linkedin.com/jobs/view/4501489029/) — Kaiser Permanente
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Business Analyst III](https://www.linkedin.com/jobs/view/4475599919/) — PTR Global
-- 📍 **Location:** Cupertino, CA
-- 🕒 **Posted:** 2026-12-13
-
-### [Clinical Training Specialist - San Francisco/Bay Area](https://www.linkedin.com/jobs/view/4499931638/) — Siemens Healthineers
+### [Data Center Operations Manager (Site, Facility Operations)](https://www.linkedin.com/jobs/view/4464569469/) — Crux AI
 - 📍 **Location:** Palo Alto, CA
-- 🕒 **Posted:** 2026-12-13
+- 🕒 **Posted:** 2026-12-15
 
-### [Senior Associate, Global Ads Commercial Enablement](https://www.linkedin.com/jobs/view/4501926234/) — Uber Advertising
+### [Senior Business Operations Manager](https://www.linkedin.com/jobs/view/4502648699/) — Intuit
+- 📍 **Location:** Mountain View, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Strategic Operations Manager, Mobility Operations](https://www.linkedin.com/jobs/view/4493966849/) — Uber
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-13
+- 🕒 **Posted:** 2026-12-15
 
-### [Patient Support Manager](https://www.linkedin.com/jobs/view/4499934084/) — RediRecruit Talent Partners
+### [Sr. Facility Project Manager](https://www.linkedin.com/jobs/view/4478748602/) — Supermicro
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Facility Project Manager](https://www.linkedin.com/jobs/view/4478745730/) — Supermicro
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Sr Project Manager - Store Development Services](https://www.linkedin.com/jobs/view/4493940659/) — Grocery Outlet
+- 📍 **Location:** Emeryville, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [NPI Materials Program Manager 3](https://www.linkedin.com/jobs/view/4468445524/) — Lam Research
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Program Manager, Compute Delivery](https://www.linkedin.com/jobs/view/4494060944/) — Together AI
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-13
+- 🕒 **Posted:** 2026-12-15
 
-### [Remote Call Center Representative](https://www.linkedin.com/jobs/view/4500939560/) — Insight Global
-- 📍 **Location:** Hayward, CA
-- 💰 **Salary:** $20.00/hr - $28.00/hr
-- 🕒 **Posted:** 2026-12-13
+### [Revenue Onboarding Operations Specialist](https://www.linkedin.com/jobs/view/4493667743/) — Atlassian
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Territory Account Manager](https://www.linkedin.com/jobs/view/4501914300/) — EquipmentShare
-- 📍 **Location:** Newark, CA
-- 🕒 **Posted:** 2026-12-13
+### [Technical Infrastructure Program Manager (TIPM), Investigations, Global Building Design Risk and Recover (GBDR), Disaster Recovery and Investigations](https://www.linkedin.com/jobs/view/4502653718/) — Amazon
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Case Manager](https://www.linkedin.com/jobs/view/4501924037/) — Chabot-Las Positas Community College District
+### [Senior NPI Program Manager](https://www.linkedin.com/jobs/view/4502654252/) — Mytra
+- 📍 **Location:** Brisbane, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Sr. Program Manager, Content Partnerships](https://www.linkedin.com/jobs/view/4423037375/) — Roku
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Supply Chain Program Manager](https://www.linkedin.com/jobs/view/4478709701/) — Hyve Solutions
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Copy of Associate Manager, Customer Success](https://www.linkedin.com/jobs/view/4500398599/) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Copy of Senior Customer Success Manager](https://www.linkedin.com/jobs/view/4500392902/) — DoorDash
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Enterprise Account Manager](https://www.linkedin.com/jobs/view/4485760669/) — Kastle
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Technical Account Manager](https://www.linkedin.com/jobs/view/4493900285/) — Snowflake
 - 📍 **Location:** Dublin, CA
-- 💰 **Salary:** $74,195.00/yr - $77,959.00/yr
-- 🕒 **Posted:** 2026-12-13
+- 🕒 **Posted:** 2026-12-15
 
-### [Program Manager, Journey & Value Governa](https://www.linkedin.com/jobs/view/4500941915/) — PG&E, LLC
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-13
+### [Technical Account Manager](https://www.linkedin.com/jobs/view/4493903215/) — Snowflake
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $152,000.00/yr - $199,500.00/yr
+- 🕒 **Posted:** 2026-12-15
 
-### [Program Manager, Expert](https://www.linkedin.com/jobs/view/4500945815/) — PG&E, LLC
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-13
+### [HR Generalist](https://www.linkedin.com/jobs/view/4478919571/) — Woven by Toyota
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Program Manager, Expert](https://www.linkedin.com/jobs/view/4500965052/) — PG&E, LLC
-- 📍 **Location:** San Ramon, CA
-- 🕒 **Posted:** 2026-12-13
+### [Bilingual (English-Spanish) Senior HR Generalist](https://www.linkedin.com/jobs/view/4501464780/) — Behavior Treatment & Analysis
+- 📍 **Location:** Walnut Creek, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Expert PMO Program Manager](https://www.linkedin.com/jobs/view/4500958461/) — PG&E, LLC
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-13
+### [People Partner](https://www.linkedin.com/jobs/view/4451027161/) — Uber
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [People Partner](https://www.linkedin.com/jobs/view/4484636209/) — Robinhood
+- 📍 **Location:** Menlo Park, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Senior Consultant, Human Capital Workforce Management](https://www.linkedin.com/jobs/view/4493988569/) — Alvarez & Marsal
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Operations Coordinator](https://www.linkedin.com/jobs/view/4502606929/) — University of California, San Francisco
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Platform Operation Specialist, Trust & Safety](https://www.linkedin.com/jobs/view/4501470195/) — TikTok
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Program Manager, Capacity Planning](https://www.linkedin.com/jobs/view/4501465398/) — Together AI
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
+
+### [Product Operations Coordinator](https://www.linkedin.com/jobs/view/4501425391/) — LBAI Technology
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-15
