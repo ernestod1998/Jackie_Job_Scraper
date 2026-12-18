@@ -1,239 +1,300 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-18 08:41 UTC*
+*Last updated: 2026-12-18 20:45 UTC*
 
-**49 new role(s)** since last run · 143 total in last 24h
+**62 new role(s)** since last run · 141 total in last 24h
 
-### [Patient Services Representative II, Limited Term Endocrinology](https://www.indeed.com/viewjob?jk=06b94214aae70dd2) — Sutter Health
-- 📍 **Location:** Burlingame, CA, USA
-- 💰 **Salary:** $32.16–$45.02/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager, Home Health & Hospice](https://www.indeed.com/viewjob?jk=47fb73319c9bdd06) — Sutter Health
-- 📍 **Location:** Concord, CA, USA
-- 💰 **Salary:** $149k–$223k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Staff IT Program Manager](https://www.indeed.com/viewjob?jk=6d73121fda904e1e) — oura
+### [Program Coordinator](https://www.indeed.com/viewjob?jk=95efe015695762a1) — UC Law SF
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $179k–$210k/yr
+- 💰 **Salary:** $14k–$16k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Patient Services Representative II- Limited Term/ Neurology](https://www.indeed.com/viewjob?jk=c4fa34d78a8d821e) — Sutter Health
-- 📍 **Location:** Mountain View, CA, USA
-- 💰 **Salary:** $32.16–$45.02/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Incentive Operations Manager](https://www.indeed.com/viewjob?jk=5799733c8c9cca60) — Anthropic
+### [Client Operations Manager II](https://www.indeed.com/viewjob?jk=6e6e6cfb857e81ab) — Crafty
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $210k–$270k/yr
+- 💰 **Salary:** $145k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Pharmacy Operations Manager](https://www.indeed.com/viewjob?jk=a61450cdd91779b0) — Walgreens
-- 📍 **Location:** Burlingame, CA, USA
-- 💰 **Salary:** $22.50–$35.75/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager, Advisory](https://www.indeed.com/viewjob?jk=3cb426b01af49f48) — Climate Lead
+### [Rooms Operations Manager](https://www.indeed.com/viewjob?jk=9eb404a02720f5ad) — Marriott International
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $116k–$129k/yr
+- 💰 **Salary:** $36.06–$43.27/hr
 - 🕒 **Posted:** 2026-12-18
 
-### [Service Strategy and Operations Lead](https://www.indeed.com/viewjob?jk=1b959141b0ca311b) — Meta
-- 📍 **Location:** Menlo Park, CA, USA
-- 💰 **Salary:** $160k–$223k/yr
+### [Operations Manager](https://www.indeed.com/viewjob?jk=f67a00f5474de1ce) — via
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $80k–$95k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager, Architecture (Palo Alto)](https://www.indeed.com/viewjob?jk=e2675752329dde10) — SpaceX
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $115k–$165k/yr
+### [Operations Manager](https://www.indeed.com/viewjob?jk=5f6ac8274931d804) — SavATree
+- 📍 **Location:** Redwood City, CA, USA
 - 🕒 **Posted:** 2026-12-18
 
-### [Permits Specialist/Project Manager](https://www.indeed.com/viewjob?jk=17e3f3cb7659c5cf) — Arrow Sign Company
-- 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $25–$35/hr
+### [Operations Manager-CA](https://www.indeed.com/viewjob?jk=ec28dacde70c2bc3) — CVS Health
+- 📍 **Location:** San Mateo, CA, USA
+- 💰 **Salary:** $23.60–$37.60/hr
 - 🕒 **Posted:** 2026-12-18
 
-### [Lead Program Manager](https://www.indeed.com/viewjob?jk=a0a3fda9cb742f69) — Coherent Corp.
-- 📍 **Location:** Fremont, CA, USA
+### [IT Portfolio Manager, Strategy & Operations - Hybrid](https://www.indeed.com/viewjob?jk=efeb319ef503b3b3) — Releady
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $70–$75/hr
 - 🕒 **Posted:** 2026-12-18
 
-### [Lead Patient Care Coordinator](https://www.indeed.com/viewjob?jk=fb5a7ff479ae60d2) — FORM DENTAL STUDIO
-- 📍 **Location:** Walnut Creek, CA, USA
-- 💰 **Salary:** $30–$37/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Design Project Coordinator](https://www.indeed.com/viewjob?jk=fd4c99b6727a78a5) — Lawrence Livermore National Laboratory
-- 📍 **Location:** Livermore, CA, USA
-- 🕒 **Posted:** 2026-12-18
-
-### [Kids Care Coordinator - South Hills Campus](https://www.indeed.com/viewjob?jk=b5c97c694ad736a0) — WestGate Church
+### [Operations NPI Program Manager](https://www.indeed.com/viewjob?jk=bc652582ec9a0e86) — NetApp
 - 📍 **Location:** San Jose, CA, USA
-- 💰 **Salary:** $23–$26/hr
+- 💰 **Salary:** $129k–$192k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [CALL CENTER REPRESENTATIVE I](https://www.indeed.com/viewjob?jk=91300d4c9a29e59c) — North East Medical Services
-- 📍 **Location:** Daly City, CA, USA
-- 💰 **Salary:** $30–$31.40/hr
+### [Office Operations Manager](https://www.indeed.com/viewjob?jk=7807d808bf09a271) — ALIGCUS Inc
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $70k–$90k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Program Manager, Security GRC](https://www.indeed.com/viewjob?jk=edc08d9cdda0c43d) — Anthropic
+### [Service Operations Manager, Emerging Product](https://www.indeed.com/viewjob?jk=4b6b8ec38bbda9b4) — TikTok USDS JV
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $108k–$209k/yr
+- 🕒 **Posted:** 2026-12-17
+
+### [Global Program Leader, Earner Access CX](https://www.indeed.com/viewjob?jk=8f30fe01c150a08f) — Uber
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $255k–$270k/yr
+- 💰 **Salary:** $146k–$180k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Program Manager III, Environmental Health and Safety, Technical Infrastructure](https://www.indeed.com/viewjob?jk=82c019e1ace31a46) — Google
+### [Program Manager, Regulatory PMO](https://www.indeed.com/viewjob?jk=9654403f66b5a021) — Google
+- 📍 **Location:** Mountain View, CA, USA
+- 💰 **Salary:** $136k–$196k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Integrated Program Manager- Places PMO](https://www.indeed.com/viewjob?jk=8004099726518f48) — Apple
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $156k–$234k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager III, Enterprise Infrastructure Delivery, AI and Infrastructure](https://www.indeed.com/viewjob?jk=41ee78cce8269d23) — Google
 - 📍 **Location:** Sunnyvale, CA, USA
 - 💰 **Salary:** $159k–$230k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [ABA Program Manager - Alameda County](https://www.indeed.com/viewjob?jk=7ee0aebb41971a02) — Bright Bay Care Inc
-- 📍 **Location:** Hayward, CA, USA
-- 💰 **Salary:** $28–$36/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Account Manager, Financial Services](https://www.indeed.com/viewjob?jk=a4ebf908e9b1bb15) — Google
+### [Implementation Manager](https://www.indeed.com/viewjob?jk=0d07dfbdfd4fcaa9) — stuut
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $108k–$154k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Senior Customer Marketing Manager, Federal Care Delivery](https://www.indeed.com/viewjob?jk=047ab64a00e29840) — Genentech
+### [Project Manager, IT & Client Onboarding](https://www.indeed.com/viewjob?jk=7907068936aae39e) — North Bay Distribution, Inc
+- 📍 **Location:** Vacaville, CA, USA
+- 💰 **Salary:** $105k–$125k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Project Manager/Estimator](https://www.indeed.com/viewjob?jk=6d6c12e5fdd0372f) — Gallaherco
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $100k–$150k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Coordinator](https://www.indeed.com/viewjob?jk=77a6f4770a3d39b6) — Milestone Technologies
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $30–$35/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Account Manager](https://www.indeed.com/viewjob?jk=bb9a3b615600c9c8) — Galderma
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $162k–$301k/yr
+- 💰 **Salary:** $85k–$105k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Sr. Technical Account Manager (Supercompute)](https://www.indeed.com/viewjob?jk=5128af834630596d) — SpaceX
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $210k–$300k/yr
+### [Case Manager - Ambulatory - 26-94](https://www.indeed.com/viewjob?jk=6fcb2b99e1226615) — Hill Physicians Medical Group
+- 📍 **Location:** San Ramon, CA, USA
+- 💰 **Salary:** $100k–$123k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Account Manager | Beauty Brand Sales Strategy & Client Success | Headkount](https://www.indeed.com/viewjob?jk=850288fb577e2d4a) — Headkount
+### [Technical Account Manager, Strategic Industries (HCLS)](https://www.indeed.com/viewjob?jk=40c10da8e696fbc2) — Amazon Web Services
 - 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $131k–$204k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Servicing Operations Specialist](https://www.indeed.com/viewjob?jk=2cb3089a567bc07a) — Intuit
+- 📍 **Location:** Mountain View, CA, USA
+- 💰 **Salary:** $106k–$144k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Office Manager](https://www.indeed.com/viewjob?jk=47048ff680342072) — Outset
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $100k–$125k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Revenue Enablement Manager](https://www.indeed.com/viewjob?jk=61479b40a6f907de) — LiveRamp
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $125k–$147k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Field Sales Account Manager III, Google Cloud](https://www.indeed.com/viewjob?jk=063f4dd40d531bfa) — Google
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $118k–$171k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Talent Acquisition Operations Specialist](https://www.indeed.com/viewjob?jk=0b1623d940dffb3b) — LiveRamp
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Content Operations Specialist](https://www.indeed.com/viewjob?jk=d2b5c824b6ed5fa4) — Scribd, Inc.
+- 📍 **Location:** San Francisco, CA, USA
+- 🕒 **Posted:** 2026-12-18
+
+### [Platform Supply Planner, Cloud Infrastructure Business Operations](https://www.indeed.com/viewjob?jk=6f0e603825c3a029) — Apple
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $176k–$312k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Case Manager (Support Broker)](https://www.indeed.com/viewjob?jk=8b638aec4f37a172) — GT Independence
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $72k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Operations Specialist](https://www.indeed.com/viewjob?jk=117a688ea80d7d56) — Cross Country
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $21/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Customer Success Manager](https://www.indeed.com/viewjob?jk=958bf9891ebc4501) — Mews
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $82k–$109k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Facility Operations Manager](https://www.indeed.com/viewjob?jk=e611db65e05efbd4) — Rhino Facilities
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $25/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [US Operations Manager (Fully Remote, US only)](https://www.indeed.com/viewjob?jk=afba18e38719c221) — MARK.AGE
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $80k–$100k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Assistant Operations Manager](https://www.indeed.com/viewjob?jk=365edd749ff1bc72) — Conference Catalysts
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $47k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [IT Portfolio Manager, Strategy & Operations](https://www.indeed.com/viewjob?jk=e5ac6e41b538f1de) — Releady
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $65–$70/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.indeed.com/viewjob?jk=ae82ab130626fdc8) — Kenwoon construction
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $34.32–$54/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.indeed.com/viewjob?jk=0a6177e0033dac83) — Airttel construction
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $30.34–$55.02/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.indeed.com/viewjob?jk=347c336a8cf596ac) — Asgardan LLC
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $95k–$110k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Project Manager](https://www.indeed.com/viewjob?jk=52031f1a8761bb73) — Grid
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $97k–$117k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Assistant Project Manager, Permits](https://www.indeed.com/viewjob?jk=9b54cda362bb0944) — Sevan Multi-Site Solutions
+- 📍 **Location:** Remote, USA
 - 💰 **Salary:** $70k–$85k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [EHS Training Specialist](https://www.indeed.com/viewjob?jk=fe183d699e423e4e) — DPR Construction
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $53–$60/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Sales Operations Team Lead, Megapack](https://www.indeed.com/viewjob?jk=d568bead98c13ef9) — Tesla
-- 📍 **Location:** Palo Alto, CA, USA
-- 💰 **Salary:** $80k–$204k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Business Analyst, Associate](https://www.indeed.com/viewjob?jk=62ba3225881d1dd1) — Pacific Gas and Electric
-- 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $128k–$218k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Coordinator, Health Informatics](https://www.indeed.com/viewjob?jk=e624ee1ac34107c7) — Ansible Government Solutions LLC
+### [Project Manager](https://www.indeed.com/viewjob?jk=4c1e04caf1b744e7) — LAUKOA
 - 📍 **Location:** Remote, USA
 - 🕒 **Posted:** 2026-12-18
 
-### [Print Solutions & Client Services Representative](https://www.indeed.com/viewjob?jk=a04cf3f10f1642a0) — Advatix
+### [Project Manager, Vertical Transportation](https://www.indeed.com/viewjob?jk=066d7fd51ed1214f) — Sevan Multi-Site Solutions
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $95k–$115k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [GIS Project Manager (remote)](https://www.indeed.com/viewjob?jk=3bc82b109cf51036) — Cloudpoint Geospatial
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $75k–$90k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Marketing Project Manager](https://www.indeed.com/viewjob?jk=7772b911a692d382) — Pantheon Systems
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $103k–$143k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Revit/BIM Project Manager](https://www.indeed.com/viewjob?jk=f4bff327825e66db) — VOC Associates, LLC
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $75k–$115k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Implementation Specialist (Fully Remote, US only)](https://www.indeed.com/viewjob?jk=550b560da97c2891) — MARK.AGE
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $52k–$68k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [HR Coordinator (Fully Remote, US only)](https://www.indeed.com/viewjob?jk=428a8a053ef2d390) — MARK.AGE
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $48k–$60k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Patient Access Pre-Arrival Coordinator](https://www.indeed.com/viewjob?jk=68ef64ea07a6a3d6) — Avera Health
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $22.25–$30/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Quality Assurance/ESH Manager](https://www.indeed.com/viewjob?jk=d4bee151b9041591) — Amentum
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $140k–$160k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Bamboo Bridge Strategic Account Manager](https://www.indeed.com/viewjob?jk=8d78b4dc978b2b66) — Bamboo Health
 - 📍 **Location:** Remote, USA
 - 🕒 **Posted:** 2026-12-18
 
-### [People Operations Specialist](https://www.indeed.com/viewjob?jk=34b75b1d5a0e5268) — OVME MEDICAL AESTHETICS
+### [Customer Success Manager - Strategic](https://www.indeed.com/viewjob?jk=7f2ec9565b2e4dbb) — AIDOC
 - 📍 **Location:** Remote, USA
 - 🕒 **Posted:** 2026-12-18
 
-### [Strategy & Operations Lead](https://www.indeed.com/viewjob?jk=a25aedc654f60336) — Humana
+### [Account Manager | Remote | AirStrip Req# 195](https://www.indeed.com/viewjob?jk=a0ca204e707e1c75) — NantHealth
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $115k–$158k/yr
-- 🕒 **Posted:** 2026-12-18
+- 💰 **Salary:** $61k–$78k/yr
+- 🕒 **Posted:** 2026-12-17
 
-### [Customer Support Specialist](https://www.indeed.com/viewjob?jk=c2b57fcdfeaa2bc0) — SimuTech Group
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $68k–$85k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Manager](https://www.indeed.com/viewjob?jk=a0366bcb9364594a) — Association of Volleyball Professionals
+### [Program Manager](https://www.indeed.com/viewjob?jk=52f2be86a5a183e1) — LAUKOA
 - 📍 **Location:** Remote, USA
 - 🕒 **Posted:** 2026-12-18
 
-### [Service Operations Manager](https://www.indeed.com/viewjob?jk=69461cc4974ed89a) — CACI International
+### [Customer Success Manager – Nebraska](https://www.indeed.com/viewjob?jk=95f0eb97507fd526) — Arable
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $74k–$155k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Operations Supervisor, Aerospace & Defense](https://www.indeed.com/viewjob?jk=7aed651195b7ddc4) — Airspace
+### [Strategic Account Manager](https://www.indeed.com/viewjob?jk=1121e1607312cf4c) — airSlate
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $72k–$90k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Coordinator (contract)](https://www.indeed.com/viewjob?jk=f8fef1fac9ec1142) — KPMG
+### [Senior Channel Account Manager, Strategic Resellers (Remote)](https://www.indeed.com/viewjob?jk=6d36ed87cb2394cf) — Nitro
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $125–$148/hr
 - 🕒 **Posted:** 2026-12-18
 
-### [Real Estate Development & Project Manager](https://www.indeed.com/viewjob?jk=7e5612219ce09d41) — Salted
+### [Senior Channel Account Manager, MSP (Remote)](https://www.indeed.com/viewjob?jk=edbaf5cfed5ea17f) — Nitro
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $100k–$160k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [IT Project Manager (remote)](https://www.indeed.com/viewjob?jk=0adeb6378cb8695d) — National Notary Association (for profit)
+### [Strategic Account Manager](https://www.indeed.com/viewjob?jk=fca978e98bed4cd4) — monday.com
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $290k–$405k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Field Sales Training Manager](https://www.indeed.com/viewjob?jk=571351de6d3dce47) — OLIPOP
 - 📍 **Location:** Remote, USA
 - 💰 **Salary:** $100k–$120k/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [PIPE Program Manager](https://www.indeed.com/viewjob?jk=4abbb339f8f6d401) — Ciena
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Project Manager, Energy Efficiency - (Hybrid/Remote - CA)](https://www.indeed.com/viewjob?jk=9d48b0a365e0600f) — Energy Solutions
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $92k–$125k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager](https://www.indeed.com/viewjob?jk=0f98b0835d9b679a) — TruBridge
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** 2026-12-18
-
-### [ISA Operations Coordinator (Temporary)](https://www.indeed.com/viewjob?jk=67622a888bb8ce76) — eHealth
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** 2026-12-18
-
-### [Pharmacy Technicians & Patient Engagement Coordinators - URGENT](https://www.indeed.com/viewjob?jk=ef1dcb64d7ab7059) — Meta MTM Health
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $18–$27/hr
-- 🕒 **Posted:** 2026-12-17
-
-### [Sales Account Management](https://www.indeed.com/viewjob?jk=e55d67c77e4a18ef) — Trial Partners
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $60k–$120k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Senior Events Program Manager](https://www.indeed.com/viewjob?jk=52805546113b5bd9) — Arctic Wolf Networks
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $50k–$162k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [EA-Enterprise Customer Success Manager](https://www.indeed.com/viewjob?jk=4ad2798e115f2e74) — Bonterra
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $91k–$120k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Account Manager - Client Success Req# 46364](https://www.indeed.com/viewjob?jk=ea249b871e6ff688) — USA TODAY Co.
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $45k/yr
-- 🕒 **Posted:** 2026-12-17
-
-### [Enterprise Account Manager](https://www.indeed.com/viewjob?jk=d0b0f9e92ac92d84) — Grace Hill
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $140k–$180k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Vertical Account Manager – Pharmacy](https://www.indeed.com/viewjob?jk=5fa8a690cf467667) — RELX Group
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $85k–$294k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Account Manager](https://www.indeed.com/viewjob?jk=2c2fdb5ffb3ff925) — Movement Strategy
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $80k–$85k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Salesforce Business Analyst](https://www.indeed.com/viewjob?jk=0ef0b651d73aae04) — Yudrio Inc
+### [Manager, Sales Enablement](https://www.indeed.com/viewjob?jk=3f4593a7e55b181f) — Cable One
 - 📍 **Location:** Remote, USA
 - 🕒 **Posted:** 2026-12-17
+
+### [Customer Solutions and Enablement Specialist](https://www.indeed.com/viewjob?jk=dfbe7e5bbcffc8c7) — USPack Logistics
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $75k/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Launch Operations Associate](https://www.indeed.com/viewjob?jk=9e8986d9cc5ef07e) — Tidal Financial Group
+- 📍 **Location:** Remote, USA
+- 🕒 **Posted:** 2026-12-18
