@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-17 21:23 UTC",
+  "scraped_at": "2026-12-18 21:16 UTC",
   "total": 3,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Marin County Superior Court",
@@ -40,20 +40,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "City of San Jose",
-      "title": "Program Manager (Revenue Management) - Department of Finance",
-      "location": "San Jose",
-      "url": "https://www.governmentjobs.com/jobs/5578483-0/program-manager-revenue-management-department-of-finance",
-      "date_posted": "",
-      "salary": "$138,531.12 - $180,092.64 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
