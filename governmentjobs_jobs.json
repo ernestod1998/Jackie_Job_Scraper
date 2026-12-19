@@ -1,8 +1,20 @@
 {
-  "scraped_at": "2026-12-18 21:16 UTC",
-  "total": 3,
-  "new_count": 0,
+  "scraped_at": "2026-12-19 20:22 UTC",
+  "total": 4,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "Berkeley Unified School District",
+      "title": "Facilities Operations Manager",
+      "location": "Berkeley, CA",
+      "url": "https://www.governmentjobs.com/jobs/5584281-0/facilities-operations-manager",
+      "date_posted": "",
+      "salary": "$134,256.96 - $162,939.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "Marin County Superior Court",
       "title": "Court Operations Manager",
@@ -40,7 +52,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Berkeley Unified School District",
+      "title": "Facilities Operations Manager",
+      "location": "Berkeley, CA",
+      "url": "https://www.governmentjobs.com/jobs/5584281-0/facilities-operations-manager",
+      "date_posted": "",
+      "salary": "$134,256.96 - $162,939.00 Annually",
+      "ats": "NEOGOV",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
