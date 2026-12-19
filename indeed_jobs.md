@@ -1,53 +1,42 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-19 19:56 UTC*
+*Last updated: 2026-12-19 23:59 UTC*
 
-**10 new role(s)** since last run · 104 total in last 24h
+**8 new role(s)** since last run · 75 total in last 24h
 
-### [Laboratory Procurement and Administrative Project Manager](https://www.indeed.com/viewjob?jk=61b3571051fe6c63) — Genentech
+### [Client Services Coordinator](https://www.indeed.com/viewjob?jk=f7c9c86a47edbfc7) — Ostrander & Bell Business Services
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $32.16–$59.75/hr
+- 💰 **Salary:** $23.40–$28.31/hr
 - 🕒 **Posted:** 2026-12-19
 
-### [Senior Business Program Manager](https://www.indeed.com/viewjob?jk=c347404666624aaa) — Microsoft
-- 📍 **Location:** Mountain View, CA, USA
-- 💰 **Salary:** $117k–$223k/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Strategic Staff Program Manager, Customer Success Platform](https://www.indeed.com/viewjob?jk=78f0d364d92b7cb4) — Intuit
-- 📍 **Location:** Mountain View, CA, USA
-- 💰 **Salary:** $150k–$203k/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Quality Assurance Technician 1](https://www.indeed.com/viewjob?jk=2b61e8846079fa12) — FormFactor, Inc.
-- 📍 **Location:** Livermore, CA, USA
-- 💰 **Salary:** $19.30–$25.36/hr
-- 🕒 **Posted:** 2026-12-19
-
-### [Quality Assurance Technician 1 (Temporary)](https://www.indeed.com/viewjob?jk=b44a8b1a6927deb8) — FormFactor, Inc.
-- 📍 **Location:** Livermore, CA, USA
-- 💰 **Salary:** $19.30–$25.36/hr
-- 🕒 **Posted:** 2026-12-19
-
-### [Senior PMO Systems and Operations Specialist](https://www.indeed.com/viewjob?jk=49cf2bb6d504c87d) — Presidio Trust
+### [Program Manager, Onboarding & Learning](https://www.indeed.com/viewjob?jk=08c56341f74ade8b) — Perplexity
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $141k–$167k/yr
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Digital Marketing Account Manager – Performance Marketing & Strategy](https://www.indeed.com/viewjob?jk=45186ac5564db10f) — Duzer Group LLC
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $85k–$105k/yr
+- 💰 **Salary:** $130k–$180k/yr
 - 🕒 **Posted:** 2026-12-19
 
-### [People Operations Lead](https://www.indeed.com/viewjob?jk=f4136a9547f8d7f2) — HighLevel
+### [Patient Support Case Manager](https://www.indeed.com/viewjob?jk=01cbd26ec9853644) — ConnectMed360
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $60k/yr
+- 🕒 **Posted:** 2026-12-19
+
+### [Customer Success Specialist - Solar](https://www.indeed.com/viewjob?jk=6e66f4135f8ce51e) — IKO Industries
 - 📍 **Location:** Remote, USA
 - 🕒 **Posted:** 2026-12-19
 
-### [Business Analyst - Sr (EDI)](https://www.indeed.com/viewjob?jk=464ff246c6fb2128) — General Dynamics Information Technology
+### [Patient Support Case Manager](https://www.indeed.com/viewjob?jk=239474c0fc2a5f07) — ConnectMed360
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $141k–$191k/yr
+- 💰 **Salary:** $60k/yr
 - 🕒 **Posted:** 2026-12-19
 
-### [Remote Special Education Case Manager](https://www.indeed.com/viewjob?jk=a394919b1ff2366f) — Results Learning, LLC
+### [Remote Denture Case Manager (Denture Experience)](https://www.indeed.com/viewjob?jk=4f3fa8475326b124) — DentKits Inc
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $50–$57/hr
-- 🕒 **Posted:** 2026-12-18
+- 💰 **Salary:** $35–$55/hr
+- 🕒 **Posted:** 2026-12-19
+
+### [Enterprise Account Manager (Remote)](https://www.indeed.com/viewjob?jk=cb201e40ef72d7ca) — RainFocus
+- 📍 **Location:** Remote, USA
+- 🕒 **Posted:** 2026-12-19
+
+### [Business Analyst - Junior](https://www.indeed.com/viewjob?jk=d485918fe7a6c93e) — General Dynamics Information Technology
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $106k–$144k/yr
+- 🕒 **Posted:** 2026-12-19
