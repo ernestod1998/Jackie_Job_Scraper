@@ -1,226 +1,13 @@
 {
-  "scraped_at": "2026-12-19 08:41 UTC",
-  "total": 30,
-  "new_count": 6,
+  "scraped_at": "2026-12-19 19:45 UTC",
+  "total": 28,
+  "new_count": 28,
   "jobs": [
     {
-      "company": "AECOM",
-      "title": "Project Manager Support Professional",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504309684/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Associate Project Manager- Marketing [AQ-31605]",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502514793/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Linqia",
-      "title": "Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504312655/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Collectively",
-      "title": "AI Enablement & Operations Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504315449/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503323942/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Actalent",
-      "title": "Project Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503333535/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$55.00/hr - $62.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "San Francisco Ballet",
-      "title": "Philanthropy Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499532353/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PHIHONG USA CORP.",
-      "title": "Facilities Operations Specialist",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503304546/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Marine Mammal Center",
-      "title": "Senior Project Manager, Cetacean Conservation Program",
-      "location": "Sausalito, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503342204/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ServiceMaster Restore\u00ae",
-      "title": "Project Manager",
-      "location": "Hayward, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504323633/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$70,000.00/yr - $90,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AOSense, Inc",
-      "title": "Project Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504307841/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pulmonx Corporation",
-      "title": "Senior Commercial Training Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503443496/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Business Program Manager (III) [AQ-31490]",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503942579/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$108.00/hr - $130.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Linqia",
-      "title": "Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504315430/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AECOM",
-      "title": "Project Manager (Rail and Transit)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504303966/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jerry",
-      "title": "HR Generalist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503345012/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Bedrock Robotics",
-      "title": "Product Labeling Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503327630/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "WorkGenius Group",
-      "title": "Supply Chain Program Manager",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503331837/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stanford Medicine Children's Health",
-      "title": "NICH Patient Navigator - Field Based (Salinas Valley/Monterey County)",
-      "location": "Los Gatos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504333238/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Del Oro Consulting, Inc.",
-      "title": "Senior Program Manager, GTM Strategy & Execution",
+      "company": "Coulter Services",
+      "title": "Customer Success Training Coordinator",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504306914/",
+      "url": "https://www.linkedin.com/jobs/view/4503374784/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -228,10 +15,33 @@
       ]
     },
     {
-      "company": "Jerry",
-      "title": "Senior Associate, Business Operations (growth-stage startup)",
+      "company": "Samsung Research America (SRA)",
+      "title": "HR Coordinator - Bilingual Korean and English",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4477331961/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jewish Federation Bay Area",
+      "title": "Program Manager, Jewish Leadership Accelerator",
       "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4503330553/",
+      "url": "https://www.linkedin.com/jobs/view/4504365779/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $130,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BSI",
+      "title": "Workplace Experience & Operations Specialist",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486924302/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -239,10 +49,33 @@
       ]
     },
     {
-      "company": "Linqia",
-      "title": "Sr. Strategic Accounts Manager (Client Services)",
+      "company": "Chabot-Las Positas Community College District",
+      "title": "Case Manager",
+      "location": "Dublin, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504360701/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$74,195.00/yr - $77,959.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "TikTok",
+      "title": "Product Operations Specialist (Governance Product) - TikTok LIVE",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503382452/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FIRST",
+      "title": "Project Manager (Corporate Event & Experiences Planner)",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504324096/",
+      "url": "https://www.linkedin.com/jobs/view/4487367381/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -250,10 +83,33 @@
       ]
     },
     {
-      "company": "Brex",
-      "title": "Enterprise Customer Success Manager",
+      "company": "Intrinsic",
+      "title": "Legal Operations Manager",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4477742537/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Tax Operations Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502592660/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$149,000.00/yr - $211,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "Product Operations Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504197081/",
+      "url": "https://www.linkedin.com/jobs/view/4461784325/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -261,57 +117,10 @@
       ]
     },
     {
-      "company": "ZEISS Group",
-      "title": "Key Account Manager \u2013 Electronics and SEMI",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504336320/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Account Manager [AQ-31572]",
-      "location": "San Bruno, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502519634/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$46.00/hr - $51.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Operational Change Readiness Program Manager [AQ-31566]",
+      "company": "Abode",
+      "title": "Program Manager, Housing",
       "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502512937/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$76.00/hr - $85.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Voya Energy",
-      "title": "People Operations Partner",
-      "location": "Hayward, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504307760/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$140,000.00/yr - $165,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Qcells North America",
-      "title": "TPO Business Analyst",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504323710/",
+      "url": "https://www.linkedin.com/jobs/view/4504377488/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -319,10 +128,22 @@
       ]
     },
     {
-      "company": "Qcells North America",
-      "title": "TPO Business Analyst",
+      "company": "Meta",
+      "title": "Project Manager, Product Data Operations - MSL",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504331364/",
+      "url": "https://www.linkedin.com/jobs/view/4502585835/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$132,000.00/yr - $189,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Webcor",
+      "title": "Senior Project Manager - MEP",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4314190253/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -330,10 +151,170 @@
       ]
     },
     {
-      "company": "ManpowerGroup",
-      "title": "Instructional Designer",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503338769/",
+      "company": "WSP in the U.S.",
+      "title": "Senior Bus Rapid Transit (BRT) Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4452771937/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Intuit",
+      "title": "Strategic Staff Program Manager, Customer Success Platform",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504365577/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502808042/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502597483/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Formic",
+      "title": "Robotics Deployment Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4460978743/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Program Manager, AI Safety Operations",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502593587/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$160,000.00/yr - $223,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Business Program Manager",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504357605/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Program Manager, Controls Management",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502598277/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$122,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Program Manager, Security Risk Program",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502802088/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$122,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rubrik",
+      "title": "Customer Success Manager - Growth and Retention",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4472259447/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mitchell Martin Inc.",
+      "title": "Customer Success Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498323203/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$100,000.00/yr - $110,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Molex",
+      "title": "Account Manager- Optical Solutions",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4469771314/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robert Half",
+      "title": "Case Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4398956719/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$25.00/hr - $25.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Five9",
+      "title": "Senior People Partner",
+      "location": "San Ramon, CA",
+      "url": "https://www.linkedin.com/jobs/view/4415110778/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sterling Engineering",
+      "title": "HR Generalist",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504363737/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -343,22 +324,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Aquent",
-      "title": "Business Program Manager (III) [AQ-31490]",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503942579/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$108.00/hr - $130.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Bedrock Robotics",
-      "title": "Product Labeling Operations Specialist",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503327630/",
+      "company": "Coulter Services",
+      "title": "Customer Success Training Coordinator",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503374784/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -366,10 +335,112 @@
       ]
     },
     {
-      "company": "WorkGenius Group",
-      "title": "Supply Chain Program Manager",
+      "company": "Samsung Research America (SRA)",
+      "title": "HR Coordinator - Bilingual Korean and English",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4477331961/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jewish Federation Bay Area",
+      "title": "Program Manager, Jewish Leadership Accelerator",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4504365779/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$90,000.00/yr - $130,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BSI",
+      "title": "Workplace Experience & Operations Specialist",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486924302/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chabot-Las Positas Community College District",
+      "title": "Case Manager",
+      "location": "Dublin, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504360701/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$74,195.00/yr - $77,959.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "TikTok",
+      "title": "Product Operations Specialist (Governance Product) - TikTok LIVE",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503382452/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "FIRST",
+      "title": "Project Manager (Corporate Event & Experiences Planner)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4487367381/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Intrinsic",
+      "title": "Legal Operations Manager",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4477742537/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Tax Operations Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502592660/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$149,000.00/yr - $211,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "Product Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4461784325/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abode",
+      "title": "Program Manager, Housing",
       "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503331837/",
+      "url": "https://www.linkedin.com/jobs/view/4504377488/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -377,22 +448,22 @@
       ]
     },
     {
-      "company": "Aquent",
-      "title": "Operational Change Readiness Program Manager [AQ-31566]",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502512937/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$76.00/hr - $85.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Qcells North America",
-      "title": "TPO Business Analyst",
+      "company": "Meta",
+      "title": "Project Manager, Product Data Operations - MSL",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504331364/",
+      "url": "https://www.linkedin.com/jobs/view/4502585835/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$132,000.00/yr - $189,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Webcor",
+      "title": "Senior Project Manager - MEP",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4314190253/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -400,10 +471,170 @@
       ]
     },
     {
-      "company": "ManpowerGroup",
-      "title": "Instructional Designer",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503338769/",
+      "company": "WSP in the U.S.",
+      "title": "Senior Bus Rapid Transit (BRT) Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4452771937/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Intuit",
+      "title": "Strategic Staff Program Manager, Customer Success Platform",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504365577/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502808042/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502597483/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Formic",
+      "title": "Robotics Deployment Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4460978743/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Program Manager, AI Safety Operations",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502593587/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$160,000.00/yr - $223,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "title": "Senior Business Program Manager",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504357605/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Program Manager, Controls Management",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502598277/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$122,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Program Manager, Security Risk Program",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502802088/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$122,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rubrik",
+      "title": "Customer Success Manager - Growth and Retention",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4472259447/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mitchell Martin Inc.",
+      "title": "Customer Success Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498323203/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$100,000.00/yr - $110,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Molex",
+      "title": "Account Manager- Optical Solutions",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4469771314/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robert Half",
+      "title": "Case Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4398956719/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$25.00/hr - $25.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Five9",
+      "title": "Senior People Partner",
+      "location": "San Ramon, CA",
+      "url": "https://www.linkedin.com/jobs/view/4415110778/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sterling Engineering",
+      "title": "HR Generalist",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504363737/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -416,7 +647,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 4,
+    "location": 3,
     "stale": 0
   }
 }
