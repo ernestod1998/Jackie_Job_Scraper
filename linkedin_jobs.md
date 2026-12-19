@@ -1,186 +1,198 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-18 20:28 UTC*
+*Last updated: 2026-12-19 00:20 UTC*
 
-**44 new role(s)** since last run · 44 total in last 4h
+**47 new role(s)** since last run · 48 total in last 4h
 
-### [Operations Associate](https://www.linkedin.com/jobs/view/4502565157/) — Oklo Inc
-- 📍 **Location:** Santa Clara, CA
+### [Sr. Informatics Project Manager](https://www.linkedin.com/jobs/view/4493951400/) — Personalis, Inc.
+- 📍 **Location:** Fremont, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Clinical Program Manager - Bilingual](https://www.linkedin.com/jobs/view/4502970692/) — Children's Health Council
+### [Scientific Project Manager](https://www.linkedin.com/jobs/view/4504182822/) — Personalis, Inc.
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Operations Manager](https://www.linkedin.com/jobs/view/4502608904/) — Guckenheimer
 - 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Patient Navigator](https://www.linkedin.com/jobs/view/4504127339/) — Spring Fertility
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Manager](https://www.linkedin.com/jobs/view/4504139803/) — CVS Health
-- 📍 **Location:** Redwood City, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Manager-CA](https://www.linkedin.com/jobs/view/4504154267/) — CVS Health
-- 📍 **Location:** Vacaville, CA
-- 💰 **Salary:** $21.90/hr - $35.90/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Operations Manager, Review Team](https://www.linkedin.com/jobs/view/4504144889/) — Cynch AI
-- 📍 **Location:** Cupertino, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Pharmacy Operations Manager](https://www.linkedin.com/jobs/view/4504139049/) — Walgreens
-- 📍 **Location:** Burlingame, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Manager, Sales Operations – Global CMS Sales & Commercial Operations](https://www.linkedin.com/jobs/view/4504138573/) — Visa
+### [Office Manager](https://www.linkedin.com/jobs/view/4502584260/) — Outset
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $100,000.00/yr - $125,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [HR Lifecycle Operations Lead, TikTok USDS JV - San Jose](https://www.linkedin.com/jobs/view/4504158203/) — TikTok USDS Joint Venture
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager (Revenue Management) - Department of Finance](https://www.linkedin.com/jobs/view/4501936651/) — City of San José
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Industry Operations Manager - Go-To-Market - NA](https://www.linkedin.com/jobs/view/4502990108/) — TikTok
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [ALD NPI Materials Program Manager - (B4)](https://www.linkedin.com/jobs/view/4502551518/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4210777212/) — BNBuilders
+### [Senior Sales Enablement Manager](https://www.linkedin.com/jobs/view/4503309572/) — Roblox
 - 📍 **Location:** San Mateo, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4502971667/) — N.V. Heathorn Co.
-- 📍 **Location:** Concord, CA
+### [Senior Program Coordinator (Substance Use Treatment)](https://www.linkedin.com/jobs/view/4502562705/) — City of Fremont
+- 📍 **Location:** Fremont, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Transmission Line Project Manager *](https://www.linkedin.com/jobs/view/4502978621/) — HDR
-- 📍 **Location:** Walnut Creek, CA
+### [Project Coordinator III](https://www.linkedin.com/jobs/view/4504172182/) — EPITEC
+- 📍 **Location:** Cupertino, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Transmission Line Project Manager *](https://www.linkedin.com/jobs/view/4502985339/) — HDR
-- 📍 **Location:** Oakland, CA
+### [Program Manager - Accelerator](https://www.linkedin.com/jobs/view/4502576086/) — StartX
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4502561239/) — CyberCoders
+### [People Operations Associate Generalist](https://www.linkedin.com/jobs/view/4504173215/) — Coinbase
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager, Direct to Employer Products](https://www.linkedin.com/jobs/view/4503302677/) — Sutter Health
+- 📍 **Location:** Emeryville, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Academic Program Manager](https://www.linkedin.com/jobs/view/4502987690/) — Children's Health Council
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Care Coordinator II - AARS Project ADAPT](https://www.linkedin.com/jobs/view/4502565849/) — HealthRIGHT 360
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Case Manager](https://www.linkedin.com/jobs/view/4502580154/) — Vynca
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Operations Manager](https://www.linkedin.com/jobs/view/4504175157/) — SavATree
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Client Operations Manager II](https://www.linkedin.com/jobs/view/4504177298/) — Crafty
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Operations Manager](https://www.linkedin.com/jobs/view/4500082316/) — Architectural Surfaces
+- 📍 **Location:** San Carlos, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Operations Manager](https://www.linkedin.com/jobs/view/4503304447/) — Via
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-18
+
+### [Fire Systems Project Manager 2](https://www.linkedin.com/jobs/view/4503309483/) — Sciens Building Solutions
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4502576214/) — CyberCoders
 - 📍 **Location:** San Jose, CA
 - 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4502554776/) — CyberCoders
+### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4502566762/) — CyberCoders
 - 📍 **Location:** San Jose, CA
 - 💰 **Salary:** $185,000.00/yr - $215,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Project Manager- Education](https://www.linkedin.com/jobs/view/4497267003/) — Blach Construction Company
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Commissioning Project Manager](https://www.linkedin.com/jobs/view/4504126531/) — Stok
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager (COBOL, JCL, VSAM)](https://www.linkedin.com/jobs/view/4504144926/) — Raas Infotek
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Project Manager (K-12)](https://www.linkedin.com/jobs/view/4479138210/) — Cumming Group
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Project Manager- PLM Implementation](https://www.linkedin.com/jobs/view/4504110913/) — Applicantz
-- 📍 **Location:** Livermore, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Staff Technical Development Program Manager](https://www.linkedin.com/jobs/view/4485547870/) — Marvell Technology
+### [Project Manager 2](https://www.linkedin.com/jobs/view/4503301711/) — JE Dunn Construction
 - 📍 **Location:** Santa Clara, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Workplace Experience & Operations Specialist](https://www.linkedin.com/jobs/view/4486916499/) — BSI
-- 📍 **Location:** Oakland, CA
+### [Program Manager](https://www.linkedin.com/jobs/view/4504179177/) — WPP Production
+- 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Office Manager](https://www.linkedin.com/jobs/view/4502990367/) — Smart IT Frame LLC
+### [Infrastructure Project Manager](https://www.linkedin.com/jobs/view/4489070161/) — Maxonic Inc.
+- 📍 **Location:** Dublin, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [ERP Advisory Manager - Implementation Lead - 100% Remote - Generous Comp Package](https://www.linkedin.com/jobs/view/4468930611/) — Principal Consulting Group
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-18
+
+### [Development Project Manager - Beauty](https://www.linkedin.com/jobs/view/4503412566/) — OUTFORM
+- 📍 **Location:** Union City, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Permitting Project Manager](https://www.linkedin.com/jobs/view/4504178033/) — CCI Systems
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Marketing - Brand Enterprise Program Manager](https://www.linkedin.com/jobs/view/4504179756/) — Pride Global
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $160.00/hr - $160.00/hr
+- 🕒 **Posted:** 2026-12-18
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4503307406/) — AppleOne Employment Services
+- 📍 **Location:** Richmond, CA
+- 💰 **Salary:** $150,000.00/yr - $180,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Clinical Training Specialist - San Francisco/Bay Area](https://www.linkedin.com/jobs/view/4502562604/) — Symmetrio
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Quality Manager](https://www.linkedin.com/jobs/view/4502556903/) — Regal Rexnord
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Content Operations Specialist](https://www.linkedin.com/jobs/view/4503303265/) — Scribd, Inc.
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Research Data Operations Analyst](https://www.linkedin.com/jobs/view/4504194128/) — University of California, San Francisco
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Case Manager](https://www.linkedin.com/jobs/view/4502561948/) — Vynca
+- 📍 **Location:** San Mateo, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Program Manager, Information Security](https://www.linkedin.com/jobs/view/4502564802/) — Maven Companies Inc.
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-18
+
+### [Sr. Program Manager, AI and Support Experience Operations](https://www.linkedin.com/jobs/view/4502568579/) — Chime
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Assistant Front Office Manager](https://www.linkedin.com/jobs/view/4502996670/) — Millennium Hotels and Resorts
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Sr Account Manager, Large Enterprise Commercial](https://www.linkedin.com/jobs/view/4504175748/) — PayPal
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Customer Success Manager](https://www.linkedin.com/jobs/view/4504173515/) — HappyRobot
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
+- 🕒 **Posted:** 2026-12-18
+
+### [Enterprise Customer Success Manager](https://www.linkedin.com/jobs/view/4504197081/) — Brex
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Implementation Manager](https://www.linkedin.com/jobs/view/4504177530/) — Stuut
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Services Account Manager Marketplace Growth Operations](https://www.linkedin.com/jobs/view/4502568440/) — Rose International
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-18
+
+### [Senior Program Manager with extensive Oracle and Salesforce Experience](https://www.linkedin.com/jobs/view/4499371497/) — Jade Global
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-18
+
+### [Case Manager - Villas on 4th (JR 5969)](https://www.linkedin.com/jobs/view/4503306198/) — PATH
 - 📍 **Location:** Santa Clara County, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Business Analyst](https://www.linkedin.com/jobs/view/4502978689/) — Systems Integration Solutions
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Recruiting Operations Coordinator](https://www.linkedin.com/jobs/view/4481378827/) — TCWGlobal
-- 📍 **Location:** Sunnyvale, CA
-- 💰 **Salary:** $55.00/hr - $65.00/hr
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager](https://www.linkedin.com/jobs/view/4502970277/) — Fidelis Companies
-- 📍 **Location:** San Francisco Bay Area
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Structural Program Manager](https://www.linkedin.com/jobs/view/4504122633/) — EBI Consulting
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager, Regulatory PMO](https://www.linkedin.com/jobs/view/4502953770/) — Google
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Sr. Program manager](https://www.linkedin.com/jobs/view/4502983693/) — Keen Technology Solutions LLC
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Expert Program Manager - AI & Data Portfolio](https://www.linkedin.com/jobs/view/4502974920/) — Finezi Inc.
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Customer Experience Manager/Sr Customer Service Rep](https://www.linkedin.com/jobs/view/4480259527/) — AMAX
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Enterprise Customer Success Manager](https://www.linkedin.com/jobs/view/4443725118/) — SentiLink
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Senior Digital & Scaled Customer Success Manager](https://www.linkedin.com/jobs/view/4502562210/) — DNV
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Program Manager - PLM Systems](https://www.linkedin.com/jobs/view/4504127217/) — Applicantz
+### [Knowledge Archiving and Support Program Manager](https://www.linkedin.com/jobs/view/4504192102/) — Lawrence Livermore National Laboratory
 - 📍 **Location:** Livermore, CA
-- 💰 **Salary:** $75.00/hr - $82.14/hr
 - 🕒 **Posted:** 2026-12-18
 
-### [SAP Project Manager](https://www.linkedin.com/jobs/view/4504145327/) — FirstByte AI
-- 📍 **Location:** San Francisco Bay Area
+### [Recruiting Operations Manager](https://www.linkedin.com/jobs/view/4490526106/) — Box
+- 📍 **Location:** Redwood City, CA
 - 🕒 **Posted:** 2026-12-18
 
-### [Substation Project Manager *](https://www.linkedin.com/jobs/view/4502993060/) — HDR
-- 📍 **Location:** Oakland, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Substation Project Manager *](https://www.linkedin.com/jobs/view/4502987343/) — HDR
-- 📍 **Location:** Walnut Creek, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4502554525/) — CyberCoders
+### [Senior Sales Enablement Manager - Listen Labs](https://www.linkedin.com/jobs/view/4504168420/) — Salesforce
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
 - 🕒 **Posted:** 2026-12-18
 
-### [Automotive Electronics Program Manager](https://www.linkedin.com/jobs/view/4486570514/) — Experis
-- 📍 **Location:** Newark, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Central Strategy & Analytics Associate, North America Monetization Strategy & Operations](https://www.linkedin.com/jobs/view/4502987368/) — TikTok
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-18
-
-### [Process Improvement Analyst](https://www.linkedin.com/jobs/view/4504148589/) — Applicantz
-- 📍 **Location:** Fremont, CA
+### [Senior Associate, Global Ads Commercial Enablement](https://www.linkedin.com/jobs/view/4504184596/) — Uber Advertising
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-18
