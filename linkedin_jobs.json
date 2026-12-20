@@ -1,14 +1,26 @@
 {
-  "scraped_at": "2026-12-20 07:55 UTC",
+  "scraped_at": "2026-12-20 08:46 UTC",
   "total": 5,
-  "new_count": 5,
+  "new_count": 0,
   "jobs": [
     {
+      "company": "Aquent",
+      "title": "Program Manager [AQ-31673]",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502576816/",
+      "date_posted": "2026-12-20",
+      "ats": "LinkedIn",
+      "salary": "$76.00/hr - $85.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "BioSpace",
       "title": "LRL Facilities Operations Manager",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4504394514/",
-      "date_posted": "2026-12-19",
+      "date_posted": "2026-12-20",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -19,7 +31,7 @@
       "title": "Manager, Customer Care",
       "location": "Alameda, CA",
       "url": "https://www.linkedin.com/jobs/view/4502819317/",
-      "date_posted": "2026-12-19",
+      "date_posted": "2026-12-20",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -30,7 +42,7 @@
       "title": "Operations Supervisor-Valley Fair",
       "location": "Santa Clara, CA",
       "url": "https://www.linkedin.com/jobs/view/4504387529/",
-      "date_posted": "2026-12-19",
+      "date_posted": "2026-12-20",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -41,83 +53,14 @@
       "title": "US Immigration Program Manager (Strategy & Operations)",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4502810534/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$136,000.00/yr - $197,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Program Manager [AQ-31673]",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502576816/",
-      "date_posted": "2026-12-19",
+      "date_posted": "2026-12-20",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "BioSpace",
-      "title": "LRL Facilities Operations Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504394514/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zenith American Solutions, Inc.",
-      "title": "Manager, Customer Care",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502819317/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Victoria\u2019s Secret & Co.",
-      "title": "Operations Supervisor-Valley Fair",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504387529/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Meta",
-      "title": "US Immigration Program Manager (Strategy & Operations)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502810534/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "salary": "$136,000.00/yr - $197,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Program Manager [AQ-31673]",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502576816/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
