@@ -1,29 +1,24 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-20 08:40 UTC*
+*Last updated: 2026-12-20 20:15 UTC*
 
-**5 new role(s)** since last run · 16 total in last 24h
+**4 new role(s)** since last run · 7 total in last 24h
 
-### [Patient Experience Coordinator – Home Health](https://www.indeed.com/viewjob?jk=9a43052471dd415f) — Health Link Home Health Agency
+### [Business Operations Coordinator](https://www.indeed.com/viewjob?jk=d21428bbd16bc7f0) — Delmont & Sayer Facility Services
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $30–$35/hr
+- 💰 **Salary:** $24.30–$29.40/hr
 - 🕒 **Posted:** 2026-12-20
 
-### [Care Navigator](https://www.indeed.com/viewjob?jk=20553d47a4e5a499) — Greater Good Health
+### [Eligibility & Enrollment Specialist - Employee Benefits](https://www.indeed.com/viewjob?jk=e5971018d44e05bc) — The Hilb Group
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $25–$27/hr
+- 💰 **Salary:** $45k–$50k/yr
 - 🕒 **Posted:** 2026-12-20
 
-### [Office Manager](https://www.indeed.com/viewjob?jk=8b1851d28b008cac) — Woods Bros Realty
+### [Senior Project Manager](https://www.indeed.com/viewjob?jk=b95c41ea56a5bdb0) — A-1 Concrete Leveling North
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $25.61–$30.84/hr
-- 🕒 **Posted:** 2026-12-19
+- 💰 **Salary:** $89k–$107k/yr
+- 🕒 **Posted:** 2026-12-20
 
-### [Business Analyst - Mid](https://www.indeed.com/viewjob?jk=0474463e0d6251d4) — General Dynamics Information Technology
+### [Program Manager of Technical Development](https://www.indeed.com/viewjob?jk=4b6a56bcb7588bbd) — DLB Associates
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $122k–$165k/yr
-- 🕒 **Posted:** 2026-12-19
-
-### [Business Analyst - Mid](https://www.indeed.com/viewjob?jk=0fcb92fea5a5cd73) — General Dynamics Information Technology
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $122k–$165k/yr
-- 🕒 **Posted:** 2026-12-19
+- 💰 **Salary:** $140k–$185k/yr
+- 🕒 **Posted:** 2026-12-20
