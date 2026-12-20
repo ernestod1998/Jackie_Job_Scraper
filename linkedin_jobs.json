@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-20 19:57 UTC",
-  "total": 14,
-  "new_count": 14,
+  "scraped_at": "2026-12-20 20:19 UTC",
+  "total": 15,
+  "new_count": 1,
   "jobs": [
     {
       "company": "PDS Health",
@@ -22,6 +22,7 @@
       "url": "https://www.linkedin.com/jobs/view/4496661479/",
       "date_posted": "2026-12-20",
       "ats": "LinkedIn",
+      "salary": "$35.00/hr - $45.00/hr",
       "feeds": [
         "general"
       ]
@@ -134,6 +135,7 @@
       "url": "https://www.linkedin.com/jobs/view/4502830716/",
       "date_posted": "2026-12-20",
       "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -156,6 +158,18 @@
       "url": "https://www.linkedin.com/jobs/view/4470192222/",
       "date_posted": "2026-12-20",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502824864/",
+      "date_posted": "2026-12-20",
+      "ats": "LinkedIn",
+      "salary": "$100.00/hr - $160.00/hr",
       "feeds": [
         "general"
       ]
@@ -163,158 +177,13 @@
   ],
   "new_jobs": [
     {
-      "company": "PDS Health",
-      "title": "Healthcare Coordinator",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480532577/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "salary": "$19.50/hr - $27.50/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TCWGlobal",
-      "title": "Jr Human Resources Operations Specialist",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496661479/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "San Jos\u00e9 State University",
-      "title": "Behavioral Intervention Case Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488491216/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PDS Health",
-      "title": "Operations Manager",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480588474/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "salary": "$30.00/hr - $40.25/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abode",
-      "title": "Clinical Case Manager",
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504540134/",
+      "url": "https://www.linkedin.com/jobs/view/4502824864/",
       "date_posted": "2026-12-20",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Senior Operations Manager, Global Events Center of Excellence (COE)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4486604947/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Traffic Management Center Program Manager",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4461941972/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cubic Corporation",
-      "title": "Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480539077/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502826753/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $160,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "FIRST",
-      "title": "Senior Project Manager (Corporate Events & Experiences Planner)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4487353576/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Swinerton",
-      "title": "Project Manager - Commercial Interiors/Tenant Improvement",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4479302376/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502830716/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "WSP in the U.S.",
-      "title": "Senior Bus Rapid Transit (BRT) Project Manager",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4452774949/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVA General Practice",
-      "title": "Client Services Representative",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4470192222/",
-      "date_posted": "2026-12-20",
-      "ats": "LinkedIn",
+      "salary": "$100.00/hr - $160.00/hr",
       "feeds": [
         "general"
       ]
