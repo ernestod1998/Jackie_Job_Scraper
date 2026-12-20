@@ -1,19 +1,8 @@
 {
-  "scraped_at": "2026-12-19 23:49 UTC",
-  "total": 12,
-  "new_count": 11,
+  "scraped_at": "2026-12-20 00:06 UTC",
+  "total": 14,
+  "new_count": 3,
   "jobs": [
-    {
-      "company": "TikTok",
-      "title": "Product Operations Specialist (Governance Product) - TikTok LIVE",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503382452/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "University of California, San Francisco",
       "title": "Operations Coordinator",
@@ -59,56 +48,24 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502599437/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502594733/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elite Executive Solutions LLC",
-      "title": "Mechanical Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503384555/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elite Executive Solutions LLC",
-      "title": "Project Manager II \u2013 Low Voltage",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503381596/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Creative Circle",
       "title": "Webinar Program Manager - B2B, Live Streaming",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4502805309/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502599437/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -125,10 +82,82 @@
       ]
     },
     {
+      "company": "Elite Executive Solutions LLC",
+      "title": "Senior Mechanical Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503378772/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$140,000.00/yr - $185,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Elite Executive Solutions LLC",
+      "title": "Project Manager II \u2013 Low Voltage",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503381596/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$128,000.00/mo - $167,900.00/mo",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502594733/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Elite Executive Solutions LLC",
+      "title": "Mechanical Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503384555/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$105,000.00/yr - $150,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "CyberCoders",
       "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4502595630/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Elite Executive Solutions LLC",
+      "title": "Drywall Project Manager \u2013 Data Center / Commercial",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503384561/",
+      "date_posted": "2026-12-19",
+      "ats": "LinkedIn",
+      "salary": "$140,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502597554/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
@@ -138,56 +167,25 @@
   ],
   "new_jobs": [
     {
-      "company": "University of California, San Francisco",
-      "title": "Operations Coordinator",
+      "company": "Elite Executive Solutions LLC",
+      "title": "Senior Mechanical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502606929/",
+      "url": "https://www.linkedin.com/jobs/view/4503378772/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
+      "salary": "$140,000.00/yr - $185,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Endeavors",
-      "title": "Lead Program Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502377169/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Echidna Giving",
-      "title": "Business Operations Manager",
+      "company": "Elite Executive Solutions LLC",
+      "title": "Drywall Project Manager \u2013 Data Center / Commercial",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503375812/",
+      "url": "https://www.linkedin.com/jobs/view/4503384561/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ASTER Models",
-      "title": "Data Operations Lead",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504373665/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502599437/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
+      "salary": "$140,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -195,63 +193,8 @@
     {
       "company": "CyberCoders",
       "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502594733/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elite Executive Solutions LLC",
-      "title": "Mechanical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503384555/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elite Executive Solutions LLC",
-      "title": "Project Manager II \u2013 Low Voltage",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503381596/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Creative Circle",
-      "title": "Webinar Program Manager - B2B, Live Streaming",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502805309/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Elite Executive Solutions LLC",
-      "title": "Project Manager II \u2013 Integrated Systems",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503382571/",
-      "date_posted": "2026-12-19",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502595630/",
+      "url": "https://www.linkedin.com/jobs/view/4502597554/",
       "date_posted": "2026-12-19",
       "ats": "LinkedIn",
       "feeds": [
