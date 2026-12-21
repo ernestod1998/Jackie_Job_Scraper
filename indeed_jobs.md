@@ -1,29 +1,53 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-21 00:40 UTC*
+*Last updated: 2026-12-21 09:31 UTC*
 
-**5 new role(s)** since last run · 10 total in last 24h
+**10 new role(s)** since last run · 19 total in last 24h
 
-### [Seasonal Operations Associate (Stock) -Valley Fair](https://www.indeed.com/viewjob?jk=d1bcf585e02a9fc9) — Victoria's Secret
+### [Patient Services Representative II, Float](https://www.indeed.com/viewjob?jk=e8b447a85b137150) — Sutter Health
+- 📍 **Location:** Mountain View, CA, USA
+- 💰 **Salary:** $32.16–$45.02/hr
+- 🕒 **Posted:** 2026-12-21
+
+### [Operations Manager for Superconducting Device Fabrication Facility](https://www.indeed.com/viewjob?jk=fa508592d64654ce) — SLAC National Accelerator Laboratory
+- 📍 **Location:** Menlo Park, CA, USA
+- 💰 **Salary:** $184k–$343k/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Project Manager, Facilities I](https://www.indeed.com/viewjob?jk=423ffe87121a3537) — Sutter Health
 - 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $19–$23.25/hr
-- 🕒 **Posted:** 2026-12-20
+- 💰 **Salary:** $92k–$138k/yr
+- 🕒 **Posted:** 2026-12-21
 
-### [Operations Supervisor-Valley Fair](https://www.indeed.com/viewjob?jk=7cb6aaa604c43fe4) — Victoria's Secret
-- 📍 **Location:** Santa Clara, CA, USA
-- 💰 **Salary:** $24.75–$29.70/hr
-- 🕒 **Posted:** 2026-12-20
+### [Program Manager I, Supply Chain, Data Centers](https://www.indeed.com/viewjob?jk=a427d8a2f4e5eca2) — Google
+- 📍 **Location:** Sunnyvale, CA, USA
+- 💰 **Salary:** $108k–$153k/yr
+- 🕒 **Posted:** 2026-12-21
 
-### [Operations Associate, Part-Time - Broadway Plaza](https://www.indeed.com/viewjob?jk=61d21259a8719b24) — REFORMATION
-- 📍 **Location:** Walnut Creek, CA, USA
-- 💰 **Salary:** $17–$19/hr
-- 🕒 **Posted:** 2026-12-20
+### [Administrative Operations Coordinator – Gastroenterology](https://www.indeed.com/viewjob?jk=9b4ec0f32679c748) — University of California - San Francisco
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $32.80–$60.41/hr
+- 🕒 **Posted:** 2026-12-21
 
-### [Project Manager](https://www.indeed.com/viewjob?jk=6e49f2f366c9f8bb) — Convergent Energy and Power
+### [Pod Care Coordinator San Francisco, CA - Full Time](https://www.indeed.com/viewjob?jk=ac9c4c8ab8b6d043) — Carbon Health
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $23–$30/hr
+- 🕒 **Posted:** 2026-12-21
+
+### [Technical Support Manager (Hybrid)](https://www.indeed.com/viewjob?jk=16b39efc687bc81b) — Cisco
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $138k–$226k/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Bilingual Patient Care Coordinator – Autism & Developmental Evaluations (English/Spanish)](https://www.indeed.com/viewjob?jk=55f622423794b449) — Jigsaw Diagnostics
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $190k–$250k/yr
-- 🕒 **Posted:** 2026-12-20
+- 💰 **Salary:** $20–$24/hr
+- 🕒 **Posted:** 2026-12-21
 
-### [Sr. Operations Specialist](https://www.indeed.com/viewjob?jk=e9b580aa8e23494a) — Private Client Services, LLC
+### [Account Manager](https://www.indeed.com/viewjob?jk=b895429d74768bd6) — TX
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $52k–$66k/yr
-- 🕒 **Posted:** 2026-12-20
+- 💰 **Salary:** $102k–$112k/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Enterprise Account Manager](https://www.indeed.com/viewjob?jk=d2cf392fe023a37f) — EROAD
+- 📍 **Location:** Remote, USA
+- 🕒 **Posted:** 2026-12-21
