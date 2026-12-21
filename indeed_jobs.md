@@ -1,24 +1,29 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-20 20:15 UTC*
+*Last updated: 2026-12-21 00:40 UTC*
 
-**4 new role(s)** since last run · 7 total in last 24h
+**5 new role(s)** since last run · 10 total in last 24h
 
-### [Business Operations Coordinator](https://www.indeed.com/viewjob?jk=d21428bbd16bc7f0) — Delmont & Sayer Facility Services
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $24.30–$29.40/hr
+### [Seasonal Operations Associate (Stock) -Valley Fair](https://www.indeed.com/viewjob?jk=d1bcf585e02a9fc9) — Victoria's Secret
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $19–$23.25/hr
 - 🕒 **Posted:** 2026-12-20
 
-### [Eligibility & Enrollment Specialist - Employee Benefits](https://www.indeed.com/viewjob?jk=e5971018d44e05bc) — The Hilb Group
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $45k–$50k/yr
+### [Operations Supervisor-Valley Fair](https://www.indeed.com/viewjob?jk=7cb6aaa604c43fe4) — Victoria's Secret
+- 📍 **Location:** Santa Clara, CA, USA
+- 💰 **Salary:** $24.75–$29.70/hr
 - 🕒 **Posted:** 2026-12-20
 
-### [Senior Project Manager](https://www.indeed.com/viewjob?jk=b95c41ea56a5bdb0) — A-1 Concrete Leveling North
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $89k–$107k/yr
+### [Operations Associate, Part-Time - Broadway Plaza](https://www.indeed.com/viewjob?jk=61d21259a8719b24) — REFORMATION
+- 📍 **Location:** Walnut Creek, CA, USA
+- 💰 **Salary:** $17–$19/hr
 - 🕒 **Posted:** 2026-12-20
 
-### [Program Manager of Technical Development](https://www.indeed.com/viewjob?jk=4b6a56bcb7588bbd) — DLB Associates
+### [Project Manager](https://www.indeed.com/viewjob?jk=6e49f2f366c9f8bb) — Convergent Energy and Power
 - 📍 **Location:** Remote, USA
-- 💰 **Salary:** $140k–$185k/yr
+- 💰 **Salary:** $190k–$250k/yr
+- 🕒 **Posted:** 2026-12-20
+
+### [Sr. Operations Specialist](https://www.indeed.com/viewjob?jk=e9b580aa8e23494a) — Private Client Services, LLC
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $52k–$66k/yr
 - 🕒 **Posted:** 2026-12-20
