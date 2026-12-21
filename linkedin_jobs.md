@@ -1,40 +1,44 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-21 00:21 UTC*
+*Last updated: 2026-12-21 08:44 UTC*
 
-**8 new role(s)** since last run · 8 total in last 4h
+**9 new role(s)** since last run · 9 total in last 4h
 
-### [Operations Manager for Superconducting Device Fabrication Facility](https://www.linkedin.com/jobs/view/4503624609/) — SLAC National Accelerator Laboratory
-- 📍 **Location:** Menlo Park, CA
-- 🕒 **Posted:** 2026-12-20
+### [Program Manager I, Supply Chain, Data Centers](https://www.linkedin.com/jobs/view/4503653637/) — Google
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-21
 
-### [Volunteer Project Manager](https://www.linkedin.com/jobs/view/4504530898/) — EthicWise AI
+### [Program Manager (II) [AQ-31810]](https://www.linkedin.com/jobs/view/4502818844/) — Aquent
+- 📍 **Location:** Sunnyvale, CA
+- 💰 **Salary:** $103.00/hr - $118.00/hr
+- 🕒 **Posted:** 2026-12-21
+
+### [Administrative Operations Coordinator – Gastroenterology](https://www.linkedin.com/jobs/view/4504568163/) — University of California, San Francisco
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-20
+- 🕒 **Posted:** 2026-12-21
 
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4502827917/) — CyberCoders
+### [New Platform Enablement Manager (HW/Ops Design Excellence)](https://www.linkedin.com/jobs/view/4469968967/) — Waymo
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-21
+
+### [Strategy and Operations](https://www.linkedin.com/jobs/view/4503638679/) — Digital Waffle
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-21
+
+### [Business Program Manager (III) [AQ-31818]](https://www.linkedin.com/jobs/view/4502824379/) — Aquent
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $108.00/hr - $130.00/hr
+- 🕒 **Posted:** 2026-12-21
+
+### [Quality Assurance Manager](https://www.linkedin.com/jobs/view/4496894632/) — OPM Biosciences
+- 📍 **Location:** Pleasanton, CA
+- 💰 **Salary:** $130,000.00/yr - $170,000.00/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Education Program Manager, Alpha - $200,000/year USD](https://www.linkedin.com/jobs/view/4501834841/) — Alpha School
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $200,000.00/yr - $200,000.00/yr
+- 🕒 **Posted:** 2026-12-21
+
+### [Technical Support Manager (Hybrid)](https://www.linkedin.com/jobs/view/4504563170/) — Cisco
 - 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-20
-
-### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4502837555/) — CyberCoders
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $185,000.00/yr - $215,000.00/yr
-- 🕒 **Posted:** 2026-12-20
-
-### [Project Manager, Facilities I](https://www.linkedin.com/jobs/view/4503625463/) — Sutter Health
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-20
-
-### [Strategic Project Manager](https://www.linkedin.com/jobs/view/4504535749/) — SPECTRAFORCE
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-20
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4502828896/) — CyberCoders
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
-- 🕒 **Posted:** 2026-12-20
-
-### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4502836548/) — CyberCoders
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $185,000.00/yr - $215,000.00/yr
-- 🕒 **Posted:** 2026-12-20
+- 🕒 **Posted:** 2026-12-21
