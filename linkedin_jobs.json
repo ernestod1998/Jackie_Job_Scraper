@@ -1,13 +1,24 @@
 {
-  "scraped_at": "2026-12-21 23:17 UTC",
-  "total": 52,
-  "new_count": 8,
+  "scraped_at": "2026-12-22 03:49 UTC",
+  "total": 29,
+  "new_count": 29,
   "jobs": [
     {
-      "company": "CMC Recruiting",
-      "title": "Research Program Manager",
+      "company": "One Life Counseling Center",
+      "title": "Program Coordinator, WHY (Whole Health For You) Collaborative",
+      "location": "San Carlos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504404129/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atlassian",
+      "title": "Revenue Onboarding Operations Specialist",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504883606/",
+      "url": "https://www.linkedin.com/jobs/view/4503147165/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -15,10 +26,55 @@
       ]
     },
     {
-      "company": "Merck",
-      "title": "Global Program Lead, Hybrid",
+      "company": "Webcor",
+      "title": "Project Coordinator",
+      "location": "Alameda, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505124410/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Intelliswift - An LTTS Company",
+      "title": "Project Manager with past hardware/mobile QA Testing background and teyail",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4494724410/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AZAD Engineering PC",
+      "title": "Office Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504407170/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Valerie Health",
+      "title": "AI Operations Specialist",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505101329/",
+      "url": "https://www.linkedin.com/jobs/view/4465839573/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$70,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Planned Companies",
+      "title": "Jr. Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505115729/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -26,33 +82,78 @@
       ]
     },
     {
-      "company": "Software Guidance & Assistance, Inc. (SGA, Inc.)",
-      "title": "Sr. Project Manager, Clinical AI & Analytics Solutions for a 12 months hybrid W2 contract in South San Francisco",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504083111/",
+      "company": "Stanford Medicine Children's Health",
+      "title": "Clinical Informatics Project Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505128077/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
-      "salary": "$91.94/hr - $91.94/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Palo Alto Networks",
-      "title": "GSOC Operations Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503115957/",
+      "company": "Box",
+      "title": "Recruiting Operations Manager",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490526106/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CVS Health",
+      "title": "Operations Manager-CA",
+      "location": "San Carlos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504869276/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$22.75/hr - $36.75/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Club Studio",
+      "title": "Operations Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504096487/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bosch Building Technologies North America",
+      "title": "Operations Manager",
+      "location": "Hayward, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504405086/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Valerie Health",
+      "title": "Agent Operations Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4469817237/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$200,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "DHL Supply Chain",
-      "title": "Senior Operations Manager (Operations Manager I)",
+      "title": "Operations Supervisor - Distribution",
       "location": "Livermore, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503451219/",
+      "url": "https://www.linkedin.com/jobs/view/4503451220/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -60,320 +161,10 @@
       ]
     },
     {
-      "company": "Odyssey",
-      "title": "Operations Manager, Workplace and Facilities",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504898750/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "salary": "$164,000.00/yr - $205,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fieldwire by Hilti",
-      "title": "Pipeline & Customer Operations Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502489128/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Campaign Operations Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503121703/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ABM Industries",
-      "title": "Lighting Project Manager",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505107010/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Parametrix",
-      "title": "Transportation Project Manager",
-      "location": "Emeryville, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504874963/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jabil",
-      "title": "Operations Project Manager II",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501835729/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503125361/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "salary": "$120,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cynch AI",
-      "title": "Project Manager, Practice Operations",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493834309/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503121554/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Path Forward Partners, Inc.",
-      "title": "Environmental Project Manager",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504079255/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Turner Construction Company",
-      "title": "Senior Project Manager - HCAI (Bay Area)",
-      "location": "San Rafael, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504078017/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aviation Institute of Maintenance",
-      "title": "Assistant Program Coordinator",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504072865/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Legarza Sports and More",
-      "title": "LEGARZA BASKETBALL PROGRAM COORDINATOR",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4485109303/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Career Group",
-      "title": "Operations Coordinator",
-      "location": "Los Gatos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504082269/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vaxcyte",
-      "title": "Manager, Quality Assurance",
-      "location": "San Carlos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503131455/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PetVet Care Centers",
-      "title": "Veterinary Receptionist (Care Coordinator) - Four Corners Veterinary Hospital",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504896753/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Senior Program Manager, Sustainability",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503135142/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hadrian",
-      "title": "Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503139236/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Honeywell Aerospace",
-      "title": "Program Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504888405/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rose International",
-      "title": "Senior Program Manager - Payroll Tax Compliance & Operations",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503123666/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Soho Square Solutions",
-      "title": "Sr Program Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489764917/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Teradyne",
-      "title": "Operations Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504077272/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HireArt",
-      "title": "Supply Chain Program Manager",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503121854/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Unicon Pharma Inc",
-      "title": "Project Manager \u2013 SAP RISE",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503127496/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Honeywell Aerospace",
-      "title": "Materials Program Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504889459/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "University of California, Berkeley",
-      "title": "Digital Health and AgeTech Program Manager (5219) Job #90314 - (CITRIS) The Center for Information Technology Research in the Interest of Society and the Banatao Institute",
-      "location": "Berkeley, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505103389/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "E-Solutions",
-      "title": "Application Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4504889370/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Galaxy i technologies Inc",
-      "title": "Senior Program Manager \u2013 BPO",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504014926/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Crescent Hotels & Resorts",
-      "title": "FRONT OFFICE MANAGER",
+      "company": "CVS Health",
+      "title": "Operations Supervisor",
       "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504864916/",
+      "url": "https://www.linkedin.com/jobs/view/4504862471/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -381,142 +172,22 @@
       ]
     },
     {
-      "company": "Blue River Technology",
-      "title": "IT Support Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504886832/",
+      "company": "ATR International",
+      "title": "Healthcare Staffing & Operations Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504077994/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
+      "salary": "$55.82/hr - $59.31/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Strategy",
-      "title": "Senior Customer Success Manager",
+      "company": "Early Warning",
+      "title": "Sr. Lead Product Program Manager, Paze",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504067752/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Blend",
-      "title": "Account Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4505100054/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Finch",
-      "title": "Manager, Account Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504884735/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cooler Master USA",
-      "title": "Front-End Account Manager (Cloud Service Provider)",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4471808670/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Supermicro",
-      "title": "Sr. Program Manager - Global Customer Questionnaires, Customer Site Visits & Customer Relations (29338)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504083343/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Checkr, Inc.",
-      "title": "Staff Product Manager, Client Activation & Onboarding (Truv Government)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504887914/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TSI Incorporated",
-      "title": "Sr. Account Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4504065887/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PwC",
-      "title": "Sales Operations Consulting Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490924405/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PwC",
-      "title": "Pricefx Implementation Lead - Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4463675036/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Compass Family Services",
-      "title": "Bilingual Case Manager, Compass SF HOME (Temporary)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498146141/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GSA",
-      "title": "AAS Senior Project Manager - Federal Acquisition Service",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504898805/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Premier Nutrition: The Good Energy People",
-      "title": "Sr. Program Manager, PMO",
-      "location": "Emeryville, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504088174/",
+      "url": "https://www.linkedin.com/jobs/view/4505121242/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -527,7 +198,7 @@
       "company": "CyberCoders",
       "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503125357/",
+      "url": "https://www.linkedin.com/jobs/view/4503141452/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "salary": "$110,000.00/yr - $160,000.00/yr",
@@ -536,32 +207,10 @@
       ]
     },
     {
-      "company": "FlowGen Labs",
-      "title": "People Operations",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504899630/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hadrian",
-      "title": "Strategy & Operations Associate",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503143000/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Mercedes-Benz Research & Development North America, Inc.",
-      "title": "AI Program Manager Intern",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504892557/",
+      "url": "https://www.linkedin.com/jobs/view/4503147257/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -569,10 +218,109 @@
       ]
     },
     {
-      "company": "Transdev North America",
-      "title": "Reservationist/Call Center Supervisor",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505111240/",
+      "company": "Rubrik",
+      "title": "Senior Product Strategy and Operations Program Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505113635/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Maxonic Inc.",
+      "title": "Infrastructure Project Manager",
+      "location": "Dublin, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489070161/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503133842/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rutherford + Chekene",
+      "title": "Structural Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504400339/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atlassian",
+      "title": "Manager, Strategic Customer Success",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503130865/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Enexus Global Inc.",
+      "title": "Program Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504090629/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Google",
+      "title": "Product Strategy and Operations, YouTube",
+      "location": "San Bruno, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504407199/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KLA",
+      "title": "IDeliver (Tier II) Operations Lead",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503138277/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ManpowerGroup",
+      "title": "Supply Chain Program Manager",
+      "location": "Foster City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505122076/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kforce Inc",
+      "title": "Finance Operations Analyst",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505124071/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -582,10 +330,21 @@
   ],
   "new_jobs": [
     {
-      "company": "Hadrian",
-      "title": "Program Manager",
+      "company": "One Life Counseling Center",
+      "title": "Program Coordinator, WHY (Whole Health For You) Collaborative",
+      "location": "San Carlos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504404129/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atlassian",
+      "title": "Revenue Onboarding Operations Specialist",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503139236/",
+      "url": "https://www.linkedin.com/jobs/view/4503147165/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -593,10 +352,10 @@
       ]
     },
     {
-      "company": "HireArt",
-      "title": "Supply Chain Program Manager",
-      "location": "Foster City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503121854/",
+      "company": "Webcor",
+      "title": "Project Coordinator",
+      "location": "Alameda, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505124410/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -604,10 +363,10 @@
       ]
     },
     {
-      "company": "Honeywell Aerospace",
-      "title": "Materials Program Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504889459/",
+      "company": "Intelliswift - An LTTS Company",
+      "title": "Project Manager with past hardware/mobile QA Testing background and teyail",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4494724410/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -615,10 +374,10 @@
       ]
     },
     {
-      "company": "Galaxy i technologies Inc",
-      "title": "Senior Program Manager \u2013 BPO",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504014926/",
+      "company": "AZAD Engineering PC",
+      "title": "Office Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504407170/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -626,10 +385,135 @@
       ]
     },
     {
-      "company": "PwC",
-      "title": "Pricefx Implementation Lead - Manager",
+      "company": "Valerie Health",
+      "title": "AI Operations Specialist",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4463675036/",
+      "url": "https://www.linkedin.com/jobs/view/4465839573/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$70,000.00/yr - $90,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Planned Companies",
+      "title": "Jr. Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505115729/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stanford Medicine Children's Health",
+      "title": "Clinical Informatics Project Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505128077/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Box",
+      "title": "Recruiting Operations Manager",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490526106/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CVS Health",
+      "title": "Operations Manager-CA",
+      "location": "San Carlos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504869276/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$22.75/hr - $36.75/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Club Studio",
+      "title": "Operations Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504096487/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bosch Building Technologies North America",
+      "title": "Operations Manager",
+      "location": "Hayward, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504405086/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Valerie Health",
+      "title": "Agent Operations Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4469817237/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$200,000.00/yr - $250,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DHL Supply Chain",
+      "title": "Operations Supervisor - Distribution",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503451220/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CVS Health",
+      "title": "Operations Supervisor",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504862471/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ATR International",
+      "title": "Healthcare Staffing & Operations Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504077994/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "salary": "$55.82/hr - $59.31/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Early Warning",
+      "title": "Sr. Lead Product Program Manager, Paze",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505121242/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -640,7 +524,7 @@
       "company": "CyberCoders",
       "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503125357/",
+      "url": "https://www.linkedin.com/jobs/view/4503141452/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "salary": "$110,000.00/yr - $160,000.00/yr",
@@ -649,10 +533,10 @@
       ]
     },
     {
-      "company": "Mercedes-Benz Research & Development North America, Inc.",
-      "title": "AI Program Manager Intern",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504892557/",
+      "url": "https://www.linkedin.com/jobs/view/4503147257/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -660,10 +544,109 @@
       ]
     },
     {
-      "company": "Transdev North America",
-      "title": "Reservationist/Call Center Supervisor",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505111240/",
+      "company": "Rubrik",
+      "title": "Senior Product Strategy and Operations Program Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505113635/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Maxonic Inc.",
+      "title": "Infrastructure Project Manager",
+      "location": "Dublin, CA",
+      "url": "https://www.linkedin.com/jobs/view/4489070161/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503133842/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rutherford + Chekene",
+      "title": "Structural Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504400339/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atlassian",
+      "title": "Manager, Strategic Customer Success",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503130865/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Enexus Global Inc.",
+      "title": "Program Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504090629/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Google",
+      "title": "Product Strategy and Operations, YouTube",
+      "location": "San Bruno, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504407199/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KLA",
+      "title": "IDeliver (Tier II) Operations Lead",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503138277/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ManpowerGroup",
+      "title": "Supply Chain Program Manager",
+      "location": "Foster City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505122076/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kforce Inc",
+      "title": "Finance Operations Analyst",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505124071/",
       "date_posted": "2026-12-21",
       "ats": "LinkedIn",
       "feeds": [
@@ -676,7 +659,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 1,
+    "location": 2,
     "stale": 0
   }
 }
