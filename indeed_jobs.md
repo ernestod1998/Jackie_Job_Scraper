@@ -1,96 +1,112 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-23 03:34 UTC*
+*Last updated: 2026-12-23 09:13 UTC*
 
-**19 new role(s)** since last run · 141 total in last 24h
+**22 new role(s)** since last run · 142 total in last 24h
 
-### [Digital Health and AgeTech Program Manager (5219) Job #90314 - (CITRIS) The Center for Information T](https://www.indeed.com/viewjob?jk=85edb5df8e71fce9) — University of California Berkeley
-- 📍 **Location:** Berkeley, CA, USA
-- 💰 **Salary:** $118k–$171k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Patient Service Representative II Urology Call Center](https://www.indeed.com/viewjob?jk=10b5ae5096eb785d) — Sutter Health
-- 📍 **Location:** Emeryville, CA, USA
-- 💰 **Salary:** $32.16–$45.02/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Patient Access Representative](https://www.indeed.com/viewjob?jk=2534884115d73613) — Sutter Health
-- 📍 **Location:** Oakland, CA, USA
-- 💰 **Salary:** $35.55–$41.85/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Sr Product Operations Manager - Gen AI](https://www.indeed.com/viewjob?jk=cf940cb6da76cbc6) — Uber
+### [Strategy & Operations Manager, Online Ordering](https://www.indeed.com/viewjob?jk=e2bdea2ab47099f2) — Uber
 - 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $171k/yr
-- 🕒 **Posted:** 2026-12-22
+- 💰 **Salary:** $106k–$118k/yr
+- 🕒 **Posted:** 2026-12-23
 
-### [Senior Project Manager](https://www.indeed.com/viewjob?jk=46b9d57960103f1d) — San Francisco Health Plan
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $125k–$150k/yr
-- 🕒 **Posted:** 2026-12-22
+### [Operations Manager](https://www.indeed.com/viewjob?jk=766f601ca221ad6a) — Speedy Delivery LLC
+- 📍 **Location:** Union City, CA, USA
+- 💰 **Salary:** $80k–$100k/yr
+- 🕒 **Posted:** 2026-12-23
 
-### [Project Coordinator](https://www.indeed.com/viewjob?jk=2ea873ebc9beac8b) — Intuitive (Intuitive Surgical)
-- 📍 **Location:** Sunnyvale, CA, USA
-- 💰 **Salary:** $104k–$177k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Sr Product Operations - Product](https://www.indeed.com/viewjob?jk=15b021c448a0e35a) — Uber
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $171k–$190k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Senior Account Manager - Drug Discovery, San Francisco Bay Area](https://www.indeed.com/viewjob?jk=04561712bae752d6) — Eurofins USA Discovery Services
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $120k–$155k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Cloud Technical Account Manager, ES - NAMER - US-AUTOMFG](https://www.indeed.com/viewjob?jk=69311b388ab2583a) — Amazon Web Services
-- 📍 **Location:** San Francisco, CA, USA
-- 💰 **Salary:** $131k–$178k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Office Manager - Hayward](https://www.indeed.com/viewjob?jk=f82c21254423991c) — Rubicon Programs
-- 📍 **Location:** Hayward, CA, USA
-- 💰 **Salary:** $27–$30/hr
-- 🕒 **Posted:** 2026-12-22
-
-### [Strategic Operations Lead, Infrastructure Supply Chain](https://www.indeed.com/viewjob?jk=97f9092c5969501d) — Meta
-- 📍 **Location:** Menlo Park, CA, USA
-- 💰 **Salary:** $151k–$210k/yr
-- 🕒 **Posted:** 2026-12-22
-
-### [Administrative Support Manager](https://www.indeed.com/viewjob?jk=f73d1b2fa632cf9d) — ABM Industries Inc.
+### [Consumer Loan Operations Manager](https://www.indeed.com/viewjob?jk=62a03dbf58fd8dd6) — Monterra Credit Union
 - 📍 **Location:** Redwood City, CA, USA
-- 💰 **Salary:** $120k/yr
+- 💰 **Salary:** $117k–$139k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [ASO Readiness Program Manager](https://www.indeed.com/viewjob?jk=4521d7ebd82a5d16) — Apple
+- 📍 **Location:** Cupertino, CA, USA
+- 💰 **Salary:** $176k–$312k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Development Project Manager](https://www.indeed.com/viewjob?jk=6624a11f42584151) — Clear Channel Outdoor
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $95k–$135k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Materials Project Manager](https://www.indeed.com/viewjob?jk=7ddb4acfd61140c6) — Bloom Energy
+- 📍 **Location:** San Jose, CA, USA
+- 💰 **Salary:** $134k–$194k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior UX Programs and Operations Lead, Google for Education](https://www.indeed.com/viewjob?jk=84404f2cdeca8516) — Google
+- 📍 **Location:** Mountain View, CA, USA
+- 💰 **Salary:** $159k–$230k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Navigation Program Manager](https://www.indeed.com/viewjob?jk=7df3490dca8e4539) — Roots Community Health Center
+- 📍 **Location:** San Jose, CA, USA
+- 🕒 **Posted:** 2026-12-23
+
+### [Field Safety Program Manager, Expert](https://www.indeed.com/viewjob?jk=29fa2275fe5d2ca2) — Pacific Gas and Electric
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $144k–$244k/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [Learning and Development Manager](https://www.indeed.com/viewjob?jk=7131578fb11c28ae) — S&S Activewear
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $100k–$120k/yr
-- 🕒 **Posted:** 2026-12-22
+### [Training Coordinator (Field Based)](https://www.indeed.com/viewjob?jk=386175e6304099e3) — Environmental Resources Management
+- 📍 **Location:** Walnut Creek, CA, USA
+- 💰 **Salary:** $44.23–$60.81/hr
+- 🕒 **Posted:** 2026-12-23
 
-### [Quality Assurance & Coaching Specialist- Commerical](https://www.indeed.com/viewjob?jk=9aeda67746f8378d) — Point32Health
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $22.45–$33.67/hr
-- 🕒 **Posted:** 2026-12-22
+### [Clinical Operations Assistant](https://www.indeed.com/viewjob?jk=9979e9b8e4368aaa) — STG International
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $41.62/hr
+- 🕒 **Posted:** 2026-12-23
 
-### [Executive Assistant & Admin Operations Manager](https://www.indeed.com/viewjob?jk=72a2e931e0c6a92c) — SEDRIC
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $85k–$100k/yr
-- 🕒 **Posted:** 2026-12-22
+### [Product Launch Manager, WW Marketing](https://www.indeed.com/viewjob?jk=ecf57135a550e80f) — Apple
+- 📍 **Location:** Cupertino, CA, USA
+- 💰 **Salary:** $150k–$226k/yr
+- 🕒 **Posted:** 2026-12-23
 
-### [AI Enablement Lead](https://www.indeed.com/viewjob?jk=93219afbc0c0334e) — St. Jude Children's Research Hospital
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $95k–$170k/yr
-- 🕒 **Posted:** 2026-12-22
+### [Case Manager](https://www.indeed.com/viewjob?jk=2d593ad6ef76f506) — Satellite Affordable Housing Associates
+- 📍 **Location:** Livermore, CA, USA
+- 💰 **Salary:** $38.46–$40.86/hr
+- 🕒 **Posted:** 2026-12-23
 
-### [Freelance Project Manager](https://www.indeed.com/viewjob?jk=fc7c3ef76be45783) — Syneos Health Commercial Solutions
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** 2026-12-22
+### [Bilingual Clinical Case Manager](https://www.indeed.com/viewjob?jk=3a74aa70aef86769) — La Familia
+- 📍 **Location:** Hayward, CA, USA
+- 💰 **Salary:** $29.05–$29.67/hr
+- 🕒 **Posted:** 2026-12-23
 
-### [Freelance Senior Project Manager](https://www.indeed.com/viewjob?jk=dec15c84e532d3f7) — Syneos Health Commercial Solutions
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** 2026-12-22
+### [Policy Enforcement Manager, Child Safety, YouTube Trust and Safety](https://www.indeed.com/viewjob?jk=ed27eff6b5daf258) — Youtube
+- 📍 **Location:** San Bruno, CA, USA
+- 💰 **Salary:** $116k–$166k/yr
+- 🕒 **Posted:** 2026-12-23
 
-### [Senior Key Account Manager - Trademarks](https://www.indeed.com/viewjob?jk=3b85217903be6dfc) — Questel
+### [Case Manager II (SC - Children's Social and Emotional Learning)](https://www.indeed.com/viewjob?jk=07008f317f6b2316) — City of Oakland, CA
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $87k–$107k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Executive Assistant & Program Coordinator](https://www.indeed.com/viewjob?jk=ec530ec0b133eccc) — Resmed
 - 📍 **Location:** Remote, USA
+- 🕒 **Posted:** 2026-12-23
+
+### [Student Wellness Case Manager](https://www.indeed.com/viewjob?jk=7813fd8ba3063483) — National University
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $51k–$69k/yr
+- 🕒 **Posted:** 2026-12-23
+
+### [Client Services Analyst](https://www.indeed.com/viewjob?jk=1fafc8b37fca6ffd) — ECMC Group
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $28–$32/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Digital Customer Care Community Manager](https://www.indeed.com/viewjob?jk=2093ce7b081f1215) — B Squared Media, LLC
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $21–$25/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [Preview Broker Senior Customer Success Manager](https://www.indeed.com/viewjob?jk=083673626cad0ba9) — Zillow
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $39.20–$65.90/hr
+- 🕒 **Posted:** 2026-12-23
+
+### [National Account Manager – Home Services](https://www.indeed.com/viewjob?jk=e3f488a8e729b165) — USA TODAY Co.
+- 📍 **Location:** Remote, USA
+- 💰 **Salary:** $60k–$65k/yr
 - 🕒 **Posted:** 2026-12-22
