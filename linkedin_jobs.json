@@ -1,25 +1,13 @@
 {
-  "scraped_at": "2026-12-24 09:29 UTC",
-  "total": 22,
-  "new_count": 21,
+  "scraped_at": "2026-12-24 21:16 UTC",
+  "total": 27,
+  "new_count": 27,
   "jobs": [
     {
-      "company": "Intuitive",
-      "title": "Program Manager, Endoluminal PMO",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497865795/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$170,700.00/yr - $289,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abbott",
-      "title": "Sr. Program Manager, R&D",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500094086/",
+      "company": "Aviation Schools Online",
+      "title": "Aircraft Mechanic Assistant Program Coordinator",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506304155/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -27,10 +15,10 @@
       ]
     },
     {
-      "company": "Sutter Health",
-      "title": "Stroke Clinical Program Coordinator III",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480737377/",
+      "company": "HireArt",
+      "title": "Communications & Event Program Coordinator",
+      "location": "Foster City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4495438187/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -38,21 +26,135 @@
       ]
     },
     {
-      "company": "UCSF Health",
-      "title": "IT Sr. Project Manager, Helen Diller Hospital",
+      "company": "Abode",
+      "title": "Clinical Case Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504950104/",
+      "url": "https://www.linkedin.com/jobs/view/4506195858/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "JustBacked",
+      "title": "Research Program Manager & Partnerships, RL Capabilities",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504231256/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PDS Health",
+      "title": "Operations Manager",
+      "location": "San Rafael, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490001124/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$30.00/hr - $40.25/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lyft",
+      "title": "Program Manager, AV Safety Policy & Programs",
+      "location": "San Francisco County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4482007422/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Intuit",
+      "title": "Staff GTM Planning and Operations Manager",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506305129/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Form Energy",
+      "title": "Supplier Operations Manager, Hardware Components",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481277471/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$84,540.00/yr - $133,666.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cumming Group",
+      "title": "Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497118457/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Molex",
+      "title": "Customer Quality Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4488255848/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Materials Project Manager - MCOS (B3)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504226436/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Form Energy",
+      "title": "Staff Project Manager",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4454850802/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$147,959.00/yr - $184,966.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504223754/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "TikTok",
-      "title": "Operational Deployment Program Manager - Trust and Safety, San Jose",
+      "title": "Program Manager, AI Transformation",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504990025/",
+      "url": "https://www.linkedin.com/jobs/view/4505217402/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -60,22 +162,10 @@
       ]
     },
     {
-      "company": "Intuitive",
-      "title": "Project Coordinator 3",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497881307/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$104,400.00/yr - $176,600.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuitive",
-      "title": "Project Manager, CMC",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464411090/",
+      "company": "Amazech Solutions",
+      "title": "Senior Customer Transformation Program Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504213954/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -83,132 +173,94 @@
       ]
     },
     {
-      "company": "CVS Health",
-      "title": "Operations Manager",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506135929/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$24.70/hr - $38.70/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Senior Building Operations Manager",
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497857650/",
+      "url": "https://www.linkedin.com/jobs/view/4504234088/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "salary": "$100.00/hr - $160.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cupertino Electric, Inc.",
-      "title": "Senior Project Manager - Public Infrastructure",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474104000/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Truebeck Construction",
-      "title": "Senior Project Manager",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481791854/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Google",
-      "title": "Program Manager, Cloud AI GTM Programs",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504970759/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Synopsys Inc",
-      "title": "Executive Program & Customer Success Leader",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489939370/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Truebeck Construction",
-      "title": "Project Manager",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4482003221/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lam Research",
-      "title": "Digital Transformation Program Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4462987403/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Johnson Controls",
-      "title": "Fire Project Manager",
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer",
       "location": "Livermore, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495179743/",
+      "url": "https://www.linkedin.com/jobs/view/4505221208/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "salary": "$60.00/hr - $70.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Corpay",
-      "title": "Operations Supervisor Vendor Enrollment",
-      "location": "Richmond, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504975215/",
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer \u2013 ILT & Training Curriculum Development",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505221224/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "salary": "$65.00/hr - $70.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "HDR",
-      "title": "Project Manager (Water)",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4417510611/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Siemens",
-      "title": "Senior Project Manager \u2013 Building Automation",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504958733/",
+      "url": "https://www.linkedin.com/jobs/view/4504214965/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504216868/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Form Energy",
+      "title": "Senior People Partner",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4476939063/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$128,662.00/yr - $160,807.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer \u2013 Trainer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505228029/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$60.00/hr - $70.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Sales Operations Solution Analyst",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497123244/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -216,22 +268,10 @@
       ]
     },
     {
-      "company": "Jobot",
-      "title": "Project Manager - Tenant Improvements/Interiors",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495432371/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$150,000.00/yr - $200,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BioSpace",
-      "title": "Document Management Project Manager",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506135825/",
+      "company": "Vertisystem (A MOURI Tech Company)",
+      "title": "Business Analyst-P2P",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506198687/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -239,10 +279,33 @@
       ]
     },
     {
-      "company": "Corpay",
-      "title": "Sales Leadership Program Enablement Manager",
-      "location": "Richmond, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504976168/",
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer \u2013 Technical Training W2 Locals",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505223147/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$65.00/yr - $70.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Enterprise Solutions Inc.",
+      "title": "Instructional Designer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505217461/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504219864/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -252,22 +315,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Intuitive",
-      "title": "Program Manager, Endoluminal PMO",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497865795/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$170,700.00/yr - $289,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abbott",
-      "title": "Sr. Program Manager, R&D",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500094086/",
+      "company": "Aviation Schools Online",
+      "title": "Aircraft Mechanic Assistant Program Coordinator",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506304155/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -275,21 +326,146 @@
       ]
     },
     {
-      "company": "Sutter Health",
-      "title": "Stroke Clinical Program Coordinator III",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480737377/",
+      "company": "HireArt",
+      "title": "Communications & Event Program Coordinator",
+      "location": "Foster City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4495438187/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abode",
+      "title": "Clinical Case Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506195858/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "JustBacked",
+      "title": "Research Program Manager & Partnerships, RL Capabilities",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504231256/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PDS Health",
+      "title": "Operations Manager",
+      "location": "San Rafael, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490001124/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$30.00/hr - $40.25/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lyft",
+      "title": "Program Manager, AV Safety Policy & Programs",
+      "location": "San Francisco County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4482007422/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Intuit",
+      "title": "Staff GTM Planning and Operations Manager",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506305129/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Form Energy",
+      "title": "Supplier Operations Manager, Hardware Components",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4481277471/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$84,540.00/yr - $133,666.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cumming Group",
+      "title": "Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497118457/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Molex",
+      "title": "Customer Quality Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4488255848/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Materials",
+      "title": "Materials Project Manager - MCOS (B3)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504226436/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Form Energy",
+      "title": "Staff Project Manager",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4454850802/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$147,959.00/yr - $184,966.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504223754/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "TikTok",
-      "title": "Operational Deployment Program Manager - Trust and Safety, San Jose",
+      "title": "Program Manager, AI Transformation",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504990025/",
+      "url": "https://www.linkedin.com/jobs/view/4505217402/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -297,22 +473,10 @@
       ]
     },
     {
-      "company": "Intuitive",
-      "title": "Project Coordinator 3",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497881307/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$104,400.00/yr - $176,600.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuitive",
-      "title": "Project Manager, CMC",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4464411090/",
+      "company": "Amazech Solutions",
+      "title": "Senior Customer Transformation Program Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504213954/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -320,132 +484,94 @@
       ]
     },
     {
-      "company": "CVS Health",
-      "title": "Operations Manager",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506135929/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$24.70/hr - $38.70/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Senior Building Operations Manager",
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497857650/",
+      "url": "https://www.linkedin.com/jobs/view/4504234088/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "salary": "$100.00/hr - $160.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cupertino Electric, Inc.",
-      "title": "Senior Project Manager - Public Infrastructure",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474104000/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Truebeck Construction",
-      "title": "Senior Project Manager",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481791854/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Google",
-      "title": "Program Manager, Cloud AI GTM Programs",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504970759/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Synopsys Inc",
-      "title": "Executive Program & Customer Success Leader",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489939370/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Truebeck Construction",
-      "title": "Project Manager",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4482003221/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lam Research",
-      "title": "Digital Transformation Program Manager",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4462987403/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Johnson Controls",
-      "title": "Fire Project Manager",
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer",
       "location": "Livermore, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495179743/",
+      "url": "https://www.linkedin.com/jobs/view/4505221208/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "salary": "$60.00/hr - $70.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Corpay",
-      "title": "Operations Supervisor Vendor Enrollment",
-      "location": "Richmond, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504975215/",
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer \u2013 ILT & Training Curriculum Development",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505221224/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
+      "salary": "$65.00/hr - $70.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "HDR",
-      "title": "Project Manager (Water)",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4417510611/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Siemens",
-      "title": "Senior Project Manager \u2013 Building Automation",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504958733/",
+      "url": "https://www.linkedin.com/jobs/view/4504214965/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504216868/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Form Energy",
+      "title": "Senior People Partner",
+      "location": "Berkeley, CA",
+      "url": "https://www.linkedin.com/jobs/view/4476939063/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$128,662.00/yr - $160,807.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer \u2013 Trainer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505228029/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$60.00/hr - $70.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Sales Operations Solution Analyst",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497123244/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -453,22 +579,10 @@
       ]
     },
     {
-      "company": "Jobot",
-      "title": "Project Manager - Tenant Improvements/Interiors",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4495432371/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$150,000.00/yr - $200,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BioSpace",
-      "title": "Document Management Project Manager",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506135825/",
+      "company": "Vertisystem (A MOURI Tech Company)",
+      "title": "Business Analyst-P2P",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506198687/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -476,10 +590,33 @@
       ]
     },
     {
-      "company": "Corpay",
-      "title": "Sales Leadership Program Enablement Manager",
-      "location": "Richmond, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504976168/",
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer \u2013 Technical Training W2 Locals",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505223147/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "salary": "$65.00/yr - $70.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Enterprise Solutions Inc.",
+      "title": "Instructional Designer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505217461/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Finezi Inc.",
+      "title": "Instructional Designer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504219864/",
       "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
@@ -492,7 +629,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 2,
+    "location": 4,
     "stale": 0
   }
 }
