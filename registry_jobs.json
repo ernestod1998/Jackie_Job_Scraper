@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 19:17 UTC",
-  "total": 254,
-  "new_count": 11,
+  "scraped_at": "2026-12-24 19:14 UTC",
+  "total": 260,
+  "new_count": 17,
   "jobs": [
     {
       "company": "10a Labs",
@@ -48,33 +48,77 @@
       ]
     },
     {
-      "company": "3dayblindscorporate",
-      "title": "Onboarding Field Trainer",
-      "location": "San Jose, CA, United States",
-      "url": "https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8196090003",
-      "date_posted": "2026-11-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "3dayblindscorporate",
-      "title": "Onboarding Field Trainer",
-      "location": "Oakland, CA, United States",
-      "url": "https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8197903003",
-      "date_posted": "2026-11-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "4dmoleculartherapeutics",
       "title": "AD, Clinical Operations (Contract)",
       "location": "Remote, United States",
       "url": "https://4dmoleculartherapeutics.com/careers/?gh_jid=4750914005",
       "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Enterprise Account Manager",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762094",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Enterprise Account Manager, Adyen for Platforms ",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762044",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Manager, Account Management - Adyen for Platforms",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8412805",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Employer Brand Program Manager, Events and Partnerships",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8049101",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Enterprise Account Manager",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6761918",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Enterprise Account Manager, Adyen for Platforms ",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762012",
+      "date_posted": "2026-12-24",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -415,7 +459,7 @@
       "title": "Incentive Operations Manager",
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
-      "date_posted": "2026-12-18",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -481,7 +525,7 @@
       "title": "Partner Support Operations Lead",
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5453322008",
-      "date_posted": "2026-12-14",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -525,7 +569,7 @@
       "title": "Program Manager, Corporate Accounting",
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
-      "date_posted": "2026-12-11",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -558,7 +602,7 @@
       "title": "Public Sector Partner Program Lead",
       "location": "New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5487213008",
-      "date_posted": "2026-12-10",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -569,7 +613,7 @@
       "title": "Resale Operations Lead",
       "location": "San Francisco, CA | New York City, NY",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468548008",
-      "date_posted": "2026-12-10",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -602,7 +646,7 @@
       "title": "Scaled Enablement Program Manager",
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
-      "date_posted": "2026-12-15",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -702,17 +746,6 @@
       "location": "Palo Alto, CA",
       "url": "https://boards.greenhouse.io/applovin/jobs/4737017006?gh_jid=4737017006",
       "date_posted": "2026-12-17",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Apptronik",
-      "title": "Strategy & Operations Associate",
-      "location": "Remote US",
-      "url": "https://boards.greenhouse.io/apptronik/jobs/6227425004?gh_jid=6227425004",
-      "date_posted": "2026-11-19",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -845,6 +878,17 @@
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/atoms/jobs/8980588002",
       "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8997998002",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1281,6 +1325,17 @@
     },
     {
       "company": "Atoms",
+      "title": "Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8997999002",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
       "title": "Payments and Risk Operations Lead",
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8853001002",
@@ -1326,9 +1381,9 @@
     {
       "company": "DoorDash",
       "title": "Account Manager, CPG",
-      "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Atlanta, GA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7612643",
-      "date_posted": "2026-12-16",
+      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494426",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1337,9 +1392,9 @@
     {
       "company": "DoorDash",
       "title": "Account Manager, CPG",
-      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8494426",
-      "date_posted": "2026-12-21",
+      "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Chicago, IL; Atlanta, GA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7612643",
+      "date_posted": "2026-12-16",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1359,9 +1414,9 @@
     {
       "company": "DoorDash",
       "title": "Account Manager, Enterprise Ad Sales",
-      "location": "Atlanta, GA; Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506767",
-      "date_posted": "2026-12-21",
+      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498507",
+      "date_posted": "2026-12-17",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1370,9 +1425,9 @@
     {
       "company": "DoorDash",
       "title": "Account Manager, Enterprise Ad Sales",
-      "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8498507",
-      "date_posted": "2026-12-17",
+      "location": "Atlanta, GA; Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8506767",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1538,6 +1593,17 @@
       "location": "New York, NY; Los Angeles, CA; Atlanta, GA; Chicago, IL; San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8497884",
       "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Manager, DashMart \u2013 Growth & Retention Strategy & Operations",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA; Tempe, AZ; Washington D.C.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8507322",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -1775,6 +1841,28 @@
       ]
     },
     {
+      "company": "earlymedical",
+      "title": "Patient Care Coordinator - Future Openings",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/earlymedical/jobs/4529715009",
+      "date_posted": "2026-12-01",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "earlymedical",
+      "title": "Patient Experience Advisor",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/earlymedical/jobs/4548460009",
+      "date_posted": "2026-12-12",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "earnin",
       "title": "Payroll Operations Specialist",
       "location": "Remote, US",
@@ -1920,8 +2008,8 @@
     {
       "company": "EoS Fitness",
       "title": "Member Experience Manager",
-      "location": "Montclair: Fremont Ave /Moreno St",
-      "url": "https://job-boards.greenhouse.io/eosfitness/jobs/4064861009",
+      "location": "Webster, TX: Gulf Fwy/W Bay Area Blvd (Baybrook)",
+      "url": "https://job-boards.greenhouse.io/eosfitness/jobs/4036344009",
       "date_posted": "2026-12-01",
       "ats": "Greenhouse",
       "feeds": [
@@ -1931,8 +2019,8 @@
     {
       "company": "EoS Fitness",
       "title": "Member Experience Manager",
-      "location": "Webster, TX: Gulf Fwy/W Bay Area Blvd (Baybrook)",
-      "url": "https://job-boards.greenhouse.io/eosfitness/jobs/4036344009",
+      "location": "Montclair: Fremont Ave /Moreno St",
+      "url": "https://job-boards.greenhouse.io/eosfitness/jobs/4064861009",
       "date_posted": "2026-12-01",
       "ats": "Greenhouse",
       "feeds": [
@@ -2011,6 +2099,17 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/evolver/jobs/4448781009",
       "date_posted": "2026-10-14",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "faire",
+      "title": "Sr. Program Manager",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -2314,6 +2413,17 @@
       ]
     },
     {
+      "company": "Goodfire",
+      "title": "Training Lead",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/goodfire/jobs/5362155008",
+      "date_posted": "2026-12-01",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Gotion",
       "title": "Energy Storage Systems (ESS) Project Manager",
       "location": "Fremont, California; Manteno, Illinois",
@@ -2425,17 +2535,6 @@
     },
     {
       "company": "GuidePoint Security",
-      "title": "Senior Project Manager",
-      "location": "Remote",
-      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6303828004?gh_jid=6303828004",
-      "date_posted": "2026-12-21",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GuidePoint Security",
       "title": "Senior Sales Operations Specialist (North Central)",
       "location": "Remote",
       "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6279020004?gh_jid=6279020004",
@@ -2494,7 +2593,7 @@
       "title": "Learning and Development Facilitator",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/harborglobal/jobs/5334760007",
-      "date_posted": "2026-12-22",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -2505,7 +2604,7 @@
       "title": "Program Lead, Harbor Academy & Early Talent Strategy ",
       "location": "Remote, United States",
       "url": "https://job-boards.greenhouse.io/harborglobal/jobs/5199689007",
-      "date_posted": "2026-07-30",
+      "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -2561,6 +2660,17 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/5272725007",
       "date_posted": "2026-10-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Higher Logic",
+      "title": "Account Manager",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/higherlogic/jobs/8230275003",
+      "date_posted": "2026-12-10",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -2644,6 +2754,17 @@
       ]
     },
     {
+      "company": "iCapital Network",
+      "title": "Account Manager- Associate",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8753584002",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "ID.me",
       "title": "Facilities & Security Operations Manager",
       "location": "Mountain View, California, United States",
@@ -2700,6 +2821,17 @@
     },
     {
       "company": "Fin",
+      "title": "Renewals Operations Manager",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8509699",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
       "title": "Senior Customer Success Manager",
       "location": "San Francisco, California",
       "url": "https://job-boards.greenhouse.io/intercom/jobs/8157881",
@@ -2721,77 +2853,11 @@
       ]
     },
     {
-      "company": "Justworks",
-      "title": "Project Manager, Financial Benefits",
-      "location": "Remote - U.S.A.",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8256848?gh_jid=8256848",
-      "date_posted": "2026-11-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Kikoff",
-      "title": "Associate Program Manager, Customer Experience ",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4517998009",
-      "date_posted": "2026-11-20",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Kikoff",
-      "title": "Marketing & Creative Operations Manager",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4476293009",
-      "date_posted": "2026-11-02",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Kikoff",
-      "title": "Product Operations Specialist",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4524378009",
-      "date_posted": "2026-12-16",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "KnowBe4",
-      "title": "Snr. Talent Management Program Manager (Remote)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8992482002",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "KoBold Metals",
-      "title": "Field Operations Lead, North America",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/koboldmetals/jobs/4735150005",
-      "date_posted": "2026-12-07",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Kodiak Robotics",
-      "title": "Product Strategy & Operations Associate",
-      "location": "Mountain View, CA",
-      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4418166009",
-      "date_posted": "2026-10-20",
+      "company": "jackmortonworldwide",
+      "title": "Account Manager - Experiential ",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"
@@ -2800,43 +2866,87 @@
   ],
   "new_jobs": [
     {
-      "company": "12twenty",
-      "title": "GTM Revenue Operations Manager",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/12twenty/jobs/4753528005",
-      "date_posted": "2026-11-19",
+      "company": "Adyen",
+      "title": "Enterprise Account Manager",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762094",
+      "date_posted": "2026-12-24",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "3dayblindscorporate",
-      "title": "Onboarding Field Trainer",
-      "location": "San Jose, CA, United States",
-      "url": "https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8196090003",
-      "date_posted": "2026-11-18",
+      "company": "Adyen",
+      "title": "Enterprise Account Manager, Adyen for Platforms ",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762044",
+      "date_posted": "2026-12-24",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "3dayblindscorporate",
-      "title": "Onboarding Field Trainer",
-      "location": "Oakland, CA, United States",
-      "url": "https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8197903003",
-      "date_posted": "2026-11-18",
+      "company": "Adyen",
+      "title": "Manager, Account Management - Adyen for Platforms",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8412805",
+      "date_posted": "2026-12-24",
       "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Anaplan",
-      "title": "Transformation & Process Program Manager",
-      "location": "San Ramon, United States",
-      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8994498002",
+      "company": "Adyen",
+      "title": "Senior Employer Brand Program Manager, Events and Partnerships",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/8049101",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Enterprise Account Manager",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6761918",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Adyen",
+      "title": "Senior Enterprise Account Manager, Adyen for Platforms ",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/adyen/jobs/6762012",
+      "date_posted": "2026-12-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8997998002",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8997999002",
       "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
@@ -2845,9 +2955,9 @@
     },
     {
       "company": "DoorDash",
-      "title": "Associate Manager - Dashmart, People Operations",
-      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511303",
+      "title": "Manager, DashMart \u2013 Growth & Retention Strategy & Operations",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA; Tempe, AZ; Washington D.C.",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8507322",
       "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
@@ -2855,10 +2965,32 @@
       ]
     },
     {
-      "company": "DoorDash",
-      "title": "Senior Associate, DashMart - Learning & Development Strategy & Operations",
-      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8511311",
+      "company": "earlymedical",
+      "title": "Patient Care Coordinator - Future Openings",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/earlymedical/jobs/4529715009",
+      "date_posted": "2026-12-01",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "earlymedical",
+      "title": "Patient Experience Advisor",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/earlymedical/jobs/4548460009",
+      "date_posted": "2026-12-12",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "faire",
+      "title": "Sr. Program Manager",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002",
       "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
@@ -2866,10 +2998,43 @@
       ]
     },
     {
-      "company": "GuidePoint Security",
-      "title": "Project Coordinator (Mid-Atlantic)",
-      "location": "Remote",
-      "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6306264004?gh_jid=6306264004",
+      "company": "Goodfire",
+      "title": "Training Lead",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/goodfire/jobs/5362155008",
+      "date_posted": "2026-12-01",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Higher Logic",
+      "title": "Account Manager",
+      "location": "US-Remote",
+      "url": "https://job-boards.greenhouse.io/higherlogic/jobs/8230275003",
+      "date_posted": "2026-12-10",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "iCapital Network",
+      "title": "Account Manager- Associate",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8753584002",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Renewals Operations Manager",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8509699",
       "date_posted": "2026-12-23",
       "ats": "Greenhouse",
       "feeds": [
@@ -2877,44 +3042,11 @@
       ]
     },
     {
-      "company": "Harbor",
-      "title": "Learning and Development Facilitator",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/harborglobal/jobs/5334760007",
-      "date_posted": "2026-12-22",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HeartFlow",
-      "title": "Sales Training Manager",
-      "location": "Remote, United States",
-      "url": "https://job-boards.greenhouse.io/heartflowinc/jobs/6298189004",
-      "date_posted": "2026-12-22",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Justworks",
-      "title": "Project Manager, Financial Benefits",
-      "location": "Remote - U.S.A.",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8256848?gh_jid=8256848",
-      "date_posted": "2026-11-10",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "KnowBe4",
-      "title": "Snr. Talent Management Program Manager (Remote)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8992482002",
-      "date_posted": "2026-12-18",
+      "company": "jackmortonworldwide",
+      "title": "Account Manager - Experiential ",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009",
+      "date_posted": "2026-12-21",
       "ats": "Greenhouse",
       "feeds": [
         "general"

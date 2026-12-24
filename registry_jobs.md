@@ -1,48 +1,72 @@
 # 🗃 Direct ATS Registry — Ops / Support / Care Roles
-*Last updated: 2026-12-23 19:17 UTC*
+*Last updated: 2026-12-24 19:14 UTC*
 
-**11 new role(s)** since last run · 254 total in current registry shard
+**17 new role(s)** since last run · 260 total in current registry shard
 
-### [GTM Revenue Operations Manager](https://job-boards.greenhouse.io/12twenty/jobs/4753528005) — 12twenty
-- 📍 **Location:** Remote
-- 🕒 **Posted:** 2026-11-19
+### [Enterprise Account Manager](https://job-boards.greenhouse.io/adyen/jobs/6762094) — Adyen
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-24
 
-### [Onboarding Field Trainer](https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8196090003) — 3dayblindscorporate
-- 📍 **Location:** San Jose, CA, United States
-- 🕒 **Posted:** 2026-11-18
+### [Enterprise Account Manager, Adyen for Platforms ](https://job-boards.greenhouse.io/adyen/jobs/6762044) — Adyen
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-24
 
-### [Onboarding Field Trainer](https://job-boards.greenhouse.io/3dayblindscorporate/jobs/8197903003) — 3dayblindscorporate
-- 📍 **Location:** Oakland, CA, United States
-- 🕒 **Posted:** 2026-11-18
+### [Manager, Account Management - Adyen for Platforms](https://job-boards.greenhouse.io/adyen/jobs/8412805) — Adyen
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-24
 
-### [Transformation & Process Program Manager](https://job-boards.greenhouse.io/anaplan/jobs/8994498002) — Anaplan
-- 📍 **Location:** San Ramon, United States
+### [Senior Employer Brand Program Manager, Events and Partnerships](https://job-boards.greenhouse.io/adyen/jobs/8049101) — Adyen
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-24
+
+### [Senior Enterprise Account Manager](https://job-boards.greenhouse.io/adyen/jobs/6761918) — Adyen
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-24
+
+### [Senior Enterprise Account Manager, Adyen for Platforms ](https://job-boards.greenhouse.io/adyen/jobs/6762012) — Adyen
+- 📍 **Location:** San Francisco
+- 🕒 **Posted:** 2026-12-24
+
+### [Operations Manager](https://job-boards.greenhouse.io/atoms/jobs/8997998002) — Atoms
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Associate Manager - Dashmart, People Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8511303) — DoorDash
-- 📍 **Location:** Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.
+### [Operations Manager](https://job-boards.greenhouse.io/cssmerge/jobs/8997999002) — Atoms
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Senior Associate, DashMart - Learning & Development Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8511311) — DoorDash
-- 📍 **Location:** Chicago, IL; Los Angeles, CA; New York City, NY; Phoenix, AZ; San Francisco, CA; Seattle, WA; Washington D.C.
+### [Manager, DashMart – Growth & Retention Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8507322) — DoorDash
+- 📍 **Location:** Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA; Seattle, WA; Tempe, AZ; Washington D.C.
 - 🕒 **Posted:** 2026-12-23
 
-### [Project Coordinator (Mid-Atlantic)](https://boards.greenhouse.io/guidepointsecurity/jobs/6306264004?gh_jid=6306264004) — GuidePoint Security
-- 📍 **Location:** Remote
+### [Patient Care Coordinator - Future Openings](https://job-boards.greenhouse.io/earlymedical/jobs/4529715009) — earlymedical
+- 📍 **Location:** US-Remote
+- 🕒 **Posted:** 2026-12-01
+
+### [Patient Experience Advisor](https://job-boards.greenhouse.io/earlymedical/jobs/4548460009) — earlymedical
+- 📍 **Location:** US-Remote
+- 🕒 **Posted:** 2026-12-12
+
+### [Sr. Program Manager](https://boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002) — faire
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-23
 
-### [Learning and Development Facilitator](https://job-boards.greenhouse.io/harborglobal/jobs/5334760007) — Harbor
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** 2026-12-22
+### [Training Lead](https://job-boards.greenhouse.io/goodfire/jobs/5362155008) — Goodfire
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-01
 
-### [Sales Training Manager](https://job-boards.greenhouse.io/heartflowinc/jobs/6298189004) — HeartFlow
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** 2026-12-22
+### [Account Manager](https://job-boards.greenhouse.io/higherlogic/jobs/8230275003) — Higher Logic
+- 📍 **Location:** US-Remote
+- 🕒 **Posted:** 2026-12-10
 
-### [Project Manager, Financial Benefits](https://boards.greenhouse.io/justworks/jobs/8256848?gh_jid=8256848) — Justworks
-- 📍 **Location:** Remote - U.S.A.
-- 🕒 **Posted:** 2026-11-10
+### [Account Manager- Associate](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8753584002) — iCapital Network
+- 📍 **Location:** Remote - United States
+- 🕒 **Posted:** 2026-11-24
 
-### [Snr. Talent Management Program Manager (Remote)](https://job-boards.greenhouse.io/knowbe4/jobs/8992482002) — KnowBe4
-- 📍 **Location:** Remote
-- 🕒 **Posted:** 2026-12-18
+### [Renewals Operations Manager](https://job-boards.greenhouse.io/intercom/jobs/8509699) — Fin
+- 📍 **Location:** San Francisco, California
+- 🕒 **Posted:** 2026-12-23
+
+### [Account Manager - Experiential ](https://job-boards.greenhouse.io/jackmortonworldwide/jobs/4539528009) — jackmortonworldwide
+- 📍 **Location:** San Francisco, California, United States
+- 🕒 **Posted:** 2026-12-21
