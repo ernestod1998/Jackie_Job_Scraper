@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 01:59 UTC",
-  "total": 34,
-  "new_count": 34,
+  "scraped_at": "2026-12-24 03:09 UTC",
+  "total": 35,
+  "new_count": 10,
   "jobs": [
     {
       "company": "Evolve Adolescent Behavioral Health",
@@ -15,12 +15,70 @@
       ]
     },
     {
+      "company": "Cooler Master USA",
+      "title": "Program Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4475846108/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aditi Consulting",
+      "title": "Project Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506115638/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
       "company": "Stanford Medicine Children's Health",
       "title": "Cleft and Craniofacial Program Manager",
       "location": "Palo Alto, CA",
       "url": "https://www.linkedin.com/jobs/view/4506115271/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ultimate Staffing",
+      "title": "Human Resources Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504955437/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "salary": "$27.00/hr - $36.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aquent",
+      "title": "Program Manager (III) [AQ-32287]",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503874193/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "salary": "$122.00/hr - $140.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aquent",
+      "title": "Program Manager (III) | Privacy &amp; Security Compliance [AQ-32286]",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503856884/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "salary": "$112.00/hr - $128.00/hr",
       "feeds": [
         "general"
       ]
@@ -37,21 +95,22 @@
       ]
     },
     {
-      "company": "XL Construction",
-      "title": "Project Manager",
-      "location": "Milpitas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503290699/",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503876260/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Stanford Medicine Children's Health",
-      "title": "NICH Patient Navigator - Field Based (Salinas Valley/Monterey County)",
-      "location": "Los Gatos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506111485/",
+      "company": "XL Construction",
+      "title": "Project Manager",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503290699/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -93,13 +152,12 @@
       ]
     },
     {
-      "company": "Aquent",
-      "title": "Program Manager (III) [AQ-32287]",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503874193/",
+      "company": "Airwallex",
+      "title": "Customer Success Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503853687/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
-      "salary": "$122.00/hr - $140.00/hr",
       "feeds": [
         "general"
       ]
@@ -117,10 +175,22 @@
       ]
     },
     {
-      "company": "Airwallex",
-      "title": "Customer Success Manager",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503853687/",
+      "url": "https://www.linkedin.com/jobs/view/4503868564/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stanford Medicine Children's Health",
+      "title": "NICH Patient Navigator - Field Based (Salinas Valley/Monterey County)",
+      "location": "Los Gatos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506111485/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -150,17 +220,6 @@
       ]
     },
     {
-      "company": "AECOM",
-      "title": "Project Manager Support Professional",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504309684/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Option Care Health",
       "title": "Clinical Care Transition Coordinator - San Francisco",
       "location": "San Francisco, CA",
@@ -172,12 +231,24 @@
       ]
     },
     {
-      "company": "University of California, San Francisco",
-      "title": "Research Data Operations Analyst",
+      "company": "BridgeBio",
+      "title": "Marketing Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504194128/",
+      "url": "https://www.linkedin.com/jobs/view/4504944280/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bayside Solutions",
+      "title": "Clinical Trial Assistant (CTA), Clinical Operations",
+      "location": "San Mateo County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504954079/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "salary": "$60.00/hr - $65.00/hr",
       "feeds": [
         "general"
       ]
@@ -187,17 +258,6 @@
       "title": "Project Manager",
       "location": "Fremont, CA",
       "url": "https://www.linkedin.com/jobs/view/4503669730/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cognizant",
-      "title": "Senior Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4504939306/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -216,10 +276,43 @@
       ]
     },
     {
-      "company": "AECOM",
-      "title": "Project Manager (Rail and Transit)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504303966/",
+      "company": "Vantedge Medical",
+      "title": "NPI Program Manager III Temporary",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504950187/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Insulet Corporation",
+      "title": "Clinical Account Manager - Northern California (Field Based)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504937780/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "UCSF Health",
+      "title": "Sr. IT Project Manager, Block 2",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504951112/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Oracle",
+      "title": "Program Manager 4",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503804530/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -239,10 +332,10 @@
       ]
     },
     {
-      "company": "San Francisco Public Utilities Commission",
-      "title": "Project Manager I \u2013 Wastewater Enterprise Capital Improvement Projects - Infrastructure \u2013 San Francisco Public Utilities Commission (5502)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503867027/",
+      "company": "Cumming Group",
+      "title": "Senior Project Manager, Labs",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503853857/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -250,10 +343,21 @@
       ]
     },
     {
-      "company": "UCSF Health",
-      "title": "Sr. IT Project Manager, Block 2",
+      "company": "Rippling",
+      "title": "Implementation Manager, Enterprise (Managed)",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504951112/",
+      "url": "https://www.linkedin.com/jobs/view/4504929909/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Uber Advertising",
+      "title": "Senior Associate, Global Ads Commercial Enablement",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503854879/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -284,99 +388,10 @@
       ]
     },
     {
-      "company": "Oracle",
-      "title": "Program Manager 4",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503804530/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sigmatron International",
-      "title": "Program Manager",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500455681/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $110,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zip",
-      "title": "Business Operations Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504934793/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Principal Consulting Group",
-      "title": "ERP Advisory Manager - Implementation Lead - 100% Remote - Generous Comp Package",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4468930611/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Senior Project Manager, Labs",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503853857/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rippling",
-      "title": "Implementation Manager, Enterprise (Managed)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504929909/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Ecolab",
       "title": "Global Corporate Account Manager",
       "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4504929827/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Senior Sales and Strategy Operations Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504925787/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Uber Advertising",
-      "title": "Senior Associate, Global Ads Commercial Enablement",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503854879/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -386,189 +401,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Evolve Adolescent Behavioral Health",
-      "title": "Program Coordinator - Recovery Specialist",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506105750/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stanford Medicine Children's Health",
-      "title": "Cleft and Craniofacial Program Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506115271/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atoms",
-      "title": "Operations Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503863590/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "XL Construction",
-      "title": "Project Manager",
-      "location": "Milpitas, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503290699/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stanford Medicine Children's Health",
-      "title": "NICH Patient Navigator - Field Based (Salinas Valley/Monterey County)",
-      "location": "Los Gatos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506111485/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Halo Industries, Inc.",
-      "title": "Senior NPI Project Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506132075/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "salary": "$140,000.00/yr - $160,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BDO USA",
-      "title": "ERP Solution Delivery Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503859680/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BDO USA",
-      "title": "ERP Solution Delivery Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503873166/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Program Manager (III) [AQ-32287]",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503874193/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "salary": "$122.00/hr - $140.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Aquent",
-      "title": "Business Program Manager [AQ-32288]",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503876101/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "salary": "$98.00/hr - $114.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Airwallex",
-      "title": "Customer Success Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503853687/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "San Francisco Giants",
-      "title": "People Operations Business Partner (Bilingual -Spanish Speaking)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506107696/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Descript",
-      "title": "People Partner",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506102858/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "AECOM",
-      "title": "Project Manager Support Professional",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504309684/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Option Care Health",
-      "title": "Clinical Care Transition Coordinator - San Francisco",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504926691/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "University of California, San Francisco",
-      "title": "Research Data Operations Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504194128/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Raymond West",
-      "title": "Project Manager",
+      "company": "Cooler Master USA",
+      "title": "Program Manager",
       "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503669730/",
+      "url": "https://www.linkedin.com/jobs/view/4475846108/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -576,10 +412,10 @@
       ]
     },
     {
-      "company": "Cognizant",
-      "title": "Senior Project Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4504939306/",
+      "company": "Aditi Consulting",
+      "title": "Project Manager",
+      "location": "Menlo Park, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506115638/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -587,55 +423,58 @@
       ]
     },
     {
-      "company": "UCSF Health",
-      "title": "IT Sr. Project Manager, Helen Diller Hospital",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504950104/",
+      "company": "Ultimate Staffing",
+      "title": "Human Resources Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504955437/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
+      "salary": "$27.00/hr - $36.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "AECOM",
-      "title": "Project Manager (Rail and Transit)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504303966/",
+      "company": "Aquent",
+      "title": "Program Manager (III) | Privacy &amp; Security Compliance [AQ-32286]",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503856884/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
+      "salary": "$112.00/hr - $128.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
       "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
+      "title": "Electrical Project Manager",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504928884/",
+      "url": "https://www.linkedin.com/jobs/view/4503876260/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "San Francisco Public Utilities Commission",
-      "title": "Project Manager I \u2013 Wastewater Enterprise Capital Improvement Projects - Infrastructure \u2013 San Francisco Public Utilities Commission (5502)",
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503867027/",
+      "url": "https://www.linkedin.com/jobs/view/4503868564/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
+      "salary": "$110,000.00/yr - $160,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "UCSF Health",
-      "title": "Sr. IT Project Manager, Block 2",
+      "company": "BridgeBio",
+      "title": "Marketing Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504951112/",
+      "url": "https://www.linkedin.com/jobs/view/4504944280/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -643,122 +482,33 @@
       ]
     },
     {
-      "company": "Russell Tobin",
-      "title": "Trust & Safety Analyst",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503851958/",
+      "company": "Bayside Solutions",
+      "title": "Clinical Trial Assistant (CTA), Clinical Operations",
+      "location": "San Mateo County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504954079/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
-      "salary": "$67.52/hr - $78.34/hr",
+      "salary": "$60.00/hr - $65.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Faire",
-      "title": "Sr. Program Manager",
+      "company": "Vantedge Medical",
+      "title": "NPI Program Manager III Temporary",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504950187/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Insulet Corporation",
+      "title": "Clinical Account Manager - Northern California (Field Based)",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504934770/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Oracle",
-      "title": "Program Manager 4",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503804530/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sigmatron International",
-      "title": "Program Manager",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500455681/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "salary": "$80,000.00/yr - $110,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zip",
-      "title": "Business Operations Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504934793/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Principal Consulting Group",
-      "title": "ERP Advisory Manager - Implementation Lead - 100% Remote - Generous Comp Package",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4468930611/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Senior Project Manager, Labs",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503853857/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rippling",
-      "title": "Implementation Manager, Enterprise (Managed)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504929909/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ecolab",
-      "title": "Global Corporate Account Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504929827/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PagerDuty",
-      "title": "Senior Sales and Strategy Operations Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504925787/",
-      "date_posted": "2026-12-23",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Uber Advertising",
-      "title": "Senior Associate, Global Ads Commercial Enablement",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4503854879/",
+      "url": "https://www.linkedin.com/jobs/view/4504937780/",
       "date_posted": "2026-12-23",
       "ats": "LinkedIn",
       "feeds": [
@@ -771,7 +521,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 3,
+    "location": 5,
     "stale": 0
   }
 }
