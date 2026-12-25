@@ -1,173 +1,124 @@
 {
-  "scraped_at": "2026-12-25 02:59 UTC",
-  "total": 15,
-  "new_count": 3,
+  "scraped_at": "2026-12-25 09:33 UTC",
+  "total": 11,
+  "new_count": 11,
   "jobs": [
     {
-      "company": "Community Youth Center of San Francisco (CYC)",
-      "title": "Program Coordinator - YAWL Work Based Learning",
+      "company": "Nokia",
+      "title": "R&D HW Optical Components Program Manager",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4397156509/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BayOne Solutions",
+      "title": "Instructional Designer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505248126/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Helix Electric",
+      "title": "Project Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4445994779/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HDR",
+      "title": "Senior Project Manager (Water)",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4417512578/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lam Research",
+      "title": "Digital Transformation Program Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4462985365/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Associate Manager, Foundational Products -  Strategy & Operations",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504244058/",
-      "date_posted": "2026-12-24",
+      "url": "https://www.linkedin.com/jobs/view/4452853350/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Community Youth Center of San Francisco (CYC)",
-      "title": "Program Coordinator - YAWL Young Adult Job Centers",
+      "company": "Lockton",
+      "title": "Senior Account Manager - Private Equity",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504224941/",
-      "date_posted": "2026-12-24",
+      "url": "https://www.linkedin.com/jobs/view/4498296234/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Momentum for Health",
-      "title": "HR Generalist II **Temporary position**",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500526777/",
-      "date_posted": "2026-12-24",
+      "company": "Nokia",
+      "title": "NI People Partner, IP Networks",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503516732/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Community Youth Center of San Francisco (CYC)",
-      "title": "Program Leader (Balboa ASP)",
+      "company": "Nokia",
+      "title": "NI People Partner, Hyperscaler & Cloud Majors",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503533143/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nokia",
+      "title": "NI People Partner, Optical Networks",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503526437/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504243116/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Community Youth Center of San Francisco (CYC)",
-      "title": "Program Leader (Elementary ASP)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504240246/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Community Youth Center of San Francisco (CYC)",
-      "title": "Program Leader - Aptos",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504238280/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504233596/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$120,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calibi Consulting",
-      "title": "Sr. Sales Onboarding Manager, GTM Enablement(Contract)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504228714/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Thorn",
-      "title": "Account Manager- Remote (US based)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506313692/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504227715/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Creative Circle",
-      "title": "Webinar Program Manager - B2B, Live Streaming",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504228569/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$100.00/hr - $160.00/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504242049/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $160,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504220972/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sutter Health",
-      "title": "Patient Services Representative II",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505213800/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Abbott",
-      "title": "Senior Sales Operations Analyst",
-      "location": "Alameda, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501081160/",
-      "date_posted": "2026-12-24",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -176,36 +127,122 @@
   ],
   "new_jobs": [
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504233596/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "salary": "$120,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Calibi Consulting",
-      "title": "Sr. Sales Onboarding Manager, GTM Enablement(Contract)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504228714/",
-      "date_posted": "2026-12-24",
+      "company": "Nokia",
+      "title": "R&D HW Optical Components Program Manager",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4397156509/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504220972/",
-      "date_posted": "2026-12-24",
+      "company": "BayOne Solutions",
+      "title": "Instructional Designer",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505248126/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Helix Electric",
+      "title": "Project Manager",
+      "location": "Oakland, CA",
+      "url": "https://www.linkedin.com/jobs/view/4445994779/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "HDR",
+      "title": "Senior Project Manager (Water)",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4417512578/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lam Research",
+      "title": "Digital Transformation Program Manager",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4462985365/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Associate Manager, Foundational Products -  Strategy & Operations",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4452853350/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lockton",
+      "title": "Senior Account Manager - Private Equity",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498296234/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nokia",
+      "title": "NI People Partner, IP Networks",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503516732/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nokia",
+      "title": "NI People Partner, Hyperscaler & Cloud Majors",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503533143/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nokia",
+      "title": "NI People Partner, Optical Networks",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4503526437/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]

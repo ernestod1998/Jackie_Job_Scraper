@@ -1,18 +1,48 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-25 02:59 UTC*
+*Last updated: 2026-12-25 09:33 UTC*
 
-**3 new role(s)** since last run · 15 total in last 4h
+**11 new role(s)** since last run · 11 total in last 4h
 
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504233596/) — CyberCoders
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-24
+### [R&D HW Optical Components Program Manager](https://www.linkedin.com/jobs/view/4397156509/) — Nokia
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-25
 
-### [Sr. Sales Onboarding Manager, GTM Enablement(Contract)](https://www.linkedin.com/jobs/view/4504228714/) — Calibi Consulting
+### [Instructional Designer](https://www.linkedin.com/jobs/view/4505248126/) — BayOne Solutions
+- 📍 **Location:** Livermore, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4445994779/) — Helix Electric
+- 📍 **Location:** Oakland, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Senior Project Manager (Water)](https://www.linkedin.com/jobs/view/4417512578/) — HDR
+- 📍 **Location:** Walnut Creek, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Digital Transformation Program Manager](https://www.linkedin.com/jobs/view/4462985365/) — Lam Research
+- 📍 **Location:** Fremont, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Associate Manager, Foundational Products -  Strategy & Operations](https://www.linkedin.com/jobs/view/4452853350/) — DoorDash
 - 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-24
+- 🕒 **Posted:** 2026-12-25
 
-### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4504220972/) — CyberCoders
+### [Senior Account Manager - Private Equity](https://www.linkedin.com/jobs/view/4498296234/) — Lockton
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $185,000.00/yr - $215,000.00/yr
-- 🕒 **Posted:** 2026-12-24
+- 🕒 **Posted:** 2026-12-25
+
+### [NI People Partner, IP Networks](https://www.linkedin.com/jobs/view/4503516732/) — Nokia
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [NI People Partner, Hyperscaler & Cloud Majors](https://www.linkedin.com/jobs/view/4503533143/) — Nokia
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [NI People Partner, Optical Networks](https://www.linkedin.com/jobs/view/4503526437/) — Nokia
+- 📍 **Location:** Sunnyvale, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Associate Market Manager PWM](https://www.linkedin.com/jobs/view/4486302866/) — Morgan Stanley
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-25
