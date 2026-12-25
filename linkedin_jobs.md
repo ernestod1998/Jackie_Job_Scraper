@@ -1,124 +1,85 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-24 21:16 UTC*
+*Last updated: 2026-12-25 01:55 UTC*
 
-**27 new role(s)** since last run · 27 total in last 4h
+**19 new role(s)** since last run · 19 total in last 4h
 
-### [Aircraft Mechanic Assistant Program Coordinator](https://www.linkedin.com/jobs/view/4506304155/) — Aviation Schools Online
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Communications & Event Program Coordinator](https://www.linkedin.com/jobs/view/4495438187/) — HireArt
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Clinical Case Manager](https://www.linkedin.com/jobs/view/4506195858/) — Abode
+### [Program Leader (Balboa ASP)](https://www.linkedin.com/jobs/view/4504243116/) — Community Youth Center of San Francisco (CYC)
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Research Program Manager & Partnerships, RL Capabilities](https://www.linkedin.com/jobs/view/4504231256/) — JustBacked
+### [Program Coordinator - YAWL Work Based Learning](https://www.linkedin.com/jobs/view/4504244058/) — Community Youth Center of San Francisco (CYC)
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Operations Manager](https://www.linkedin.com/jobs/view/4490001124/) — PDS Health
-- 📍 **Location:** San Rafael, CA
-- 💰 **Salary:** $30.00/hr - $40.25/hr
-- 🕒 **Posted:** 2026-12-24
-
-### [Program Manager, AV Safety Policy & Programs](https://www.linkedin.com/jobs/view/4482007422/) — Lyft
-- 📍 **Location:** San Francisco County, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Staff GTM Planning and Operations Manager](https://www.linkedin.com/jobs/view/4506305129/) — Intuit
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Supplier Operations Manager, Hardware Components](https://www.linkedin.com/jobs/view/4481277471/) — Form Energy
-- 📍 **Location:** Berkeley, CA
-- 💰 **Salary:** $84,540.00/yr - $133,666.00/yr
-- 🕒 **Posted:** 2026-12-24
-
-### [Project Manager](https://www.linkedin.com/jobs/view/4497118457/) — Cumming Group
+### [Program Coordinator - YAWL Young Adult Job Centers](https://www.linkedin.com/jobs/view/4504224941/) — Community Youth Center of San Francisco (CYC)
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Customer Quality Manager](https://www.linkedin.com/jobs/view/4488255848/) — Molex
-- 📍 **Location:** Fremont, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Materials Project Manager - MCOS (B3)](https://www.linkedin.com/jobs/view/4504226436/) — Applied Materials
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Staff Project Manager](https://www.linkedin.com/jobs/view/4454850802/) — Form Energy
-- 📍 **Location:** Berkeley, CA
-- 💰 **Salary:** $147,959.00/yr - $184,966.00/yr
-- 🕒 **Posted:** 2026-12-24
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504223754/) — CyberCoders
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
-- 🕒 **Posted:** 2026-12-24
-
-### [Program Manager, AI Transformation](https://www.linkedin.com/jobs/view/4505217402/) — TikTok
+### [HR Generalist II **Temporary position**](https://www.linkedin.com/jobs/view/4500526777/) — Momentum for Health
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Senior Customer Transformation Program Manager](https://www.linkedin.com/jobs/view/4504213954/) — Amazech Solutions
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Webinar Program Manager - B2B, Live Streaming](https://www.linkedin.com/jobs/view/4504234088/) — Creative Circle
+### [Program Leader - Aptos](https://www.linkedin.com/jobs/view/4504238280/) — Community Youth Center of San Francisco (CYC)
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $100.00/hr - $160.00/hr
 - 🕒 **Posted:** 2026-12-24
 
-### [Instructional Designer](https://www.linkedin.com/jobs/view/4505221208/) — Finezi Inc.
-- 📍 **Location:** Livermore, CA
-- 💰 **Salary:** $60.00/hr - $70.00/hr
-- 🕒 **Posted:** 2026-12-24
-
-### [Instructional Designer – ILT & Training Curriculum Development](https://www.linkedin.com/jobs/view/4505221224/) — Finezi Inc.
-- 📍 **Location:** Livermore, CA
-- 💰 **Salary:** $65.00/hr - $70.00/hr
-- 🕒 **Posted:** 2026-12-24
-
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504214965/) — CyberCoders
+### [Program Leader (Elementary ASP)](https://www.linkedin.com/jobs/view/4504240246/) — Community Youth Center of San Francisco (CYC)
 - 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
 - 🕒 **Posted:** 2026-12-24
 
-### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4504216868/) — CyberCoders
+### [Account Manager- Remote (US based)](https://www.linkedin.com/jobs/view/4506313692/) — Thorn
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-24
+
+### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4504227715/) — CyberCoders
 - 📍 **Location:** San Jose, CA
 - 💰 **Salary:** $185,000.00/yr - $215,000.00/yr
 - 🕒 **Posted:** 2026-12-24
 
-### [Senior People Partner](https://www.linkedin.com/jobs/view/4476939063/) — Form Energy
-- 📍 **Location:** Berkeley, CA
-- 💰 **Salary:** $128,662.00/yr - $160,807.00/yr
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504242049/) — CyberCoders
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
 - 🕒 **Posted:** 2026-12-24
 
-### [Instructional Designer – Trainer](https://www.linkedin.com/jobs/view/4505228029/) — Finezi Inc.
+### [Instructional Designer](https://www.linkedin.com/jobs/view/4505207926/) — BayOne Solutions
 - 📍 **Location:** Livermore, CA
-- 💰 **Salary:** $60.00/hr - $70.00/hr
+- 💰 **Salary:** $60.00/hr - $64.00/hr
 - 🕒 **Posted:** 2026-12-24
 
-### [Sales Operations Solution Analyst](https://www.linkedin.com/jobs/view/4497123244/) — NVIDIA
-- 📍 **Location:** Santa Clara, CA
+### [HR Generalist](https://www.linkedin.com/jobs/view/4506316305/) — AEM
+- 📍 **Location:** Hayward, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Business Analyst-P2P](https://www.linkedin.com/jobs/view/4506198687/) — Vertisystem (A MOURI Tech Company)
-- 📍 **Location:** Santa Clara, CA
+### [People Operations Generalist](https://www.linkedin.com/jobs/view/4504233365/) — Jerry
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Instructional Designer – Technical Training W2 Locals](https://www.linkedin.com/jobs/view/4505223147/) — Finezi Inc.
-- 📍 **Location:** Livermore, CA
-- 💰 **Salary:** $65.00/yr - $70.00/yr
+### [People Operations & Compliance Specialist](https://www.linkedin.com/jobs/view/4504226663/) — Jerry
+- 📍 **Location:** Palo Alto, CA
 - 🕒 **Posted:** 2026-12-24
 
-### [Instructional Designer](https://www.linkedin.com/jobs/view/4505217461/) — Enterprise Solutions Inc.
-- 📍 **Location:** Livermore, CA
+### [Office Manager](https://www.linkedin.com/jobs/view/4506306726/) — 2B Living Property Management
+- 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-24
 
-### [Instructional Designer](https://www.linkedin.com/jobs/view/4504219864/) — Finezi Inc.
-- 📍 **Location:** Livermore, CA
+### [HR Generalist](https://www.linkedin.com/jobs/view/4504228494/) — Jerry
+- 📍 **Location:** Palo Alto, CA
+- 🕒 **Posted:** 2026-12-24
+
+### [Project Manager](https://www.linkedin.com/jobs/view/4506303994/) — Actalent
+- 📍 **Location:** Fremont, CA
+- 💰 **Salary:** $67.00/hr - $72.00/hr
+- 🕒 **Posted:** 2026-12-24
+
+### [Patient Services Representative II](https://www.linkedin.com/jobs/view/4505213800/) — Sutter Health
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-24
+
+### [Webinar Program Manager - B2B, Live Streaming](https://www.linkedin.com/jobs/view/4504228569/) — Creative Circle
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $100.00/hr - $160.00/hr
+- 🕒 **Posted:** 2026-12-24
+
+### [Senior Sales Operations Analyst](https://www.linkedin.com/jobs/view/4501081160/) — Abbott
+- 📍 **Location:** Alameda, CA
 - 🕒 **Posted:** 2026-12-24
