@@ -1,48 +1,67 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-25 09:33 UTC*
+*Last updated: 2026-12-25 21:16 UTC*
 
-**11 new role(s)** since last run · 11 total in last 4h
+**15 new role(s)** since last run · 15 total in last 4h
 
-### [R&D HW Optical Components Program Manager](https://www.linkedin.com/jobs/view/4397156509/) — Nokia
-- 📍 **Location:** Sunnyvale, CA
+### [TikTok Shop - Customer Experience & Product Program Manager](https://www.linkedin.com/jobs/view/4505258648/) — TikTok
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Instructional Designer](https://www.linkedin.com/jobs/view/4505248126/) — BayOne Solutions
-- 📍 **Location:** Livermore, CA
+### [TikTok Shop - Arbitration Strategy Program Manager](https://www.linkedin.com/jobs/view/4505268253/) — TikTok
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4445994779/) — Helix Electric
-- 📍 **Location:** Oakland, CA
+### [Sales Enablement Manager](https://www.linkedin.com/jobs/view/4497366051/) — Bloom Energy
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Senior Project Manager (Water)](https://www.linkedin.com/jobs/view/4417512578/) — HDR
-- 📍 **Location:** Walnut Creek, CA
+### [Moderation Quality Assurance Specialist](https://www.linkedin.com/jobs/view/4506374297/) — TikTok USDS Joint Venture
+- 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Digital Transformation Program Manager](https://www.linkedin.com/jobs/view/4462985365/) — Lam Research
-- 📍 **Location:** Fremont, CA
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4488578543/) — CyberCoders
+- 📍 **Location:** Santa Clara, CA
+- 💰 **Salary:** $120,000.00/yr - $200,000.00/yr
 - 🕒 **Posted:** 2026-12-25
 
-### [Associate Manager, Foundational Products -  Strategy & Operations](https://www.linkedin.com/jobs/view/4452853350/) — DoorDash
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504282001/) — CyberCoders
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Associate Project Manager, Real Estate Development](https://www.linkedin.com/jobs/view/4506366502/) — Abode
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [Senior Account Manager - Private Equity](https://www.linkedin.com/jobs/view/4498296234/) — Lockton
+### [Senior Program Manager, Network Infrastructure](https://www.linkedin.com/jobs/view/4497251643/) — Fastly
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [NI People Partner, IP Networks](https://www.linkedin.com/jobs/view/4503516732/) — Nokia
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [NI People Partner, Hyperscaler & Cloud Majors](https://www.linkedin.com/jobs/view/4503533143/) — Nokia
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [NI People Partner, Optical Networks](https://www.linkedin.com/jobs/view/4503526437/) — Nokia
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** 2026-12-25
-
-### [Associate Market Manager PWM](https://www.linkedin.com/jobs/view/4486302866/) — Morgan Stanley
+### [Staff Project Manager, Professional Services](https://www.linkedin.com/jobs/view/4481604435/) — OpenGov Inc.
 - 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Global Rewards Program Manager](https://www.linkedin.com/jobs/view/4484391168/) — Applied Materials
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Webinar Program Manager - B2B, Live Streaming](https://www.linkedin.com/jobs/view/4504262925/) — Creative Circle
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $100.00/hr - $160.00/hr
+- 🕒 **Posted:** 2026-12-25
+
+### [ERM Program Manager](https://www.linkedin.com/jobs/view/4472680604/) — Marvell Technology
+- 📍 **Location:** Santa Clara, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [TikTok Shop - Customer Experience Strategy & Product Program Manager](https://www.linkedin.com/jobs/view/4505273051/) — TikTok
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [TikTok Shop - Customer Experience Strategy & Product Lead](https://www.linkedin.com/jobs/view/4505269184/) — TikTok
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-25
+
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504262934/) — CyberCoders
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
 - 🕒 **Posted:** 2026-12-25
