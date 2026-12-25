@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 22:04 UTC",
+  "scraped_at": "2026-12-25 22:00 UTC",
   "total": 5,
-  "new_count": 2,
+  "new_count": 0,
   "jobs": [
     {
       "company": "County of San Mateo",
@@ -64,32 +64,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "County of San Mateo",
-      "title": "Program Coordinator I - Probation Department (County Promotional Only)",
-      "location": "County of San Mateo, CA",
-      "url": "https://www.governmentjobs.com/jobs/5582358-0/program-coordinator-i-probation-department-county-promotional-only",
-      "date_posted": "",
-      "salary": "$93,808.00 - $117,270.40 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "City of San Jose",
-      "title": "Program Manager (Revenue Management) - Department of Finance",
-      "location": "San Jose",
-      "url": "https://www.governmentjobs.com/jobs/5578483-0/program-manager-revenue-management-department-of-finance",
-      "date_posted": "",
-      "salary": "$138,531.12 - $180,092.64 Annually",
-      "ats": "NEOGOV",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
