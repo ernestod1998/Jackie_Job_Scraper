@@ -1,52 +1,106 @@
 {
-  "scraped_at": "2026-12-26 02:53 UTC",
-  "total": 4,
-  "new_count": 2,
+  "scraped_at": "2026-12-26 09:08 UTC",
+  "total": 9,
+  "new_count": 9,
   "jobs": [
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
+      "company": "Intuitive",
+      "title": "Sr. Labeling Project Manager",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498595541/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "salary": "$144,900.00/yr - $245,300.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Manager, Sales Strategy & Operations",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504289054/",
-      "date_posted": "2026-12-25",
+      "url": "https://www.linkedin.com/jobs/view/4488578343/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $160,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504273610/",
-      "date_posted": "2026-12-25",
+      "company": "Cupertino Electric, Inc.",
+      "title": "Senior Project Manager - Public Infrastructure",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4473999111/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Creative Circle",
-      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "company": "Johnson Controls",
+      "title": "Associate Project Manager",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498870654/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "salary": "$87,800.00/yr - $120,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aquent",
+      "title": "Business Program Manager (III) [AQ-32452]",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504275562/",
-      "date_posted": "2026-12-25",
+      "url": "https://www.linkedin.com/jobs/view/4504253812/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$100.00/hr - $160.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504281139/",
-      "date_posted": "2026-12-25",
+      "company": "Aquent",
+      "title": "Program Manager (II) [AQ-32444]",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504255723/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$120,000.00/yr - $180,000.00/yr",
+      "salary": "$103.00/hr - $118.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Telecare Corporation",
+      "title": "Case Manager - Dual Diagnosis - Mental Health 160",
+      "location": "San Carlos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4482785440/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Teli Labs",
+      "title": "People Partner",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505292072/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
@@ -54,25 +108,103 @@
   ],
   "new_jobs": [
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504289054/",
-      "date_posted": "2026-12-25",
+      "company": "Intuitive",
+      "title": "Sr. Labeling Project Manager",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498595541/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $160,000.00/yr",
+      "salary": "$144,900.00/yr - $245,300.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504273610/",
-      "date_posted": "2026-12-25",
+      "company": "DoorDash",
+      "title": "Manager, Sales Strategy & Operations",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4488578343/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cupertino Electric, Inc.",
+      "title": "Senior Project Manager - Public Infrastructure",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4473999111/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Johnson Controls",
+      "title": "Associate Project Manager",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498870654/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "salary": "$87,800.00/yr - $120,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aquent",
+      "title": "Business Program Manager (III) [AQ-32452]",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504253812/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Aquent",
+      "title": "Program Manager (II) [AQ-32444]",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504255723/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "salary": "$103.00/hr - $118.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Telecare Corporation",
+      "title": "Case Manager - Dual Diagnosis - Mental Health 160",
+      "location": "San Carlos, CA",
+      "url": "https://www.linkedin.com/jobs/view/4482785440/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Teli Labs",
+      "title": "People Partner",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505292072/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
@@ -83,7 +215,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 1,
+    "location": 0,
     "stale": 0
   }
 }
