@@ -856,12 +856,12 @@
     "ashby:a37": {
       "ats": "ashby",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "a37",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "a37",
       "sources": [
         "wayback-cdx"
@@ -982,12 +982,12 @@
     "ashby:able": {
       "ats": "ashby",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "able",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "able",
       "sources": [
         "wayback-cdx"
@@ -1619,17 +1619,17 @@
     "ashby:arketa\\": {
       "ats": "ashby",
       "baseline_complete": false,
-      "failure_count": 2,
+      "failure_count": 3,
       "feed": "general",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-26",
       "name": "Arketa",
       "promoted_until": null,
-      "retry_after": null,
+      "retry_after": "2027-01-25",
       "slug": "arketa\\",
       "sources": [
         "yc-hiring-careers"
       ],
-      "status": "candidate"
+      "status": "inactive"
     },
     "ashby:arq": {
       "ats": "ashby",
@@ -6151,6 +6151,21 @@
       "slug": "glide",
       "sources": [
         "simplify"
+      ],
+      "status": "active"
+    },
+    "ashby:glimpse": {
+      "ats": "ashby",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Glimpse",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "glimpse",
+      "sources": [
+        "yc-hiring-homepage"
       ],
       "status": "active"
     },
@@ -11954,6 +11969,21 @@
       ],
       "status": "inactive"
     },
+    "ashby:rabc": {
+      "ats": "ashby",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "rabc",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "rabc",
+      "sources": [
+        "wayback-cdx"
+      ],
+      "status": "active"
+    },
     "ashby:rabot": {
       "ats": "ashby",
       "baseline_complete": true,
@@ -14121,32 +14151,32 @@
     "ashby:taktile\\": {
       "ats": "ashby",
       "baseline_complete": false,
-      "failure_count": 2,
+      "failure_count": 3,
       "feed": "general",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-26",
       "name": "Taktile",
       "promoted_until": null,
-      "retry_after": null,
+      "retry_after": "2027-01-25",
       "slug": "taktile\\",
       "sources": [
         "yc-hiring-careers"
       ],
-      "status": "candidate"
+      "status": "inactive"
     },
     "ashby:taktile\\\\\\": {
       "ats": "ashby",
       "baseline_complete": false,
-      "failure_count": 2,
+      "failure_count": 3,
       "feed": "general",
-      "last_verified": "2026-12-25",
+      "last_verified": "2026-12-26",
       "name": "Taktile",
       "promoted_until": null,
-      "retry_after": null,
+      "retry_after": "2027-01-25",
       "slug": "taktile\\\\\\",
       "sources": [
         "yc-hiring-careers"
       ],
-      "status": "candidate"
+      "status": "inactive"
     },
     "ashby:talos-trading": {
       "ats": "ashby",
@@ -17091,12 +17121,12 @@
     "gem:a16z-games": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "a16z-games",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "a16z-games",
       "sources": [
         "wayback-cdx"
@@ -17217,12 +17247,12 @@
     "gem:accelera-talent": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "accelera-talent",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "accelera-talent",
       "sources": [
         "wayback-cdx"
@@ -17596,12 +17626,12 @@
     "gem:agorafinance-xyz": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "agorafinance-xyz",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "agorafinance-xyz",
       "sources": [
         "wayback-cdx"
@@ -18070,12 +18100,12 @@
     "gem:altara-co": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "altara-co",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "altara-co",
       "sources": [
         "wayback-cdx"
@@ -31999,12 +32029,12 @@
     "gem:youtrip": {
       "ats": "gem",
       "baseline_complete": false,
-      "failure_count": 3,
+      "failure_count": 4,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "youtrip",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "youtrip",
       "sources": [
         "wayback-cdx"
@@ -33673,12 +33703,12 @@
     "greenhouse:a": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "a",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "a",
       "sources": [
         "wayback-cdx"
@@ -33688,12 +33718,12 @@
     "greenhouse:a16zcryptoteam": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "a16zcryptoteam",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "a16zcryptoteam",
       "sources": [
         "wayback-cdx"
@@ -33703,12 +33733,12 @@
     "greenhouse:a1mreferrals": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "a1mreferrals",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "a1mreferrals",
       "sources": [
         "wayback-cdx"
@@ -33782,12 +33812,12 @@
     "greenhouse:aarkiinc": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "aarkiinc",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "aarkiinc",
       "sources": [
         "wayback-cdx"
@@ -33877,12 +33907,12 @@
     "greenhouse:abakaai": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "abakaai",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "abakaai",
       "sources": [
         "wayback-cdx"
@@ -33892,12 +33922,12 @@
     "greenhouse:abatatherapeutics": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "abatatherapeutics",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "abatatherapeutics",
       "sources": [
         "wayback-cdx"
@@ -33907,12 +33937,12 @@
     "greenhouse:abbycare": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "abbycare",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "abbycare",
       "sources": [
         "wayback-cdx"
@@ -33970,12 +34000,12 @@
     "greenhouse:abclabs": {
       "ats": "greenhouse",
       "baseline_complete": false,
-      "failure_count": 4,
+      "failure_count": 5,
       "feed": "general",
-      "last_verified": "2026-11-26",
+      "last_verified": "2026-12-26",
       "name": "abclabs",
       "promoted_until": null,
-      "retry_after": "2026-12-26",
+      "retry_after": "2027-01-25",
       "slug": "abclabs",
       "sources": [
         "wayback-cdx"
@@ -40921,6 +40951,21 @@
         "simplify"
       ],
       "status": "inactive"
+    },
+    "greenhouse:imanage": {
+      "ats": "greenhouse",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "iManage",
+      "promoted_until": null,
+      "retry_after": null,
+      "slug": "imanage",
+      "sources": [
+        "simplify"
+      ],
+      "status": "active"
     },
     "greenhouse:imbueunlisted": {
       "ats": "greenhouse",
@@ -61668,6 +61713,21 @@
       "status": "active",
       "url": "https://asuep.wd5.myworkdayjobs.com/wday/cxs/asuep/ASUEP/jobs"
     },
+    "workday:https://asuep.wd5.myworkdayjobs.com/wday/cxs/asuep/skysonginnovations/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Skysong Innovations",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://asuep.wd5.myworkdayjobs.com/wday/cxs/asuep/skysonginnovations/jobs"
+    },
     "workday:https://asurion.wd5.myworkdayjobs.com/wday/cxs/asurion/asurioncareers_us/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -64546,6 +64606,21 @@
       "status": "active",
       "url": "https://chamberlain.wd1.myworkdayjobs.com/wday/cxs/chamberlain/Chamberlain_Group/jobs"
     },
+    "workday:https://chamberlain.wd1.myworkdayjobs.com/wday/cxs/chamberlain/systems_llc/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Systems, LLC",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://chamberlain.wd1.myworkdayjobs.com/wday/cxs/chamberlain/Systems_LLC/jobs"
+    },
     "workday:https://championx.wd1.myworkdayjobs.com/wday/cxs/championx/championx_external/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -65323,6 +65398,21 @@
       ],
       "status": "active",
       "url": "https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/Careers/jobs"
+    },
+    "workday:https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/cbcareers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "College Board",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://collegeboard.wd1.myworkdayjobs.com/wday/cxs/collegeboard/CBCareers/jobs"
     },
     "workday:https://collin.wd1.myworkdayjobs.com/wday/cxs/collin/externalstaffcareersite/jobs": {
       "ats": "workday",
@@ -67340,6 +67430,21 @@
       "status": "active",
       "url": "https://endurance.wd103.myworkdayjobs.com/wday/cxs/endurance/SompoInternational/jobs"
     },
+    "workday:https://energytransfer.wd503.myworkdayjobs.com/wday/cxs/energytransfer/et/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Energy Transfer Partners",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://energytransfer.wd503.myworkdayjobs.com/wday/cxs/energytransfer/ET/jobs"
+    },
     "workday:https://enovis.wd5.myworkdayjobs.com/wday/cxs/enovis/enovis/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -69108,6 +69213,21 @@
       "status": "active",
       "url": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/vernova_externalsite/jobs"
     },
+    "workday:https://gfs.wd5.myworkdayjobs.com/wday/cxs/gfs/freshstartfoods/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Fresh Start Foods",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://gfs.wd5.myworkdayjobs.com/wday/cxs/gfs/freshstartfoods/jobs"
+    },
     "workday:https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/lateral-emea/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -69441,6 +69561,21 @@
       ],
       "status": "active",
       "url": "https://gresearch.wd103.myworkdayjobs.com/wday/cxs/gresearch/G-Research/jobs"
+    },
+    "workday:https://greystar.wd1.myworkdayjobs.com/wday/cxs/greystar/campus/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Greystar Worldwide",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://greystar.wd1.myworkdayjobs.com/wday/cxs/greystar/Campus/jobs"
     },
     "workday:https://greystar.wd1.myworkdayjobs.com/wday/cxs/greystar/international_career_site/jobs": {
       "ats": "workday",
@@ -71156,6 +71291,21 @@
       "status": "active",
       "url": "https://intuitive.wd1.myworkdayjobs.com/wday/cxs/intuitive/irtc_careers/jobs"
     },
+    "workday:https://intuitivemachines.wd115.myworkdayjobs.com/wday/cxs/intuitivemachines/lanterisspace/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Lanteris Space Systems",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://intuitivemachines.wd115.myworkdayjobs.com/wday/cxs/intuitivemachines/lanterisspace/jobs"
+    },
     "workday:https://invenergyllc.wd1.myworkdayjobs.com/wday/cxs/invenergyllc/invenergycareers/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -72385,6 +72535,21 @@
       "status": "active",
       "url": "https://lazboy.wd1.myworkdayjobs.com/wday/cxs/lazboy/lzbcareers/jobs"
     },
+    "workday:https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/graduate_careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Lloyds Bank",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/Graduate_careers/jobs"
+    },
     "workday:https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/lbg_careers/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -72803,7 +72968,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Loyola Marymount University",
       "promoted_until": null,
@@ -72819,7 +72984,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Light & Wonder",
       "promoted_until": "2027-02-14",
@@ -72850,7 +73015,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Lowe's",
       "promoted_until": null,
@@ -72866,7 +73031,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "LPL Financial Holdings",
       "promoted_until": "2027-01-16",
@@ -72962,7 +73127,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-11-14",
       "name": "CDPHP",
       "promoted_until": null,
@@ -72994,7 +73159,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Lumentum",
       "promoted_until": "2027-03-19",
@@ -73057,7 +73222,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Lyten",
       "promoted_until": "2027-03-01",
@@ -73121,7 +73286,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Magna International",
       "promoted_until": "2027-03-01",
@@ -73201,7 +73366,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Maritz",
       "promoted_until": "2027-03-21",
@@ -73217,7 +73382,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Markel Group, Inc.",
       "promoted_until": "2027-03-19",
@@ -73233,7 +73398,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Marmon Holdings",
       "promoted_until": null,
@@ -73249,7 +73414,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Mars",
       "promoted_until": null,
@@ -73281,10 +73446,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Marvell",
-      "promoted_until": "2027-03-19",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -73297,7 +73462,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Marvell",
       "promoted_until": null,
@@ -73313,7 +73478,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Masco",
       "promoted_until": null,
@@ -73520,7 +73685,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "CoverMyMeds",
       "promoted_until": null,
@@ -73536,7 +73701,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "McKesson",
       "promoted_until": "2027-03-01",
@@ -73552,10 +73717,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Sarah Cannon Research Institute (SCRI)",
-      "promoted_until": "2027-03-14",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -73584,7 +73749,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-12-16",
       "name": "MiniMed",
       "promoted_until": null,
@@ -73616,7 +73781,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Medable",
       "promoted_until": "2027-03-14",
@@ -73633,7 +73798,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-10-10",
-      "last_success": "2026-12-19",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Medavie",
       "promoted_until": null,
@@ -73650,7 +73815,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-10-28",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "MedImpact",
       "promoted_until": "2027-03-21",
@@ -73666,7 +73831,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Medline",
       "promoted_until": "2027-03-01",
@@ -73683,7 +73848,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-24",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-10-08",
       "name": "Medtronic",
       "promoted_until": "2027-02-17",
@@ -73699,7 +73864,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Medtronic",
       "promoted_until": "2027-02-17",
@@ -73715,7 +73880,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Megger",
       "promoted_until": "2027-03-21",
@@ -73774,6 +73939,21 @@
       "status": "active",
       "url": "https://memorialhermann.wd5.myworkdayjobs.com/wday/cxs/memorialhermann/external/jobs"
     },
+    "workday:https://menarini.wd103.myworkdayjobs.com/wday/cxs/menarini/menarini_global_careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Menarini Group",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://menarini.wd103.myworkdayjobs.com/wday/cxs/menarini/Menarini_Global_Careers/jobs"
+    },
     "workday:https://menasha.wd12.myworkdayjobs.com/wday/cxs/menasha/menashacorp/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -73796,7 +73976,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-12-14",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Merative",
       "promoted_until": "2027-03-21",
@@ -73826,10 +74006,10 @@
     "workday:https://methodisthealth.wd5.myworkdayjobs.com/wday/cxs/methodisthealth/mlh/jobs": {
       "ats": "workday",
       "baseline_complete": true,
-      "failure_count": 1,
+      "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-12-19",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Methodist Le Bonheur",
       "promoted_until": null,
@@ -73892,10 +74072,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "FORTNA",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -73908,7 +74088,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Michaels Stores",
       "promoted_until": null,
@@ -73941,10 +74121,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Micron Technology",
-      "promoted_until": "2027-03-01",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -74005,7 +74185,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Mimecast",
       "promoted_until": "2027-03-01",
@@ -74037,7 +74217,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "MiQ",
       "promoted_until": "2027-02-18",
@@ -74118,7 +74298,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-02",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Marsh",
       "promoted_until": "2027-03-01",
@@ -74131,9 +74311,10 @@
     },
     "workday:https://mobility.wd503.myworkdayjobs.com/wday/cxs/mobility/mobility/jobs": {
       "ats": "workday",
-      "baseline_complete": false,
+      "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
+      "last_success": "2026-12-26",
       "last_verified": "2026-11-12",
       "name": "Mobility Global",
       "promoted_until": null,
@@ -74149,7 +74330,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Moderna",
       "promoted_until": null,
@@ -74197,7 +74378,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Momentive",
       "promoted_until": "2027-03-21",
@@ -74389,10 +74570,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "MRI Software",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -74437,7 +74618,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Merck",
       "promoted_until": "2027-02-24",
@@ -74501,7 +74682,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Metropolitan State University of Denver",
       "promoted_until": null,
@@ -74534,7 +74715,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-05",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "M&T Bank",
       "promoted_until": "2027-03-01",
@@ -74598,10 +74779,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "MultiCare Health System",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -74614,7 +74795,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Munters",
       "promoted_until": "2027-03-01",
@@ -74663,10 +74844,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-19",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "DPR Family of Companies",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -74759,10 +74940,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "NorthAB",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -74903,7 +75084,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Ncino",
       "promoted_until": null,
@@ -74935,7 +75116,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "NCR Voyix",
       "promoted_until": null,
@@ -75000,10 +75181,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-26",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Nelnet",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -75016,10 +75197,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Neogen",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -75095,7 +75276,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Newrez",
       "promoted_until": null,
@@ -75222,7 +75403,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Nike",
       "promoted_until": null,
@@ -75254,7 +75435,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "NiSource",
       "promoted_until": null,
@@ -75317,10 +75498,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Nordson",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -75334,7 +75515,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-04",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Nordstrom",
       "promoted_until": "2027-02-18",
@@ -75350,10 +75531,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Northeastern University",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -75398,10 +75579,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Novanta",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -75414,7 +75595,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Novartis",
       "promoted_until": "2027-03-21",
@@ -75430,7 +75611,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "National Laboratory of the Rockies",
       "promoted_until": null,
@@ -75509,7 +75690,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Endeavor Health",
       "promoted_until": null,
@@ -75556,7 +75737,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-24",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Netsmart",
       "promoted_until": null,
@@ -75589,10 +75770,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-18",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "NVIDIA",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -75622,7 +75803,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-16",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "NXP Semiconductors",
       "promoted_until": "2027-02-04",
@@ -75687,7 +75868,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-12-01",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Ochsner Health System",
       "promoted_until": "2027-02-04",
@@ -75703,7 +75884,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "OCLC",
       "promoted_until": null,
@@ -76202,7 +76383,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Ontario Teachers' Pension Plan",
       "promoted_until": null,
@@ -76218,7 +76399,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "OU Health",
       "promoted_until": null,
@@ -76313,7 +76494,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Owens & Minor",
       "promoted_until": "2027-02-13",
@@ -76361,10 +76542,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Pacific Life",
-      "promoted_until": null,
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -76393,10 +76574,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "Amentum",
-      "promoted_until": "2027-03-03",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -76409,10 +76590,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Palo Alto Networks",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -76440,7 +76621,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Papa John's",
       "promoted_until": null,
@@ -76551,7 +76732,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Pew Research Center",
       "promoted_until": null,
@@ -76610,6 +76791,21 @@
       "status": "active",
       "url": "https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs"
     },
+    "workday:https://phigroup.wd12.myworkdayjobs.com/wday/cxs/phigroup/phiaviationcareers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "PHI Aviation",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://phigroup.wd12.myworkdayjobs.com/wday/cxs/phigroup/PHIAviationCareers/jobs"
+    },
     "workday:https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -76647,7 +76843,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-28",
       "name": "Pierre Fabre",
       "promoted_until": null,
@@ -76803,9 +76999,10 @@
     },
     "workday:https://plmarketing.wd12.myworkdayjobs.com/wday/cxs/plmarketing/plm/jobs": {
       "ats": "workday",
-      "baseline_complete": false,
+      "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
+      "last_success": "2026-12-26",
       "last_verified": "2026-12-25",
       "name": "PL Marketing",
       "promoted_until": null,
@@ -76853,7 +77050,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "PNC Financial Services",
       "promoted_until": "2027-02-25",
@@ -76902,7 +77099,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-09-09",
       "name": "Point32Health",
       "promoted_until": "2027-02-18",
@@ -76998,7 +77195,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-19",
       "name": "Selene",
       "promoted_until": null,
@@ -77095,10 +77292,10 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-10-25",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Proofpoint",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -77127,7 +77324,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Prudential Financial",
       "promoted_until": "2027-03-02",
@@ -77207,10 +77404,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "PTC",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -77223,10 +77420,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Public Partnerships (PPL)",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -77286,7 +77483,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-16",
       "name": "PVH",
       "promoted_until": null,
@@ -77412,7 +77609,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "QTS",
       "promoted_until": "2027-03-21",
@@ -77492,7 +77689,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "RaceTrac",
       "promoted_until": null,
@@ -77715,10 +77912,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Slate Auto",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -77762,10 +77959,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Red Hat",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -77778,10 +77975,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-16",
       "name": "Regal Rexnord",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -77874,7 +78071,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-29",
       "name": "RX",
       "promoted_until": null,
@@ -77906,7 +78103,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-13",
       "name": "LexisNexis Risk Solutions",
       "promoted_until": "2027-03-21",
@@ -77986,10 +78183,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-16",
       "name": "Republic Services",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -78018,7 +78215,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-15",
       "name": "Resmed",
       "promoted_until": "2027-03-21",
@@ -78034,7 +78231,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-29",
       "name": "Restaurant Technologies",
       "promoted_until": null,
@@ -78047,9 +78244,10 @@
     },
     "workday:https://resurgent.wd1.myworkdayjobs.com/wday/cxs/resurgent/resurgent/jobs": {
       "ats": "workday",
-      "baseline_complete": false,
+      "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
+      "last_success": "2026-12-26",
       "last_verified": "2026-11-28",
       "name": "Resurgent Capital Services",
       "promoted_until": null,
@@ -78065,7 +78263,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Revantage Corporate Services",
       "promoted_until": null,
@@ -78097,7 +78295,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-10-31",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-29",
       "name": "RFCUNY",
       "promoted_until": null,
@@ -78145,10 +78343,10 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-16",
       "name": "RingCentral",
-      "promoted_until": "2027-03-21",
+      "promoted_until": "2027-03-26",
       "retry_after": null,
       "sources": [
         "simplify"
@@ -78194,7 +78392,7 @@
       "failure_count": 0,
       "feed": "general",
       "last_failure": "2026-11-20",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-16",
       "name": "Protiviti",
       "promoted_until": "2027-03-03",
@@ -78226,7 +78424,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Robert Half",
       "promoted_until": "2027-03-02",
@@ -78242,7 +78440,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-16",
       "name": "Roche",
       "promoted_until": "2027-02-25",
@@ -78290,7 +78488,7 @@
       "baseline_complete": true,
       "failure_count": 0,
       "feed": "general",
-      "last_success": "2026-12-21",
+      "last_success": "2026-12-26",
       "last_verified": "2026-08-20",
       "name": "Rocket Software",
       "promoted_until": "2027-02-20",
@@ -78304,8 +78502,9 @@
     "workday:https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/external-rockwell-automation-early-careers/jobs": {
       "ats": "workday",
       "baseline_complete": true,
-      "failure_count": 0,
+      "failure_count": 1,
       "feed": "general",
+      "last_failure": "2026-12-26",
       "last_success": "2026-12-21",
       "last_verified": "2026-08-29",
       "name": "Rockwell Automation",
@@ -78462,6 +78661,21 @@
       ],
       "status": "active",
       "url": "https://rsm.wd1.myworkdayjobs.com/wday/cxs/rsm/RSMCareers/jobs"
+    },
+    "workday:https://rush.wd501.myworkdayjobs.com/wday/cxs/rush/joinrush/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Rush University System for Health",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://rush.wd501.myworkdayjobs.com/wday/cxs/rush/JoinRush/jobs"
     },
     "workday:https://russell.wd5.myworkdayjobs.com/wday/cxs/russell/russellinvestments/jobs": {
       "ats": "workday",
@@ -81838,6 +82052,21 @@
       "status": "active",
       "url": "https://ultra.wd3.myworkdayjobs.com/wday/cxs/ultra/ultra-careers/jobs"
     },
+    "workday:https://ultra.wd3.myworkdayjobs.com/wday/cxs/ultra/um-careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Ultra Maritime",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://ultra.wd3.myworkdayjobs.com/wday/cxs/ultra/um-careers/jobs"
+    },
     "workday:https://umb.wd1.myworkdayjobs.com/wday/cxs/umb/umbexternal/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -81995,6 +82224,21 @@
       ],
       "status": "active",
       "url": "https://unisys.wd5.myworkdayjobs.com/wday/cxs/unisys/External/jobs"
+    },
+    "workday:https://united.wd108.myworkdayjobs.com/wday/cxs/united/direct_apply/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "United Airlines",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://united.wd108.myworkdayjobs.com/wday/cxs/united/Direct_Apply/jobs"
     },
     "workday:https://unitytech.wd1.myworkdayjobs.com/wday/cxs/unitytech/unity/jobs": {
       "ats": "workday",
@@ -82597,6 +82841,21 @@
       "status": "active",
       "url": "https://vermeer.wd5.myworkdayjobs.com/wday/cxs/vermeer/externalcareersite/jobs"
     },
+    "workday:https://vertexeducation.wd1.myworkdayjobs.com/wday/cxs/vertexeducation/vertexcareers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Vertex Education",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://vertexeducation.wd1.myworkdayjobs.com/wday/cxs/vertexeducation/vertexcareers/jobs"
+    },
     "workday:https://vertexinc.wd1.myworkdayjobs.com/wday/cxs/vertexinc/vertexinc/jobs": {
       "ats": "workday",
       "baseline_complete": true,
@@ -82799,6 +83058,21 @@
       ],
       "status": "active",
       "url": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Early_Careers/jobs"
+    },
+    "workday:https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/visa_talent_portal/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 1,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Visa",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "candidate",
+      "url": "https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa_Talent_Portal/jobs"
     },
     "workday:https://vishay.wd3.myworkdayjobs.com/wday/cxs/vishay/vishaycareers/jobs": {
       "ats": "workday",
@@ -83460,6 +83734,21 @@
       "status": "active",
       "url": "https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Jobs/jobs"
     },
+    "workday:https://worldpac.wd108.myworkdayjobs.com/wday/cxs/worldpac/worldpac_careers/jobs": {
+      "ats": "workday",
+      "baseline_complete": false,
+      "failure_count": 0,
+      "feed": "general",
+      "last_verified": "2026-12-26",
+      "name": "Worldpac",
+      "promoted_until": null,
+      "retry_after": null,
+      "sources": [
+        "simplify"
+      ],
+      "status": "active",
+      "url": "https://worldpac.wd108.myworkdayjobs.com/wday/cxs/worldpac/worldpac_careers/jobs"
+    },
     "workday:https://worldpay.wd5.myworkdayjobs.com/wday/cxs/worldpay/worldpay_external_careers_site/jobs": {
       "ats": "workday",
       "baseline_complete": false,
@@ -83745,7 +84034,7 @@
   },
   "cursors": {
     "candidates": 0,
-    "discovery_prefix": 17,
+    "discovery_prefix": 18,
     "shards": {
       "0": 848,
       "1": 1098,
@@ -83753,9 +84042,9 @@
       "3": 526,
       "4": 527,
       "5": 706,
-      "6": 1020
+      "6": 1121
     },
-    "yc_companies": 333
+    "yc_companies": 336
   },
   "schema_version": 1
 }
