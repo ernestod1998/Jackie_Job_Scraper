@@ -1,167 +1,84 @@
 # 🗃 Direct ATS Registry — Ops / Support / Care Roles
-*Last updated: 2026-12-26 18:05 UTC*
+*Last updated: 2026-12-27 18:26 UTC*
 
-**41 new role(s)** since last run · 41 total in current registry shard
+**20 new role(s)** since last run · 20 total in current registry shard
 
-### [Senior Staff Supply Chain Program Manager, Connectivity Silicon](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Senior-Staff-Supply-Chain-Program-Manager--Connectivity-Silicon_2605703) — Marvell
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** Posted 10 Days Ago
+### [HCM Business Analyst and Systems Implementation Lead](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Washington-DC-USA/HCM-Payroll-Business-Analyst-and-Systems-Implementation-Lead_R-51720) — Crowe
+- 📍 **Location:** San Jose CA USA
+- 🕒 **Posted:** Posted 13 Days Ago
 
-### [Senior Staff Supply Chain Program Manager, Connectivity (AEC)](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Senior-Staff-Supply-Chain-Program-Manager--Connectivity--AEC-_2605702) — Marvell
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** Posted 10 Days Ago
+### [Microsoft Dynamics 365 Finance & Operations / Fixed Assets Implementation Lead](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Microsoft-Dynamics-365-Finance---Operations-Implementation-Lead_R-52423) — Crowe
+- 📍 **Location:** San Francisco CA USA
+- 🕒 **Posted:** Posted 13 Days Ago
 
-### [Sr Clinical Project Manager](https://mckesson.wd3.myworkdayjobs.com/SCRI_Careers/job/USA-TN-Remote/Sr-Clinical-Project-Manager_JR0156521-1) — Sarah Cannon Research Institute (SCRI)
-- 📍 **Location:** USA, TN, Remote
+### [Public Sector Strategy Project Manager](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Sacramento-CA-USA/Public-Sector-Strategy-Project-Manager_R-52622-1) — Crowe
+- 📍 **Location:** San Jose CA USA
+- 🕒 **Posted:** Posted 13 Days Ago
+
+### [Microsoft Dynamics 365 Finance Functional Implementation Manager](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Microsoft-Dynamics-365-Finance-Functional-Implementation-Manager_R-52339) — Crowe
+- 📍 **Location:** San Jose CA USA
+- 🕒 **Posted:** Posted 13 Days Ago
+
+### [Senior Staff IT Product Lead -  Digital Applications (Commercial Data, Analytics & Sales Operations)](https://exelixis.wd1.myworkdayjobs.com/exel/job/Alameda-CA/Senior-Staff-IT-Product-Lead----Digital-Applications--Commercial-Data--Analytics---Sales-Operations-_JR7218) — Exelixis
+- 📍 **Location:** Alameda, CA
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Site Project Manager](https://mhs.wd1.myworkdayjobs.com/careers/job/Remote-United-States/Site-Project-Manager_R9683) — FORTNA
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** Posted 30+ Days Ago
+### [Associate Account Manager](https://firstam.wd1.myworkdayjobs.com/firstamericancareers/job/USA-California-Remote/Associate-Account-Manager_R059972) — First American
+- 📍 **Location:** USA, California, Remote
+- 🕒 **Posted:** Posted 9 Days Ago
 
-### [Site Project Manager](https://mhs.wd1.myworkdayjobs.com/careers/job/Remote-United-States/Site-Project-Manager_R9684) — FORTNA
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Site Project Manager](https://mhs.wd1.myworkdayjobs.com/careers/job/Remote-United-States/Site-Project-Manager_R9685-1) — FORTNA
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Senior Project Manager](https://mhs.wd1.myworkdayjobs.com/careers/job/Remote-United-States/Senior-Project-Manager_R9686) — FORTNA
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Senior Project Manager](https://mhs.wd1.myworkdayjobs.com/careers/job/Remote-United-States/Senior-Project-Manager_R9687-1) — FORTNA
-- 📍 **Location:** Remote, United States
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Executive Search Program Coordinator (Contract)](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Executive-Search-Program-Coordinator--Contract-_JR113302) — Micron Technology
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Strategic Account Manager](https://mrisoftware.wd501.myworkdayjobs.com/External_CareerSite/job/US-Remote/Strategic-Account-Manager_R-109976) — MRI Software
-- 📍 **Location:** US Remote
-- 🕒 **Posted:** Posted 15 Days Ago
-
-### [Program Manager, Research Compliance & Quality Assurance](https://multicare.wd1.myworkdayjobs.com/multicare/job/Remote-USA/Program-Manager--Research-Compliance---Quality-Assurance_JR81077) — MultiCare Health System
-- 📍 **Location:** Remote, USA
-
-### [Project Manager](https://mydpr.wd5.myworkdayjobs.com/11212017/job/San-Francisco-CA/Project-Manager_JR-17974) — DPR Family of Companies
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Senior Sales Operations Associate](https://nabancard.wd1.myworkdayjobs.com/nab/job/US---Remote/Senior-Sales-Operations-Associate_JR102153) — NorthAB
-- 📍 **Location:** US - Remote
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Customer Success Manager](https://nabancard.wd1.myworkdayjobs.com/nab/job/US---Remote/Account-Manager--Retention_JR102145) — NorthAB
-- 📍 **Location:** US - Remote
-- 🕒 **Posted:** Posted 10 Days Ago
-
-### [Implementation Project Manager 1](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Implementation-Project-Manager-1_R23359) — Nelnet
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Implementation Project Manager – Financial Aid Solutions/ Student Systems](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Implementation-Project-Manager---Financial-Aid-Solutions--Student-Systems_R23443) — Nelnet
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 5 Days Ago
-
-### [Account Manager I](https://nelnet.wd1.myworkdayjobs.com/MyNelnet/job/Remote/Account-Manager-I_R23391) — Nelnet
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 25 Days Ago
-
-### [Key Account Manager - Healthcare/Public Health (Western US)](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Remote/Key-Account-Manager---Healthcare-Public-Health--Western-US-_REQ-11357) — Neogen
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 12 Days Ago
-
-### [Technical Solutions Specialist – Food Safety (Microbiology & Chemistry)](https://neogen.wd5.myworkdayjobs.com/neogencareers/job/Remote/Technical-Solutions-Specialist---Food-Safety--Microbiology---Chemistry-_REQ-11371) — Neogen
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 23 Days Ago
-
-### [Senior Account Manager - Med Device Fluid Components - Utah](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Utah---Remote/Senior-Account-Manager_REQ53338) — Nordson
-- 📍 **Location:** USA - Utah - Remote
-- 🕒 **Posted:** Posted 18 Days Ago
-
-### [Senior Account Manager - Med Device Fluid Components - Northeast US](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Massachusetts---Remote/Senior-Account-Manager_REQ53643) — Nordson
-- 📍 **Location:** USA - Massachusetts - Remote
+### [Sales Operations Manager](https://fiserv.wd5.myworkdayjobs.com/ext/job/Berkeley-Heights-New-Jersey/Sales-Operations-Manager_R-10408261) — Fiserv
+- 📍 **Location:** Berkeley Heights, New Jersey
 - 🕒 **Posted:** Posted 17 Days Ago
 
-### [Senior Strategic Account Manager, Industrial Machinery Sales](https://nordsonhcm.wd501.myworkdayjobs.com/nordsoncareers/job/USA---Texas---Remote/Senior-Strategic-Account-Manager--Industrial-Machinery-Sales_REQ52028) — Nordson
-- 📍 **Location:** USA - Texas - Remote
-- 🕒 **Posted:** Posted 4 Days Ago
-
-### [Operations Manager - Department of Public Safety](https://northeastern.wd1.myworkdayjobs.com/careers/job/Oakland-CA/Operations-Manager---Department-of-Public-Safety_R137807) — Northeastern University
-- 📍 **Location:** Oakland, CA
+### [Sr Analyst, Data Science Enablement](https://gapinc.wd1.myworkdayjobs.com/GAPINC/job/SF---2-Folsom/Sr-Analyst--Data-Science-Enablement_R218962-1) — GAP
+- 📍 **Location:** SF - 2 Folsom
 - 🕒 **Posted:** Posted 30+ Days Ago
 
-### [Key Account Manager](https://novanta.wd5.myworkdayjobs.com/Novanta-Careers/job/Remote---US/Key-Account-Manager_R009785) — Novanta
-- 📍 **Location:** Remote - US
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Senior RMA Customer Experience Manager](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-RMA-Customer-Experience-Manager_JR2019970-1) — NVIDIA
-- 📍 **Location:** US, CA, Santa Clara
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [New Business Case Manager II](https://pacificlife.wd1.myworkdayjobs.com/PacificLifeCareers/job/Remote/New-Business-Case-Manager-II_R18328) — Pacific Life
+### [Pharmacy Benefit Strategy & Operations Advisor](https://geha.wd5.myworkdayjobs.com/GEHACareers/job/Remote/Pharmacy-Benefit-Strategy---Operations-Advisor_R-005365) — GEHA
 - 📍 **Location:** Remote
+- 🕒 **Posted:** Posted 20 Days Ago
+
+### [Senior Business Operations Manager](https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---Remote/Senior-Business-Operations-Manager_JR_15570) — Guidewire
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** Posted 11 Days Ago
+
+### [AI Business Architect- Sales Operations](https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---Remote/AI-Business-Architect--Sales-Operations_JR_15178) — Guidewire
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** Posted 27 Days Ago
+
+### [Sr. People Operations Specialist - CONTRACT - 6 months](https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Sr-People-Operations-Specialist---CONTRACT---6-months_JR_15527) — Guidewire
+- 📍 **Location:** United States - San Mateo, CA
+- 🕒 **Posted:** Posted 17 Days Ago
+
+### [Partner Operations & Enablement Manager](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Remote---UK/Partner-Operations---Enablement-Manager_R0475493) — Harris Computer
+- 📍 **Location:** Remote
+- 🕒 **Posted:** Posted 9 Days Ago
+
+### [Account Manager](https://harriscomputer.wd3.myworkdayjobs.com/1/job/Remote/Account-Manager_R0047429) — Harris Computer
+- 📍 **Location:** Remote
+- 🕒 **Posted:** Posted 24 Days Ago
+
+### [Associate Special Markets Account Manager](https://henryschein.wd1.myworkdayjobs.com/External_Careers/job/United-States---Remote/Associate-Special-Markets-Account-Manager_R136214) — Henry Schein
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Manager, Supply Chain Analytics, Systems & AI Enablement](https://henryschein.wd1.myworkdayjobs.com/External_Careers/job/United-States---Remote/Supply-Chain-Analytics-and-Systems-SME_R132999) — Henry Schein
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Dental Sales - Instructional Designer](https://henryschein.wd1.myworkdayjobs.com/External_Careers/job/United-States---Remote/Dental-Sales---Instructional-Designer_R136135) — Henry Schein
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Strategic Account Manager - Clinical Lab](https://henryschein.wd1.myworkdayjobs.com/External_Careers/job/United-States---Remote/Strategic-Account-Manager---Clinical-Lab_R135241) — Henry Schein
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** Posted 30+ Days Ago
+
+### [Strategy Operations Manager](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/Strategy-Operations-Manager_1218313) — Hewlett Packard Enterprise
+- 📍 **Location:** San Jose, California, United States of America
+- 🕒 **Posted:** Posted 26 Days Ago
+
+### [Area Customer Experience Specialist - West TN](https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Bartlett-TN/Area-Customer-Experience-Specialist---West-TN_R0078552) — Huntington Bancshares
+- 📍 **Location:** Oakland, TN
 - 🕒 **Posted:** Posted 16 Days Ago
-
-### [IT PMO Project Manager II](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-Remote/IT-PMO-Project-Manager-II_R0175628) — Amentum
-- 📍 **Location:** US-Remote
-- 🕒 **Posted:** Posted 4 Days Ago
-
-### [Professional Services Program Manager](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---CA/Professional-Services-Program-Manager_JR-025746) — Palo Alto Networks
-- 📍 **Location:** Remote - USA - CA
-- 🕒 **Posted:** Posted 12 Days Ago
-
-### [Senior Program Manager, Global Packaging & Environmental Compliance](https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Remote---USA---CA/Senior-Program-Manager--Global-Packaging---Environmental-Compliance_JR-025228) — Palo Alto Networks
-- 📍 **Location:** Remote - USA - CA
-- 🕒 **Posted:** Posted 8 Days Ago
-
-### [Services Sales Operations Intern](https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Services-Sales-Operations-Intern_R15090) — Proofpoint
-- 📍 **Location:** Sunnyvale, CA
-- 🕒 **Posted:** Posted 19 Days Ago
-
-### [Senior Cloud Operations Manager](https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Senior-Cloud-Operations-Manager_JR112187-1) — PTC
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** Posted 11 Days Ago
-
-### [Senior Analyst, Customer Success Operations](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Senior-Analyst--Customer-Success-Operations_JR113072) — PTC
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Sr. IT Business Analyst](https://publicpartnerships.wd1.myworkdayjobs.com/ppl/job/US-Remote/Sr-IT-Business-Analyst_JR26-1129) — Public Partnerships (PPL)
-- 📍 **Location:** US Remote
-- 🕒 **Posted:** Posted 11 Days Ago
-
-### [Legal Operations Manager](https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Legal-Operations-Manager_JR101356) — Slate Auto
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [CRO Implementation Specialist](https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Troy-Michigan/CRO-Implementation-Specialist_JR100776) — Slate Auto
-- 📍 **Location:** Remote
-- 🕒 **Posted:** Posted 30+ Days Ago
-
-### [Sales Account Manager 2](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-US-NC/Sales-Account-Manager-2_R-061035-2) — Red Hat
-- 📍 **Location:** Remote US NC
-- 🕒 **Posted:** Posted Today
-
-### [Dedicated Operations Technical Account Manager, OpenShift - Top Secret Clearance Required](https://redhat.wd5.myworkdayjobs.com/jobs/job/Remote-US-WV/Dedicated-Operations-Technical-Account-Manager--OpenShift---Top-Secret-Clearance-Required_R-061048-1) — Red Hat
-- 📍 **Location:** Remote US WV
-- 🕒 **Posted:** Posted 11 Days Ago
-
-### [Quality Manager](https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Fremont-California-United-States/Quality-Manager_R26_06651) — Regal Rexnord
-- 📍 **Location:** Fremont, California, United States
-- 🕒 **Posted:** Posted 8 Days Ago
-
-### [Project Manager](https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Project-Manager_R-188818) — Republic Services
-- 📍 **Location:** Remote - USA
-- 🕒 **Posted:** Posted 3 Days Ago
-
-### [Senior Sales Enablement Manager, GSP Americas](https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Remote-USA/Senior-Sales-Enablement-Manager--GSP-Americas_R078881) — RingCentral
-- 📍 **Location:** Remote, USA
-- 🕒 **Posted:** Posted 18 Days Ago
-
-### [Human Resources Operations Specialist](https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Belmont-California/Hiring-and-People-Operations-Specialist_R078777) — RingCentral
-- 📍 **Location:** Belmont, California
-- 🕒 **Posted:** Posted 17 Days Ago
