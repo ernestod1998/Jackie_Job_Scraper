@@ -1,102 +1,35 @@
 {
-  "scraped_at": "2026-12-26 20:04 UTC",
-  "total": 28,
-  "new_count": 28,
+  "scraped_at": "2026-12-27 00:34 UTC",
+  "total": 6,
+  "new_count": 6,
   "jobs": [
     {
-      "company": "iRhythm Technologies, Inc.",
-      "title": "Senior R&D Project Manager",
+      "company": "GILLIG",
+      "title": "Senior HR Operations Analyst",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506623608/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moximed",
+      "title": "Facilities and Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505507271/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rosendin",
+      "title": "Project Manager II",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488263607/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fred Finch Youth & Family Services",
-      "title": "Care Manager (Oakland/Alameda County)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4445549195/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ForzaCare",
-      "title": "Medical Case Manager - Workers' Compensation",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506621365/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Operations Manager, EPIC Lab",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488248299/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504703725/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HOK",
-      "title": "Project Manager - (Healthcare Experience)",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4472646707/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Swinerton",
-      "title": "Project Manager - Healthcare (HCAi)",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4428069604/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Senior Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472345804/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Senior Project Manager",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489831436/",
+      "url": "https://www.linkedin.com/jobs/view/4506624261/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
@@ -107,7 +40,7 @@
       "company": "CyberCoders",
       "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504709460/",
+      "url": "https://www.linkedin.com/jobs/view/4504713493/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "salary": "$110,000.00/yr - $160,000.00/yr",
@@ -116,198 +49,22 @@
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Materials Project Manager \u2013 NPI Supply Chain - (B3)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484377675/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Harvey",
-      "title": "Program Manager, Customer Education",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489868046/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Internship Program Manager - B4",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484374850/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Senior Program Manager, Global Events COE",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496140768/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Legal Program Manager, AI Model Development",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505296464/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "US Tech Solutions",
-      "title": "Operations Manager (III)- #26-30282",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497554259/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$104.19/hr - $121.86/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Senior Account Manager, SMC",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474373146/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Senior Account Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474353754/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hippocratic AI",
-      "title": "Clinical AI Solutions Specialist",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498846290/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Swinerton",
-      "title": "Project Manager - Healthcare (HCAi)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4428083530/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Coinbase",
-      "title": "Business Operations, Senior Associate",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4437811204/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Harvey",
-      "title": "GTM Product Enablement Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497706438/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "onsemi",
-      "title": "Staff Revenue Operations Analyst",
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480615319/",
+      "url": "https://www.linkedin.com/jobs/view/4504723102/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Axon",
-      "title": "Commercial Operations Analyst - Quoting",
+      "company": "Uber Advertising",
+      "title": "Senior Associate, Global Ads Commercial Enablement",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490755280/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Axon",
-      "title": "Implementation Business Analyst II",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498851261/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Summer 2027 Supply Chain Materials Project Manager Intern- Master's (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484376772/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DLA Piper",
-      "title": "Case Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4438267506/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Material Project Manager - Metals BU",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484386325/",
+      "url": "https://www.linkedin.com/jobs/view/4506622512/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
@@ -317,99 +74,32 @@
   ],
   "new_jobs": [
     {
-      "company": "iRhythm Technologies, Inc.",
-      "title": "Senior R&D Project Manager",
+      "company": "GILLIG",
+      "title": "Senior HR Operations Analyst",
+      "location": "Livermore, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506623608/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Moximed",
+      "title": "Facilities and Operations Specialist",
+      "location": "Fremont, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505507271/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rosendin",
+      "title": "Project Manager II",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488263607/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fred Finch Youth & Family Services",
-      "title": "Care Manager (Oakland/Alameda County)",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4445549195/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ForzaCare",
-      "title": "Medical Case Manager - Workers' Compensation",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506621365/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Operations Manager, EPIC Lab",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4488248299/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504703725/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "HOK",
-      "title": "Project Manager - (Healthcare Experience)",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4472646707/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Swinerton",
-      "title": "Project Manager - Healthcare (HCAi)",
-      "location": "Concord, CA",
-      "url": "https://www.linkedin.com/jobs/view/4428069604/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Senior Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472345804/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Senior Project Manager",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489831436/",
+      "url": "https://www.linkedin.com/jobs/view/4506624261/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
@@ -420,7 +110,7 @@
       "company": "CyberCoders",
       "title": "Electrical Project Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504709460/",
+      "url": "https://www.linkedin.com/jobs/view/4504713493/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "salary": "$110,000.00/yr - $160,000.00/yr",
@@ -429,198 +119,22 @@
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Materials Project Manager \u2013 NPI Supply Chain - (B3)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484377675/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Harvey",
-      "title": "Program Manager, Customer Education",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489868046/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Internship Program Manager - B4",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484374850/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Palo Alto Networks",
-      "title": "Senior Program Manager, Global Events COE",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496140768/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "Legal Program Manager, AI Model Development",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505296464/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "US Tech Solutions",
-      "title": "Operations Manager (III)- #26-30282",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497554259/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "salary": "$104.19/hr - $121.86/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Senior Account Manager, SMC",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474373146/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Senior Account Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474353754/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hippocratic AI",
-      "title": "Clinical AI Solutions Specialist",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498846290/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Swinerton",
-      "title": "Project Manager - Healthcare (HCAi)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4428083530/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Coinbase",
-      "title": "Business Operations, Senior Associate",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4437811204/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Harvey",
-      "title": "GTM Product Enablement Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497706438/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "onsemi",
-      "title": "Staff Revenue Operations Analyst",
+      "company": "CyberCoders",
+      "title": "Multi-family Podium Project Manager - $185-225k",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4480615319/",
+      "url": "https://www.linkedin.com/jobs/view/4504723102/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
+      "salary": "$185,000.00/yr - $215,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Axon",
-      "title": "Commercial Operations Analyst - Quoting",
+      "company": "Uber Advertising",
+      "title": "Senior Associate, Global Ads Commercial Enablement",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490755280/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Axon",
-      "title": "Implementation Business Analyst II",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498851261/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Summer 2027 Supply Chain Materials Project Manager Intern- Master's (Santa Clara, CA)",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484376772/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DLA Piper",
-      "title": "Case Manager",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4438267506/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "Material Project Manager - Metals BU",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484386325/",
+      "url": "https://www.linkedin.com/jobs/view/4506622512/",
       "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
