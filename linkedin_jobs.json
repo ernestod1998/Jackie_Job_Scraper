@@ -1,13 +1,79 @@
 {
-  "scraped_at": "2026-12-27 08:39 UTC",
-  "total": 3,
-  "new_count": 3,
+  "scraped_at": "2026-12-27 09:30 UTC",
+  "total": 11,
+  "new_count": 8,
   "jobs": [
     {
       "company": "Cubic Corporation",
       "title": "Program Manager",
       "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506644156/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4472637222/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crowe",
+      "title": "Microsoft Dynamics 365 Finance & Operations / Fixed Assets Implementation Lead",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4475047392/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GFT",
+      "title": "Program Manager - Water & Wastewater Infrastructure",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4475018250/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cubic Corporation",
+      "title": "Program Manager",
+      "location": "San Francisco, CA",
       "url": "https://www.linkedin.com/jobs/view/4506625845/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "UAS Operations Specialist, Labs",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4472625720/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Telecare Corporation",
+      "title": "Case Manager Housing Specialist - Housing Program 625",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4465883887/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -21,16 +87,38 @@
       "url": "https://www.linkedin.com/jobs/view/4504710073/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$121.00/hr - $146.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cubic Corporation",
-      "title": "Program Manager",
+      "company": "Jobot",
+      "title": "Assistant Project Manager",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497723795/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$125,000.00/yr - $145,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Telecare Corporation",
+      "title": "Case Manager II - Housing Program 625",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474706020/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Strategy & Operations Lead - New Verticals Affordability",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506644156/",
+      "url": "https://www.linkedin.com/jobs/view/4444176141/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -40,10 +128,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Cubic Corporation",
-      "title": "Program Manager",
+      "company": "DoorDash",
+      "title": "Associate Manager, New Verticals - Grocery Merchant Strategy & Operations",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506625845/",
+      "url": "https://www.linkedin.com/jobs/view/4472637222/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -51,22 +139,77 @@
       ]
     },
     {
-      "company": "Aquent",
-      "title": "Program Manager (III) [AQ-32550]",
+      "company": "Crowe",
+      "title": "Microsoft Dynamics 365 Finance & Operations / Fixed Assets Implementation Lead",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504710073/",
+      "url": "https://www.linkedin.com/jobs/view/4475047392/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$121.00/hr - $146.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cubic Corporation",
-      "title": "Program Manager",
+      "company": "GFT",
+      "title": "Program Manager - Water & Wastewater Infrastructure",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506644156/",
+      "url": "https://www.linkedin.com/jobs/view/4475018250/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "UAS Operations Specialist, Labs",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4472625720/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Telecare Corporation",
+      "title": "Case Manager Housing Specialist - Housing Program 625",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4465883887/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jobot",
+      "title": "Assistant Project Manager",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497723795/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$125,000.00/yr - $145,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Telecare Corporation",
+      "title": "Case Manager II - Housing Program 625",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474706020/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Strategy & Operations Lead - New Verticals Affordability",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4444176141/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
