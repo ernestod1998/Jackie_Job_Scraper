@@ -1,37 +1,35 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-27 09:30 UTC*
+*Last updated: 2026-12-27 20:33 UTC*
 
-**8 new role(s)** since last run · 11 total in last 4h
+**7 new role(s)** since last run · 7 total in last 4h
 
-### [Associate Manager, New Verticals - Grocery Merchant Strategy & Operations](https://www.linkedin.com/jobs/view/4472637222/) — DoorDash
+### [Program Manager](https://www.linkedin.com/jobs/view/4505530529/) — Evlo AI
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-27
 
-### [Microsoft Dynamics 365 Finance & Operations / Fixed Assets Implementation Lead](https://www.linkedin.com/jobs/view/4475047392/) — Crowe
+### [Project Manager - Aviation](https://www.linkedin.com/jobs/view/4446952247/) — Swinerton
 - 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-27
 
-### [Program Manager - Water & Wastewater Infrastructure](https://www.linkedin.com/jobs/view/4475018250/) — GFT
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504736918/) — CyberCoders
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $110,000.00/yr - $160,000.00/yr
 - 🕒 **Posted:** 2026-12-27
 
-### [UAS Operations Specialist, Labs](https://www.linkedin.com/jobs/view/4472625720/) — DoorDash
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4504751107/) — CyberCoders
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
+- 🕒 **Posted:** 2026-12-27
+
+### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4504754080/) — CyberCoders
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-27
+
+### [Webinar Program Manager - B2B, Live Streaming](https://www.linkedin.com/jobs/view/4504749222/) — Creative Circle
 - 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $100.00/hr - $160.00/hr
 - 🕒 **Posted:** 2026-12-27
 
-### [Case Manager Housing Specialist - Housing Program 625](https://www.linkedin.com/jobs/view/4465883887/) — Telecare Corporation
-- 📍 **Location:** Redwood City, CA
-- 🕒 **Posted:** 2026-12-27
-
-### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4497723795/) — Jobot
-- 📍 **Location:** Walnut Creek, CA
-- 💰 **Salary:** $125,000.00/yr - $145,000.00/yr
-- 🕒 **Posted:** 2026-12-27
-
-### [Case Manager II - Housing Program 625](https://www.linkedin.com/jobs/view/4474706020/) — Telecare Corporation
-- 📍 **Location:** Redwood City, CA
-- 🕒 **Posted:** 2026-12-27
-
-### [Strategy & Operations Lead - New Verticals Affordability](https://www.linkedin.com/jobs/view/4444176141/) — DoorDash
-- 📍 **Location:** San Francisco, CA
+### [Tax Manager - (PCS) Private Client Services- Industry: UHNW (Relocation Assistance Available)](https://www.linkedin.com/jobs/view/4497781248/) — BPM LLP
+- 📍 **Location:** Berkeley, CA
 - 🕒 **Posted:** 2026-12-27
