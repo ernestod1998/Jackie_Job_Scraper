@@ -1,13 +1,9 @@
 # 🟦 Indeed — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-26 20:18 UTC*
+*Last updated: 2026-12-27 01:00 UTC*
 
-**2 new role(s)** since last run · 4 total in last 24h
+**1 new role(s)** since last run · 2 total in last 24h
 
-### [Project Coordinator](https://www.indeed.com/viewjob?jk=1acca9913ee3b039) — Webcor
-- 📍 **Location:** Alameda, CA, USA
-- 💰 **Salary:** $35–$40/hr
-- 🕒 **Posted:** 2026-12-26
-
-### [Quality & Training Coordinator](https://www.indeed.com/viewjob?jk=5a5e9db45cefa495) — United Surgical Partners
-- 📍 **Location:** Remote, USA
+### [Legal Program Manager, AI Model Development](https://www.indeed.com/viewjob?jk=6906c21e26ebc5a8) — Anthropic
+- 📍 **Location:** San Francisco, CA, USA
+- 💰 **Salary:** $180k–$225k/yr
 - 🕒 **Posted:** 2026-12-26
