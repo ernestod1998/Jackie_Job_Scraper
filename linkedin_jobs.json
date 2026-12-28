@@ -1,13 +1,13 @@
 {
-  "scraped_at": "2026-12-27 21:06 UTC",
-  "total": 7,
-  "new_count": 0,
+  "scraped_at": "2026-12-28 00:54 UTC",
+  "total": 8,
+  "new_count": 8,
   "jobs": [
     {
-      "company": "Evlo AI",
-      "title": "Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505530529/",
+      "company": "Pulmonx Corporation",
+      "title": "Medical Education & Clinical Training Manager",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506671464/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -15,10 +15,10 @@
       ]
     },
     {
-      "company": "Swinerton",
-      "title": "Project Manager - Aviation",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4446952247/",
+      "company": "U.S. AutoForce",
+      "title": "Assistant Operations Manager",
+      "location": "Union City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506656875/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "feeds": [
@@ -26,25 +26,34 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504736918/",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$110,000.00/yr - $160,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Creative Circle",
-      "title": "Webinar Program Manager - B2B, Live Streaming",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504749222/",
+      "company": "Pulmonx Corporation",
+      "title": "Sr. Marketing Operations Specialist",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497266336/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$100.00/hr - $160.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abbott",
+      "title": "Sr. Program Manager, R&D",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500094086/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
@@ -53,7 +62,7 @@
       "company": "CyberCoders",
       "title": "Electrical Project Manager",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504751107/",
+      "url": "https://www.linkedin.com/jobs/view/4504747554/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
       "salary": "$120,000.00/yr - $180,000.00/yr",
@@ -62,37 +71,127 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504754080/",
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504757074/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
+      "salary": "$100.00/hr - $160.00/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "BPM LLP",
-      "title": "Tax Manager - (PCS) Private Client Services- Industry: UHNW (Relocation Assistance Available)",
-      "location": "Berkeley, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497781248/",
+      "company": "Nectar",
+      "title": "People Operations Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506661554/",
       "date_posted": "2026-12-27",
       "ats": "LinkedIn",
-      "salary": "$120,000.00/yr - $150,000.00/yr",
       "feeds": [
         "general"
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Pulmonx Corporation",
+      "title": "Medical Education & Clinical Training Manager",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506671464/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "U.S. AutoForce",
+      "title": "Assistant Operations Manager",
+      "location": "Union City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506656875/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pulmonx Corporation",
+      "title": "Sr. Marketing Operations Specialist",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497266336/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abbott",
+      "title": "Sr. Program Manager, R&D",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500094086/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CyberCoders",
+      "title": "Electrical Project Manager",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504747554/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$120,000.00/yr - $180,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Creative Circle",
+      "title": "Webinar Program Manager - B2B, Live Streaming",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504757074/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "salary": "$100.00/hr - $160.00/hr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Nectar",
+      "title": "People Operations Manager",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506661554/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 0,
+    "location": 1,
     "stale": 0
   }
 }
