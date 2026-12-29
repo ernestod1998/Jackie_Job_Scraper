@@ -1,8 +1,20 @@
 {
-  "scraped_at": "2026-12-27 21:30 UTC",
+  "scraped_at": "2026-12-29 01:11 UTC",
   "total": 8,
-  "new_count": 0,
+  "new_count": 1,
   "jobs": [
+    {
+      "company": "San Mateo County",
+      "title": "Pharmacy Benefits Manager (PBM) Program Manager (Open & Promotional)",
+      "location": "San Francisco/Peninsula",
+      "url": "https://www.calopps.org/san-mateo-county/job-20800927",
+      "date_posted": "",
+      "salary": "$19,666.40-$24,583.87 Monthly",
+      "ats": "CalOpps",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "South San Francisco",
       "title": "Recreation & Community Services Program Coordinator",
@@ -64,18 +76,6 @@
       ]
     },
     {
-      "company": "Purissima Hills Water District",
-      "title": "Operations Supervisor",
-      "location": "San Francisco/Peninsula",
-      "url": "https://www.calopps.org/purissima-hills-water-district/job-20763391",
-      "date_posted": "",
-      "salary": "$129,458.00-$175,536.00 Annually",
-      "ats": "CalOpps",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Redwood City",
       "title": "Program Leader I (After School Program Staff- High School Seniors or Graduated under 18) #26C-08",
       "location": "San Francisco/Peninsula",
@@ -100,7 +100,20 @@
       ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "San Mateo County",
+      "title": "Pharmacy Benefits Manager (PBM) Program Manager (Open & Promotional)",
+      "location": "San Francisco/Peninsula",
+      "url": "https://www.calopps.org/san-mateo-county/job-20800927",
+      "date_posted": "",
+      "salary": "$19,666.40-$24,583.87 Monthly",
+      "ats": "CalOpps",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-27 21:30 UTC",
-  "total": 5,
-  "new_count": 0,
+  "scraped_at": "2026-12-29 01:11 UTC",
+  "total": 4,
+  "new_count": 1,
   "jobs": [
     {
       "company": "County of San Mateo",
@@ -28,12 +28,12 @@
       ]
     },
     {
-      "company": "Marin County Superior Court",
-      "title": "Court Operations Manager",
-      "location": "San Rafael, CA",
-      "url": "https://www.governmentjobs.com/jobs/5579719-0/court-operations-manager",
+      "company": "County of San Mateo",
+      "title": "Patient Services Assistant II - Spanish-Speaking Preferred (Open & Promotional)",
+      "location": "County of San Mateo, CA",
+      "url": "https://www.governmentjobs.com/jobs/4412343-0/patient-services-assistant-ii-spanish-speaking-preferred-open-promotional",
       "date_posted": "",
-      "salary": "$99,590.40 - $126,172.80 Annually",
+      "salary": "$69,388.80 - $86,756.80 Annually",
       "ats": "NEOGOV",
       "feeds": [
         "general"
@@ -50,21 +50,22 @@
       "feeds": [
         "general"
       ]
-    },
+    }
+  ],
+  "new_jobs": [
     {
-      "company": "City of San Jose",
-      "title": "Program Manager (Revenue Management) - Department of Finance",
-      "location": "San Jose",
-      "url": "https://www.governmentjobs.com/jobs/5578483-0/program-manager-revenue-management-department-of-finance",
+      "company": "County of San Mateo",
+      "title": "Patient Services Assistant II - Spanish-Speaking Preferred (Open & Promotional)",
+      "location": "County of San Mateo, CA",
+      "url": "https://www.governmentjobs.com/jobs/4412343-0/patient-services-assistant-ii-spanish-speaking-preferred-open-promotional",
       "date_posted": "",
-      "salary": "$138,531.12 - $180,092.64 Annually",
+      "salary": "$69,388.80 - $86,756.80 Annually",
       "ats": "NEOGOV",
       "feeds": [
         "general"
       ]
     }
   ],
-  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
