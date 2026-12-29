@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-29 01:11 UTC",
+  "scraped_at": "2026-12-29 22:45 UTC",
   "total": 8,
-  "new_count": 1,
+  "new_count": 0,
   "jobs": [
     {
       "company": "San Mateo County",
@@ -100,20 +100,7 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "San Mateo County",
-      "title": "Pharmacy Benefits Manager (PBM) Program Manager (Open & Promotional)",
-      "location": "San Francisco/Peninsula",
-      "url": "https://www.calopps.org/san-mateo-county/job-20800927",
-      "date_posted": "",
-      "salary": "$19,666.40-$24,583.87 Monthly",
-      "ats": "CalOpps",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,

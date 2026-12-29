@@ -1,8 +1,12 @@
 # 🏛 NEOGOV — State & Local Government Roles
-*Last updated: 2026-12-29 01:11 UTC*
+*Last updated: 2026-12-29 22:45 UTC*
 
-**1 new role(s)** since last run · 4 total in recent GovernmentJobs postings
+**2 new role(s)** since last run · 6 total in recent GovernmentJobs postings
 
-### [Patient Services Assistant II - Spanish-Speaking Preferred (Open & Promotional)](https://www.governmentjobs.com/jobs/4412343-0/patient-services-assistant-ii-spanish-speaking-preferred-open-promotional) — County of San Mateo
+### [Program Manager (Revenue Management) - Department of Finance](https://www.governmentjobs.com/jobs/5578483-0/program-manager-revenue-management-department-of-finance) — City of San Jose
+- 📍 **Location:** San Jose
+- 💰 **Salary:** $138,531.12 - $180,092.64 Annually
+
+### [Pharmacy Benefits Manager (PBM) Program Manager (Open & Promotional)](https://www.governmentjobs.com/jobs/5590811-0/pharmacy-benefits-manager-pbm-program-manager-open-promotional) — County of San Mateo
 - 📍 **Location:** County of San Mateo, CA
-- 💰 **Salary:** $69,388.80 - $86,756.80 Annually
+- 💰 **Salary:** $19,666.40 - $24,583.87 Monthly
