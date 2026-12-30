@@ -1,9 +1,35 @@
 {
-  "scraped_at": "2026-12-29 22:53 UTC",
-  "total": 0,
-  "new_count": 0,
-  "jobs": [],
-  "new_jobs": [],
+  "scraped_at": "2026-12-30 22:59 UTC",
+  "total": 1,
+  "new_count": 1,
+  "jobs": [
+    {
+      "company": "Public Utilities Commission",
+      "title": "Program Manager",
+      "location": "San Francisco County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544272",
+      "date_posted": "2026-12-30",
+      "salary": "$15263.00 - $17336.00",
+      "ats": "CalCareers",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Public Utilities Commission",
+      "title": "Program Manager",
+      "location": "San Francisco County",
+      "url": "https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544272",
+      "date_posted": "2026-12-30",
+      "salary": "$15263.00 - $17336.00",
+      "ats": "CalCareers",
+      "feeds": [
+        "general"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
