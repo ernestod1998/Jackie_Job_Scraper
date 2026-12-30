@@ -1,56 +1,63 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-29 22:08 UTC*
+*Last updated: 2026-12-30 03:27 UTC*
 
-**12 new role(s)** since last run · 12 total in last 4h
+**14 new role(s)** since last run · 14 total in last 4h
 
-### [Strategic Operations Lead](https://www.linkedin.com/jobs/view/4506258152/) — Tacit Labs
-- 📍 **Location:** San Francisco Bay Area
+### [Exhibition Project Coordinator](https://www.linkedin.com/jobs/view/4506276433/) — The Exhibit Practice
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Consumer Loan Operations Manager](https://www.linkedin.com/jobs/view/4506237748/) — Monterra Credit Union
-- 📍 **Location:** Redwood City, CA
+### [IT Operations Manager](https://www.linkedin.com/jobs/view/4505320693/) — San Francisco Campus for Jewish Living
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4475134532/) — Regency Centers
-- 📍 **Location:** Walnut Creek, CA
+### [Project Manager, OT Cybersecurity](https://www.linkedin.com/jobs/view/4507317481/) — Jacobs
+- 📍 **Location:** San Francisco, CA
+- 💰 **Salary:** $150,000.00/yr - $170,000.00/yr
 - 🕒 **Posted:** 2026-12-29
 
-### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4505309616/) — CyberCoders
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
+### [Program Manager, Silicon/Hardware](https://www.linkedin.com/jobs/view/4507334040/) — MatX
+- 📍 **Location:** Mountain View, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4505304720/) — CyberCoders
-- 📍 **Location:** San Jose, CA
-- 💰 **Salary:** $185,000.00/yr - $215,000.00/yr
+### [Patient Services Representative-Ambulatory](https://www.linkedin.com/jobs/view/4507322300/) — Alameda Health System
+- 📍 **Location:** Newark, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Legal Project Manager](https://www.linkedin.com/jobs/view/4481460623/) — Fish & Richardson P.C.
-- 📍 **Location:** Redwood City, CA
+### [Client Services Lead (Contract)](https://www.linkedin.com/jobs/view/4507323374/) — Roo
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Project Manager](https://www.linkedin.com/jobs/view/4454688657/) — Skanska
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-29
-
-### [Quality Assurance Manager](https://www.linkedin.com/jobs/view/4496791316/) — GCM
-- 📍 **Location:** Union City, CA
-- 💰 **Salary:** $141,500.00/yr - $175,000.00/yr
-- 🕒 **Posted:** 2026-12-29
-
-### [AV Quality Assurance (ADAS/Autonomous Vehicle)](https://www.linkedin.com/jobs/view/4506246286/) — IMCS Group
+### [Business Ops ASIC Program Manager, Amazon LEO, Silicon Operations](https://www.linkedin.com/jobs/view/4507313919/) — Amazon
 - 📍 **Location:** Sunnyvale, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [IT Support Manager](https://www.linkedin.com/jobs/view/4507092243/) — IDMe
+### [Senior Program Manager, Strategy & Operations](https://www.linkedin.com/jobs/view/4505334134/) — Gridware
+- 📍 **Location:** San Francisco Bay Area
+- 💰 **Salary:** $150,000.00/yr - $170,000.00/yr
+- 🕒 **Posted:** 2026-12-29
+
+### [Associate Market Manager PWM](https://www.linkedin.com/jobs/view/4486302866/) — Morgan Stanley
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Assistant Project Manager](https://www.linkedin.com/jobs/view/4404481312/) — Build Group, Inc
 - 📍 **Location:** San Francisco Bay Area
 - 🕒 **Posted:** 2026-12-29
 
-### [Manager, Enterprise Account Management, Comcast Business](https://www.linkedin.com/jobs/view/4506244745/) — Comcast
+### [Concrete Project Manager](https://www.linkedin.com/jobs/view/4486327237/) — Pacific Structures, Inc.
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-29
+
+### [Acquisition Integration Program Manager - M&A](https://www.linkedin.com/jobs/view/4507307909/) — Cisco
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Sales Operations & Salesforce Lead | Life Sciences Startup](https://www.linkedin.com/jobs/view/4507081891/) — KP Recruiting Group
-- 📍 **Location:** San Francisco Bay Area
-- 💰 **Salary:** $150,000.00/yr - $180,000.00/yr
+### [Operations Associate](https://www.linkedin.com/jobs/view/4506880175/) — The Bay Club Company
+- 📍 **Location:** Walnut Creek, CA
+- 🕒 **Posted:** 2026-12-29
+
+### [Clinical Operations Finance Partner](https://www.linkedin.com/jobs/view/4507324142/) — Science
+- 📍 **Location:** Alameda, CA
+- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
 - 🕒 **Posted:** 2026-12-29

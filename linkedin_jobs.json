@@ -1,13 +1,103 @@
 {
-  "scraped_at": "2026-12-29 22:08 UTC",
-  "total": 12,
-  "new_count": 12,
+  "scraped_at": "2026-12-30 03:27 UTC",
+  "total": 14,
+  "new_count": 14,
   "jobs": [
     {
-      "company": "Tacit Labs",
-      "title": "Strategic Operations Lead",
+      "company": "The Exhibit Practice",
+      "title": "Exhibition Project Coordinator",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506276433/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "San Francisco Campus for Jewish Living",
+      "title": "IT Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505320693/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jacobs",
+      "title": "Project Manager, OT Cybersecurity",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507317481/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "salary": "$150,000.00/yr - $170,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MatX",
+      "title": "Program Manager, Silicon/Hardware",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507334040/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alameda Health System",
+      "title": "Patient Services Representative-Ambulatory",
+      "location": "Newark, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507322300/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Roo",
+      "title": "Client Services Lead (Contract)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507323374/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "title": "Business Ops ASIC Program Manager, Amazon LEO, Silicon Operations",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507313919/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gridware",
+      "title": "Senior Program Manager, Strategy & Operations",
       "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4506258152/",
+      "url": "https://www.linkedin.com/jobs/view/4505334134/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "salary": "$150,000.00/yr - $170,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "feeds": [
@@ -15,10 +105,10 @@
       ]
     },
     {
-      "company": "Monterra Credit Union",
-      "title": "Consumer Loan Operations Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506237748/",
+      "company": "Build Group, Inc",
+      "title": "Assistant Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4404481312/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "feeds": [
@@ -26,10 +116,10 @@
       ]
     },
     {
-      "company": "Regency Centers",
-      "title": "Project Manager",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4475134532/",
+      "company": "Pacific Structures, Inc.",
+      "title": "Concrete Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4486327237/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "feeds": [
@@ -37,104 +127,35 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
+      "company": "Cisco",
+      "title": "Acquisition Integration Program Manager - M&A",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505309616/",
+      "url": "https://www.linkedin.com/jobs/view/4507307909/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "The Bay Club Company",
+      "title": "Operations Associate",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506880175/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Science",
+      "title": "Clinical Operations Finance Partner",
+      "location": "Alameda, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507324142/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "salary": "$120,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505304720/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fish & Richardson P.C.",
-      "title": "Legal Project Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481460623/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skanska",
-      "title": "Project Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454688657/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GCM",
-      "title": "Quality Assurance Manager",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496791316/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "salary": "$141,500.00/yr - $175,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IMCS Group",
-      "title": "AV Quality Assurance (ADAS/Autonomous Vehicle)",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506246286/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IDMe",
-      "title": "IT Support Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4507092243/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Comcast",
-      "title": "Manager, Enterprise Account Management, Comcast Business",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506244745/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "KP Recruiting Group",
-      "title": "Sales Operations & Salesforce Lead | Life Sciences Startup",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4507081891/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "salary": "$150,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -142,10 +163,100 @@
   ],
   "new_jobs": [
     {
-      "company": "Tacit Labs",
-      "title": "Strategic Operations Lead",
+      "company": "The Exhibit Practice",
+      "title": "Exhibition Project Coordinator",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506276433/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "San Francisco Campus for Jewish Living",
+      "title": "IT Operations Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505320693/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jacobs",
+      "title": "Project Manager, OT Cybersecurity",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507317481/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "salary": "$150,000.00/yr - $170,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MatX",
+      "title": "Program Manager, Silicon/Hardware",
+      "location": "Mountain View, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507334040/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Alameda Health System",
+      "title": "Patient Services Representative-Ambulatory",
+      "location": "Newark, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507322300/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Roo",
+      "title": "Client Services Lead (Contract)",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507323374/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Amazon",
+      "title": "Business Ops ASIC Program Manager, Amazon LEO, Silicon Operations",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507313919/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gridware",
+      "title": "Senior Program Manager, Strategy & Operations",
       "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4506258152/",
+      "url": "https://www.linkedin.com/jobs/view/4505334134/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "salary": "$150,000.00/yr - $170,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Morgan Stanley",
+      "title": "Associate Market Manager PWM",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486302866/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "feeds": [
@@ -153,10 +264,10 @@
       ]
     },
     {
-      "company": "Monterra Credit Union",
-      "title": "Consumer Loan Operations Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506237748/",
+      "company": "Build Group, Inc",
+      "title": "Assistant Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4404481312/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "feeds": [
@@ -164,10 +275,10 @@
       ]
     },
     {
-      "company": "Regency Centers",
-      "title": "Project Manager",
-      "location": "Walnut Creek, CA",
-      "url": "https://www.linkedin.com/jobs/view/4475134532/",
+      "company": "Pacific Structures, Inc.",
+      "title": "Concrete Project Manager",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4486327237/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "feeds": [
@@ -175,104 +286,35 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
+      "company": "Cisco",
+      "title": "Acquisition Integration Program Manager - M&A",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505309616/",
+      "url": "https://www.linkedin.com/jobs/view/4507307909/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "The Bay Club Company",
+      "title": "Operations Associate",
+      "location": "Walnut Creek, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506880175/",
+      "date_posted": "2026-12-29",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Science",
+      "title": "Clinical Operations Finance Partner",
+      "location": "Alameda, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507324142/",
       "date_posted": "2026-12-29",
       "ats": "LinkedIn",
       "salary": "$120,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Multi-family Podium Project Manager - $185-225k",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505304720/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $215,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Fish & Richardson P.C.",
-      "title": "Legal Project Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4481460623/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skanska",
-      "title": "Project Manager",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4454688657/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "GCM",
-      "title": "Quality Assurance Manager",
-      "location": "Union City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496791316/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "salary": "$141,500.00/yr - $175,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IMCS Group",
-      "title": "AV Quality Assurance (ADAS/Autonomous Vehicle)",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506246286/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IDMe",
-      "title": "IT Support Manager",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4507092243/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Comcast",
-      "title": "Manager, Enterprise Account Management, Comcast Business",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506244745/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "KP Recruiting Group",
-      "title": "Sales Operations & Salesforce Lead | Life Sciences Startup",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4507081891/",
-      "date_posted": "2026-12-29",
-      "ats": "LinkedIn",
-      "salary": "$150,000.00/yr - $180,000.00/yr",
       "feeds": [
         "general"
       ]
@@ -283,7 +325,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 1,
+    "location": 4,
     "stale": 0
   }
 }
