@@ -1,37 +1,47 @@
 # 🔥 LinkedIn — Ops / Support / Care Roles (SF Bay Area + US Remote)
-*Last updated: 2026-12-30 22:32 UTC*
+*Last updated: 2026-12-31 03:36 UTC*
 
-**8 new role(s)** since last run · 30 total in last 4h
+**10 new role(s)** since last run · 10 total in last 4h
 
-### [Dam Safety Senior Project Manager](https://www.linkedin.com/jobs/view/4507531303/) — GFT
-- 📍 **Location:** Oakland, CA
+### [Domestic Operations Manager](https://www.linkedin.com/jobs/view/4506587286/) — AIT Worldwide Logistics
+- 📍 **Location:** Hayward, CA
 - 🕒 **Posted:** 2026-12-30
 
-### [PROJECT COORDINATOR - IT](https://www.linkedin.com/jobs/view/4506570503/) — North East Medical Services
-- 📍 **Location:** Daly City, CA
+### [Operations Manager-CA](https://www.linkedin.com/jobs/view/4507557045/) — CVS Health
+- 📍 **Location:** San Mateo, CA
 - 🕒 **Posted:** 2026-12-30
 
-### [RCI-FB-74516-1 Program Manager (Product Operations) - Menlo Park, CA (HYBRID)](https://www.linkedin.com/jobs/view/4507507986/) — Rangam
+### [Electrical Project Manager](https://www.linkedin.com/jobs/view/4505713478/) — CyberCoders
+- 📍 **Location:** San Jose, CA
+- 💰 **Salary:** $120,000.00/yr - $180,000.00/yr
+- 🕒 **Posted:** 2026-12-30
+
+### [Multi-family Podium Project Manager - $185-225k](https://www.linkedin.com/jobs/view/4505708646/) — CyberCoders
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-30
+
+### [Senior Technical Account Manager](https://www.linkedin.com/jobs/view/4507550193/) — Snowflake
 - 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $131,000.00/yr - $172,200.00/yr
 - 🕒 **Posted:** 2026-12-30
 
-### [Program Manager](https://www.linkedin.com/jobs/view/4505391839/) — California Public Utilities Commission
-- 📍 **Location:** San Francisco County, CA
-- 💰 **Salary:** $15,263.00/mo - $17,336.00/mo
+### [Internship, Program Manager, Supply Chain (Summer 2027)](https://www.linkedin.com/jobs/view/4507544444/) — Tesla
+- 📍 **Location:** Fremont, CA
 - 🕒 **Posted:** 2026-12-30
 
-### [Device and Services Sales Operations Specialist](https://www.linkedin.com/jobs/view/4506565415/) — Mosaic North America
+### [Program Manager](https://www.linkedin.com/jobs/view/4507549410/) — BCforward
+- 📍 **Location:** Menlo Park, CA
+- 💰 **Salary:** $80.00/hr - $90.00/hr
+- 🕒 **Posted:** 2026-12-30
+
+### [Webinar Program Manager - B2B, Live Streaming](https://www.linkedin.com/jobs/view/4505704765/) — Creative Circle
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-30
+
+### [Business Operations Specialist](https://www.linkedin.com/jobs/view/4505711320/) — Bitdeer (NASDAQ: BTDR)
 - 📍 **Location:** San Jose, CA
 - 🕒 **Posted:** 2026-12-30
 
-### [Device and Services Sales Operations Specialist](https://www.linkedin.com/jobs/view/4506568240/) — Mosaic North America
-- 📍 **Location:** Mountain View, CA
-- 🕒 **Posted:** 2026-12-30
-
-### [Project Coordinator 3-USA-CRP](https://www.linkedin.com/jobs/view/4507515910/) — Diversified
-- 📍 **Location:** Santa Clara, CA
-- 🕒 **Posted:** 2026-12-30
-
-### [Project Coordinator 3-USA-CRP](https://www.linkedin.com/jobs/view/4507533383/) — Diversified
-- 📍 **Location:** San Jose, CA
+### [Operations Specialist](https://www.linkedin.com/jobs/view/4506582530/) — AdaptHealth
+- 📍 **Location:** Concord, CA
 - 🕒 **Posted:** 2026-12-30
