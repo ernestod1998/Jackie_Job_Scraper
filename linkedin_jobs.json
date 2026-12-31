@@ -1,8 +1,30 @@
 {
-  "scraped_at": "2026-12-31 21:50 UTC",
-  "total": 16,
-  "new_count": 16,
+  "scraped_at": "2026-12-31 22:17 UTC",
+  "total": 14,
+  "new_count": 6,
   "jobs": [
+    {
+      "company": "County of San Mateo",
+      "title": "Pharmacy Benefits Manager (PBM) Program Manager",
+      "location": "San Mateo County, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506880787/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Stanford Medicine Children's Health",
+      "title": "Radiology Program Manager - Quality, Safety and Research",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507833073/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
     {
       "company": "COREcruitment Ltd",
       "title": "Front Office Manager",
@@ -26,21 +48,10 @@
       ]
     },
     {
-      "company": "County of San Mateo",
-      "title": "Pharmacy Benefits Manager (PBM) Program Manager",
-      "location": "San Mateo County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506880787/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Holland & Knight LLP",
-      "title": "Office Manager",
+      "company": "Hays",
+      "title": "Project Manager  - Owners Rep",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489612799/",
+      "url": "https://www.linkedin.com/jobs/view/4499521425/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -48,22 +59,10 @@
       ]
     },
     {
-      "company": "PDS Health",
-      "title": "Operations Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491716960/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$30.00/hr - $40.25/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stanford Medicine Children's Health",
-      "title": "Radiology Program Manager - Quality, Safety and Research",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507833073/",
+      "company": "DPR Construction",
+      "title": "Sr Structural Project Manager (CFS)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506746399/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -71,10 +70,10 @@
       ]
     },
     {
-      "company": "Jewish Family and Children's Services of San Francisco, the Peninsula, Marin and Sonoma Counties",
-      "title": "Clinical Case Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505765236/",
+      "company": "DPR Construction",
+      "title": "Sr Structural Project Manager (HCAI)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506749390/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -93,52 +92,6 @@
       ]
     },
     {
-      "company": "CyberCoders",
-      "title": "BAS Project Manager  - BAS, Building Automation Systems",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498322775/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505764242/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CAI Mission Critical",
-      "title": "Building Commissioning Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499722004/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$12,500.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "8090 Solutions",
-      "title": "People Operations  Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507825501/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "Prometheus Real Estate Group",
       "title": "Prometheus Summer Internship - Promethean Services (HR) and Learning & Development",
       "location": "San Mateo, CA",
@@ -150,10 +103,10 @@
       ]
     },
     {
-      "company": "Analog Devices",
-      "title": "Senior Analyst, Sales Operations",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498337352/",
+      "company": "Jerry",
+      "title": "People Operations Generalist",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505774054/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -161,10 +114,32 @@
       ]
     },
     {
-      "company": "Delta Electronics Americas",
-      "title": "Jr Sales Operations Specialist",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4475476365/",
+      "company": "Jerry",
+      "title": "People Operations & Compliance Specialist",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505775019/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jewish Family and Children's Services of San Francisco, the Peninsula, Marin and Sonoma Counties",
+      "title": "Clinical Case Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505765236/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Agave",
+      "title": "Account Manager / Customer Success Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506754242/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -185,43 +160,10 @@
   ],
   "new_jobs": [
     {
-      "company": "COREcruitment Ltd",
-      "title": "Front Office Manager",
-      "location": "Sausalito, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497655915/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Workflow Operations Manager, Trust and Safety Regulatory Compliance",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507825838/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "County of San Mateo",
-      "title": "Pharmacy Benefits Manager (PBM) Program Manager",
-      "location": "San Mateo County, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506880787/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Holland & Knight LLP",
-      "title": "Office Manager",
+      "company": "Hays",
+      "title": "Project Manager  - Owners Rep",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4489612799/",
+      "url": "https://www.linkedin.com/jobs/view/4499521425/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -229,22 +171,32 @@
       ]
     },
     {
-      "company": "PDS Health",
-      "title": "Operations Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4491716960/",
+      "company": "DPR Construction",
+      "title": "Sr Structural Project Manager (CFS)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506746399/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
-      "salary": "$30.00/hr - $40.25/hr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Stanford Medicine Children's Health",
-      "title": "Radiology Program Manager - Quality, Safety and Research",
+      "company": "DPR Construction",
+      "title": "Sr Structural Project Manager (HCAI)",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506749390/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jerry",
+      "title": "People Operations Generalist",
       "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507833073/",
+      "url": "https://www.linkedin.com/jobs/view/4505774054/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -252,111 +204,21 @@
       ]
     },
     {
-      "company": "Jewish Family and Children's Services of San Francisco, the Peninsula, Marin and Sonoma Counties",
-      "title": "Clinical Case Manager",
+      "company": "Jerry",
+      "title": "People Operations & Compliance Specialist",
+      "location": "Palo Alto, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505775019/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Agave",
+      "title": "Account Manager / Customer Success Manager",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505765236/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cumming Group",
-      "title": "Lead Senior Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4457498282/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "BAS Project Manager  - BAS, Building Automation Systems",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498322775/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$130,000.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CyberCoders",
-      "title": "Electrical Project Manager",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505764242/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CAI Mission Critical",
-      "title": "Building Commissioning Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499722004/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "salary": "$12,500.00/yr - $150,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "8090 Solutions",
-      "title": "People Operations  Manager",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507825501/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Prometheus Real Estate Group",
-      "title": "Prometheus Summer Internship - Promethean Services (HR) and Learning & Development",
-      "location": "San Mateo, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507829226/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Analog Devices",
-      "title": "Senior Analyst, Sales Operations",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498337352/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Delta Electronics Americas",
-      "title": "Jr Sales Operations Specialist",
-      "location": "Fremont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4475476365/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Comcast",
-      "title": "Manager, Enterprise Account Management, Comcast Business",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506752562/",
+      "url": "https://www.linkedin.com/jobs/view/4506754242/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
