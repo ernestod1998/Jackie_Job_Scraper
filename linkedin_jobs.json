@@ -1,24 +1,25 @@
 {
-  "scraped_at": "2027-01-01 03:43 UTC",
+  "scraped_at": "2027-01-01 04:05 UTC",
   "total": 5,
-  "new_count": 4,
+  "new_count": 1,
   "jobs": [
-    {
-      "company": "XL Construction",
-      "title": "Assistant Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506873536/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "County of San Mateo",
       "title": "Pharmacy Benefits Manager (PBM) Program Manager",
       "location": "San Mateo County, CA",
       "url": "https://www.linkedin.com/jobs/view/4506880787/",
+      "date_posted": "2026-12-31",
+      "ats": "LinkedIn",
+      "salary": "$19,666.40/mo - $24,583.87/mo",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lead",
+      "title": "Senior Program Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4507857184/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -37,10 +38,10 @@
       ]
     },
     {
-      "company": "Lead",
-      "title": "Senior Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507857184/",
+      "company": "XL Construction",
+      "title": "Project Manager",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506869819/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -48,10 +49,10 @@
       ]
     },
     {
-      "company": "Sutter Health",
-      "title": "Patient Services Representative II, Limited Term",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506767033/",
+      "company": "XL Construction",
+      "title": "Assistant Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506873536/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -62,42 +63,9 @@
   "new_jobs": [
     {
       "company": "XL Construction",
-      "title": "Assistant Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506873536/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Senior Program Manager",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507845775/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Senior Program Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4507857184/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sutter Health",
-      "title": "Patient Services Representative II, Limited Term",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4506767033/",
+      "title": "Project Manager",
+      "location": "Milpitas, CA",
+      "url": "https://www.linkedin.com/jobs/view/4506869819/",
       "date_posted": "2026-12-31",
       "ats": "LinkedIn",
       "feeds": [
@@ -110,7 +78,7 @@
     "seniority": 0,
     "domain": 0,
     "role": 0,
-    "location": 2,
+    "location": 3,
     "stale": 0
   }
 }
